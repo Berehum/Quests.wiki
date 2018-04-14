@@ -1,5 +1,5 @@
 # Creating your own Task Type
-Quests supports plugins to register their own Task Types.
+Quests allows plugins to register their own Task Types. Alternatively, if you want to help the community you can submit a pull request with your new Task Type 😉.
 ## Important information when registering
 Task Types MUST be registered before the actual quests from the config are registered. They can be registered in between Quests inital activation and before the server is fully started. For example: you can register new Task Types inside of the `onEnable()` and add Quests to the `depend` or `softdepend` section of your `plugin.yml` to make sure that the `TaskTypeManager` has been created.
 ## The class
