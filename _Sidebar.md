@@ -1,4 +1,7 @@
 ## [Home](https://github.com/fatpigsarefat/Quests/wiki)
+### **Configuration**
+* [Task Configuration Layout](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout)
+
 ### **Task Types**
 
 * [Task Types](https://github.com/fatpigsarefat/Quests/wiki/Task-Types)
