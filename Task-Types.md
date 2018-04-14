@@ -6,6 +6,8 @@ The following Task Types come with the plugin and are activated automatically:
 * **blockbreakcertain** - Break a set amount of a specific block.
 * **mobkilling** - Kill a set amount of entities.
 * **mobkillingcertain** - Kill a set amount of a specific entity type.
+* **fishing** - Catch a set amount of items from the sea.
+* **playerkilling** - Kill a set amount of players.
 
 # Dependent Task Types
 The following Task Types come with the plugin, but require another plugin installed to activate:
