@@ -1,0 +1,15 @@
+# Non-dependent Task Types
+The following Task Types come with the plugin and are activated automatically:
+* **blockplace** - Place a set amount of blocks.
+* **blockplacecertain** - Place a set amount of a specific block.
+* **blockbreak** - Break a set amount of blocks.
+* **blockbreakcertain** - Break a set amount of a specific block.
+* **mobkilling** - Kill a set amount of entities.
+* **mobkillingcertain** - Kill a set amount of a specific entity type.
+
+# Dependent Task Types
+The following Task Types require another plugin installed to activate:
+## ASkyBlock
+{planned for later}
+## uSkyBlock
+{planned for later} 
