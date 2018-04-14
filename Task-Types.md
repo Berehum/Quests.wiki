@@ -8,7 +8,7 @@ The following Task Types come with the plugin and are activated automatically:
 * **mobkillingcertain** - Kill a set amount of a specific entity type.
 
 # Dependent Task Types
-The following Task Types require another plugin installed to activate:
+The following Task Types come with the plugin, but require another plugin installed to activate:
 ## ASkyBlock
 {planned for later}
 ## uSkyBlock
