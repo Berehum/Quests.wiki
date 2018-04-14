@@ -11,5 +11,7 @@ The following Task Types come with the plugin and are activated automatically:
 The following Task Types come with the plugin, but require another plugin installed to activate:
 ## ASkyBlock
 {planned for later}
+## Citizens
+(planned for later)
 ## uSkyBlock
 {planned for later} 
