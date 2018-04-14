@@ -1,5 +1,4 @@
 ## [Home](https://github.com/fatpigsarefat/Quests/wiki)
-
 ### **Task Types**
 
 * [Task Types](https://github.com/fatpigsarefat/Quests/wiki/Task-Types)
