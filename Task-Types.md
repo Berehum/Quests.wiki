@@ -11,6 +11,7 @@ The following Task Types come with the plugin and are activated automatically:
 * **walking** - Walk a set distance.
 * **inventory** - Obtain a set of items.
 * **explevel** - Reach a set experience level.
+* **position** - Reach a set of co-ordinates.
 
 # Dependent Task Types
 The following Task Types come with the plugin, but require another plugin installed to activate:
