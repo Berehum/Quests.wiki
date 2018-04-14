@@ -12,6 +12,9 @@ The following Task Types come with the plugin and are activated automatically:
 * **inventory** - Obtain a set of items.
 * **explevel** - Reach a set experience level.
 * **position** - Reach a set of co-ordinates.
+* **breeding** - Breed a set amount of animals.
+* **farming** - Farm a set amount of crops.
+* **brewing** - Brew a set amount of potions.
 
 # Dependent Task Types
 The following Task Types come with the plugin, but require another plugin installed to activate:
