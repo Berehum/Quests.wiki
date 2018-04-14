@@ -12,8 +12,8 @@ The following Task Types come with the plugin and are activated automatically:
 # Dependent Task Types
 The following Task Types come with the plugin, but require another plugin installed to activate:
 ## ASkyBlock
-{planned for later}
+* **askyblock_level** - Reach a certain island level using ASkyBlock.
 ## Citizens
 (planned for later)
 ## uSkyBlock
-{planned for later} 
+* **uskyblock_level** - Reach a certain island level using uSkyBlock.
