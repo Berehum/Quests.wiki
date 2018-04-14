@@ -16,5 +16,13 @@ public final class MiningTaskType extends TaskType {
 }
 ```
 The `type` is what server owners put into their config to tell Quests to register it under your Task Type.
+## Bukkit listeners
+You can add Bukkit event listeners like you normally would in your plugin. The class is already registered as a listener by Quests, so no need to worry about that.
+
+I recommend setting your event priority to `MONITOR` (only if you do not cancel the event) and setting `ignoreCancelled` to true in the `EventHandler` annotation.
+
+```java
+@EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
+```
 ## Getting values out of the config
 // TODO
