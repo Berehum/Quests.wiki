@@ -42,6 +42,7 @@ mobkillingblaze:
   type: "mobkillingcertain"
   amount: 10                 # amount of mobs to be killed
   mob: BLAZE                 # name of mob
+  name: &cInferno            # (OPTIONAL) this only allows blazes called "&cInferno" 
 ```
 ## fishing
 ```yaml
