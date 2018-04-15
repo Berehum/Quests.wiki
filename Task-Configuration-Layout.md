@@ -56,6 +56,30 @@ playerkilling:
   type: "playerkilling"
   amount: 10                 # amount of players killed
 ```
+## walking
+```yaml
+walking:
+  type: "walking"
+  distance: 1000             # distance in block travelled
+```
+## milking
+```yaml
+milking:
+  type: "milking"
+  amount: 10                # amount of cows milked
+```
+## shearing
+```yaml
+shearing:
+  type: "shearing"
+  amount: 10                # amount of sheep sheared
+```
+## taming
+```yaml
+taming:
+  type: "taming"
+  amount: 10                # amount of mobs tamed
+```
 ## askyblock_level
 ```yaml
 askyblock:
