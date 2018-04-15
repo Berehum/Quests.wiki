@@ -10,11 +10,14 @@ The following Task Types come with the plugin and are activated automatically:
 * **[playerkilling](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#playerkilling)** - Kill a set amount of players.
 * **walking** - Walk a set distance.
 * **inventory** - Obtain a set of items.
-* **explevel** - Reach a set experience level.
+* **expearn** - Earn a set amount of experience after starting the quest.
 * **position** - Reach a set of co-ordinates.
 * **breeding** - Breed a set amount of animals.
 * **farming** - Farm a set amount of crops.
 * **brewing** - Brew a set amount of potions.
+* **milking** - Milk a set amount of cows.
+* **shearing** - Shear a set amount of sheep.
+* **taming** - Tame a set amount of animals.
 
 # Dependent Task Types
 The following Task Types come with the plugin, but require another plugin installed to activate:
