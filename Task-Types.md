@@ -8,16 +8,16 @@ The following Task Types come with the plugin and are activated automatically:
 * **[mobkillingcertain](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#mobkillingcertain)** - Kill a set amount of a specific entity type.
 * **[fishing](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#fishing)** - Catch a set amount of items from the sea.
 * **[playerkilling](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#playerkilling)** - Kill a set amount of players.
-* **walking** - Walk a set distance.
+* **[walking](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#walking)** - Walk a set distance.
 * **inventory** - Obtain a set of items.
 * **expearn** - Earn a set amount of experience after starting the quest.
 * **position** - Reach a set of co-ordinates.
 * **breeding** - Breed a set amount of animals.
 * **farming** - Farm a set amount of crops.
 * **brewing** - Brew a set amount of potions.
-* **milking** - Milk a set amount of cows.
-* **shearing** - Shear a set amount of sheep.
-* **taming** - Tame a set amount of animals.
+* **[milking](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#milking)** - Milk a set amount of cows.
+* **[shearing](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#shearing)** - Shear a set amount of sheep.
+* **[taming](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#taming)** - Tame a set amount of animals.
 
 # Dependent Task Types
 The following Task Types come with the plugin, but require another plugin installed to activate:
