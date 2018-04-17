@@ -9,7 +9,7 @@ The following Task Types come with the plugin and are activated automatically:
 * **[fishing](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#fishing)** - Catch a set amount of items from the sea.
 * **[playerkilling](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#playerkilling)** - Kill a set amount of players.
 * **[walking](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#walking)** - Walk a set distance.
-* **inventory** - Obtain a set of items.
+* **[inventory](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#inventory)** - Obtain a set of items.
 * **expearn** - Earn a set amount of experience after starting the quest.
 * **position** - Reach a set of co-ordinates.
 * **breeding** - Breed a set amount of animals.
