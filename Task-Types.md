@@ -1,3 +1,4 @@
+**Note: any tasks without a hyperlink are incomplete and will not be activated during the beta!**
 # Non-dependent Task Types
 The following Task Types come with the plugin and are activated automatically:
 * **[blockplace](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#blockplace)** - Place a set amount of blocks.
