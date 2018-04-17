@@ -80,23 +80,23 @@ milking:
 ```yaml
 shearing:
   type: "shearing"
-  amount: 10                 # amount of sheep sheared
+  amount: 10                            # amount of sheep sheared
 ```
 ## taming
 ```yaml
 taming:
   type: "taming"
-  amount: 10                 # amount of mobs tamed
+  amount: 10                            # amount of mobs tamed
 ```
 ## askyblock_level
 ```yaml
 askyblock:
   type: "askyblock_level"
-  level: 10                  # island level needed
+  level: 10                             # island level needed
 ```
 ## uskyblock_level
 ```yaml
 uskyblock:
   type: "uskyblock_level"
-  level: 10                  # island level needed
+  level: 10                             # island level needed
 ```
