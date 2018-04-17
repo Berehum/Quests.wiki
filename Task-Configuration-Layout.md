@@ -5,90 +5,98 @@ Note: This list may not contain all task types. It will certantly not include th
 ```yaml
 building:
   type: "blockplace"
-  amount: 10                 # amount of blocks to be placed
+  amount: 10                            # amount of blocks to be placed
 ```
 ## blockplacecertain
 ```yaml
 buildinggrass:
   type: "blockplacecertain"
-  amount: 10                 # amount of blocks to be placed
-  block: 17                  # name of block (can be id or minecraft name)
-  data: 1                    # (OPTIONAL) data code - this makes spruce logs
+  amount: 10                            # amount of blocks to be placed
+  block: 17                             # name of block (can be id or minecraft name)
+  data: 1                               # (OPTIONAL) data code - this makes spruce logs
 ```
 ## blockbreak
 ```yaml
 mining:
   type: "blockbreak"
-  amount: 10                 # amount of blocks to be broken
+  amount: 10                            # amount of blocks to be broken
 ```
 ## blockbreakcertain
 ```yaml
 mininggrass:
   type: "blockbreakcertain"
-  amount: 10                 # amount of blocks to be brkoen
-  block: 95                  # name of block (can be id or minecraft name)
-  data: 14                   # (OPTIONAL) data code - this makes red stained glass
+  amount: 10                            # amount of blocks to be brkoen
+  block: 95                             # name of block (can be id or minecraft name)
+  data: 14                              # (OPTIONAL) data code - this makes red stained glass
 ```
 ## mobkilling
 ```yaml
 mobkilling:
   type: "mobkilling"
-  amount: 10                 # amount of mobs to be killed
-  hostile: true              # (OPTIONAL) whether or not the mob is hostile
+  amount: 10                            # amount of mobs to be killed
+  hostile: true                         # (OPTIONAL) whether or not the mob is hostile - default: both
 ```
 ## mobkillingcertain
 ```yaml
 mobkillingblaze:
   type: "mobkillingcertain"
-  amount: 10                 # amount of mobs to be killed
-  mob: BLAZE                 # name of mob
-  name: &cInferno            # (OPTIONAL) this only allows blazes called "&cInferno" 
+  amount: 10                            # amount of mobs to be killed
+  mob: BLAZE                            # name of mob
+  name: &cInferno                       # (OPTIONAL) this only allows blazes called "&cInferno" - default: any name
 ```
 ## fishing
 ```yaml
 fishing:
   type: "fishing"
-  amount: 10                 # amount of fish caught
+  amount: 10                            # amount of fish caught
 ```
 ## playerkilling
 ```yaml
 playerkilling:
   type: "playerkilling"
-  amount: 10                 # amount of players killed
+  amount: 10                            # amount of players killed
 ```
 ## walking
 ```yaml
 walking:
   type: "walking"
-  distance: 1000             # distance in block travelled
+  distance: 1000                        # distance in block travelled
+```
+## inventory
+```yaml
+beef:
+  type: "inventory"
+  item: RAW_BEEF                        # name of item (can be id or minecraft name)
+  amount: 8                             # amount of item needed
+  remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
 ```
 ## milking
 ```yaml
 milking:
   type: "milking"
-  amount: 10                # amount of cows milked
+  amount: 10                            # amount of cows milked
 ```
 ## shearing
 ```yaml
 shearing:
   type: "shearing"
-  amount: 10                # amount of sheep sheared
+  amount: 10                 # amount of sheep sheared
 ```
 ## taming
 ```yaml
 taming:
   type: "taming"
-  amount: 10                # amount of mobs tamed
+  amount: 10                 # amount of mobs tamed
 ```
 ## askyblock_level
 ```yaml
 askyblock:
   type: "askyblock_level"
-  level: 10                 # island level needed
+  level: 10                  # island level needed
 ```
 ## uskyblock_level
 ```yaml
 uskyblock:
   type: "uskyblock_level"
-  level: 10                 # island level needed
+  level: 10                  # island level needed
 ```
