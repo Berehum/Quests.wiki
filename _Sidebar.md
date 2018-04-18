@@ -1,6 +1,8 @@
 ## [Home](https://github.com/fatpigsarefat/Quests/wiki)
 ### **Configuration**
 
+* [Creating A Quest](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout)
+
 * [Task Configuration Layout](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout)
 
 * [Default Configuration](https://github.com/fatpigsarefat/Quests/wiki/Default-configuration)
