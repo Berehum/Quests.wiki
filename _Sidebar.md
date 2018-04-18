@@ -1,7 +1,7 @@
 ## [Home](https://github.com/fatpigsarefat/Quests/wiki)
 ### **Configuration**
 
-* [Creating A Quest](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout)
+* [Creating A Quest Or Category](https://github.com/fatpigsarefat/Quests/wiki/Creating-A-Quest-Or-Category)
 
 * [Task Configuration Layout](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout)
 
