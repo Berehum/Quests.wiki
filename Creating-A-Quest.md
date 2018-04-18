@@ -99,3 +99,32 @@ _This section is optional, meaning it can be removed safely._
 States if the quest can be replayed or not.
 ### Cooldown
 A place where a cooldown between quest completion and being able to replay it.
+# Example of a category
+```yaml
+# Everything below is a category
+categories:
+  # ID of category, must be unique.
+  examples:
+    # Display item to be shown to player.
+    display:
+      name: "&cExample Quests"
+      lore:
+      - "&7This category contains example quests"
+      - "&7which are commented in the config."
+      - "&7The comments should guide you with"
+      - "&7how the config works."
+      - ""
+      - "&cIt is highly recommended you read this"
+      - "&csection and all the comments so you can"
+      - "&cmake the most of this plugin."
+      type: "327"
+```
+## Category ID
+ID of category, this is the text you should enter when putting quests inside a category.
+## Display
+### Name
+The name of the item.
+### Lore
+The lore (description) of the item.
+### Type
+The type (material name/id) of item.
