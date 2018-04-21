@@ -518,6 +518,38 @@ quests:
         enabled: true
         time: 1440
 
+  position1:
+    tasks:
+      position:
+        type: "position"
+        x: 0
+        y: 0
+        z: 0
+        world: "world"
+    display:
+      name: "&cOrigin Point"
+      lore-normal:
+      - "&7This quest requires you to:"
+      - "&7 - Reach position: 0, 0, 0 in world world."
+      - ""
+      - "&7Rewards:"
+      - "&7 - $100 added to your in-game balance."
+      lore-started:
+      - ""
+      - "&7Your current progression:"
+      - "&7 - Position reached: {position:complete}."
+      type: "GOLD_BOOTS"
+    rewards:
+     - "eco give {player} 100"
+    options:
+      category: "medium"
+      requires:
+       - ""
+      repeatable: true
+      cooldown:
+        enabled: true
+        time: 1440
+
   mining2:
     tasks:
       mining:
