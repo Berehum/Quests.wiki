@@ -12,7 +12,7 @@ The following Task Types come with the plugin and are activated automatically:
 * **[walking](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#walking)** - Walk a set distance.
 * **[inventory](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#inventory)** - Obtain a set of items.
 * **expearn** - Earn a set amount of experience after starting the quest.
-* **position** - Reach a set of co-ordinates.
+* **[position](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#position)** - Reach a set of co-ordinates.
 * **breeding** - Breed a set amount of animals.
 * **farming** - Farm a set amount of crops.
 * **brewing** - Brew a set amount of potions.
