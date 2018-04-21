@@ -70,6 +70,16 @@ beef:
   amount: 8                             # amount of item needed
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
 ```
+## position
+```yaml
+position:
+  type: "position"
+  x: 0                                  # x position
+  y: 0                                  # y position
+  z: 0                                  # z position
+  world: world                          # name of world
+  distance-padding: 10                  # (OPTIONAL) padding zone in meters/blocks - this will allow within 10 blocks of 0, 0, 0 - default = 0
+```
 ## milking
 ```yaml
 milking:
