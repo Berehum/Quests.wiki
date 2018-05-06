@@ -14,6 +14,7 @@ buildinggrass:
   amount: 10                            # amount of blocks to be placed
   block: 17                             # name of block (can be id or minecraft name)
   data: 1                               # (OPTIONAL) data code - this makes spruce logs
+  use-similar-blocks: false             # (OPTIONAL) if true, this will ignore orientation of doors, logs etc.
 ```
 ## blockbreak
 ```yaml
@@ -28,6 +29,7 @@ mininggrass:
   amount: 10                            # amount of blocks to be brkoen
   block: 95                             # name of block (can be id or minecraft name)
   data: 14                              # (OPTIONAL) data code - this makes red stained glass
+  use-similar-blocks: false             # (OPTIONAL) if true, this will ignore orientation of doors, logs etc.
 ```
 ## mobkilling
 ```yaml
