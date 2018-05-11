@@ -13,6 +13,7 @@ The following Task Types come with the plugin and are activated automatically:
 * **[inventory](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#inventory)** - Obtain a set of items.
 * **expearn** - Earn a set amount of experience after starting the quest.
 * **[position](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#position)** - Reach a set of co-ordinates.
+* **[playtime](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#playtime)** - Track the amount of playing time a user has been on
 * **breeding** - Breed a set amount of animals.
 * **farming** - Farm a set amount of crops.
 * **brewing** - Brew a set amount of potions.
