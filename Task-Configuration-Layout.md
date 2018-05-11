@@ -83,6 +83,12 @@ position:
   world: world                          # name of world
   distance-padding: 10                  # (OPTIONAL) padding zone in meters/blocks - this will allow within 10 blocks of 0, 0, 0 - default = 0
 ```
+## playtime
+```yaml
+playtime:
+  type: "playtime"
+  minutes: 10                           # amount of minutes played
+```
 ## milking
 ```yaml
 milking:
