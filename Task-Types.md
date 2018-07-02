@@ -11,12 +11,12 @@ The following Task Types come with the plugin and are activated automatically:
 * **[playerkilling](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#playerkilling)** - Kill a set amount of players.
 * **[walking](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#walking)** - Walk a set distance.
 * **[inventory](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#inventory)** - Obtain a set of items.
-* **expearn** - Earn a set amount of experience after starting the quest.
+* **expearn** - [PLANNED] Earn a set amount of experience after starting the quest.
 * **[position](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#position)** - Reach a set of co-ordinates.
 * **[playtime](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#playtime)** - Track the amount of playing time a user has been on
-* **breeding** - Breed a set amount of animals.
-* **farming** - Farm a set amount of crops.
-* **brewing** - Brew a set amount of potions.
+* **breeding** - [PLANNED] Breed a set amount of animals.
+* **farming** - [PLANNED] Farm a set amount of crops.
+* **brewing** - [PLANNED] Brew a set amount of potions.
 * **[milking](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#milking)** - Milk a set amount of cows.
 * **[shearing](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#shearing)** - Shear a set amount of sheep.
 * **[taming](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#taming)** - Tame a set amount of animals.
