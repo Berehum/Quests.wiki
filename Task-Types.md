@@ -11,12 +11,12 @@ The following Task Types come with the plugin and are activated automatically:
 * **[playerkilling](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#playerkilling)** - Kill a set amount of players.
 * **[walking](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#walking)** - Walk a set distance.
 * **[inventory](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#inventory)** - Obtain a set of items.
-* **expearn** - [PLANNED] Earn a set amount of experience after starting the quest.
+* [PLANNED] **expearn** - Earn a set amount of experience after starting the quest.
 * **[position](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#position)** - Reach a set of co-ordinates.
 * **[playtime](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#playtime)** - Track the amount of playing time a user has been on
-* **breeding** - [PLANNED] Breed a set amount of animals.
-* **farming** - [PLANNED] Farm a set amount of crops.
-* **brewing** - [PLANNED] Brew a set amount of potions.
+* [PLANNED] **breeding** - Breed a set amount of animals.
+* [PLANNED] **farming** - Farm a set amount of crops.
+* [PLANNED] **brewing** - Brew a set amount of potions.
 * **[milking](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#milking)** - Milk a set amount of cows.
 * **[shearing](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#shearing)** - Shear a set amount of sheep.
 * **[taming](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#taming)** - Tame a set amount of animals.
@@ -26,6 +26,6 @@ The following Task Types come with the plugin, but require another plugin instal
 ## ASkyBlock
 * **[askyblock_level](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#askyblock_level)** - Reach a certain island level using ASkyBlock.
 ## Citizens
-* **citizens_deliver** - Interact with an NPC to with a set of items in inventory.
+* [PLANNED] **citizens_deliver** - Interact with an NPC to with a set of items in inventory.
 ## uSkyBlock
 * **[uskyblock_level](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#uskyblock_level)** - Reach a certain island level using uSkyBlock.
