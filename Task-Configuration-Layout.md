@@ -89,6 +89,12 @@ playtime:
   type: "playtime"
   minutes: 10                           # amount of minutes played
 ```
+## brewing
+```yaml
+brewing:
+  type: "brewing"
+  amount: 10                            # amount of potions brewed
+```
 ## milking
 ```yaml
 milking:
