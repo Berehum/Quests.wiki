@@ -16,7 +16,7 @@ The following Task Types come with the plugin and are activated automatically:
 * **[playtime](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#playtime)** - Track the amount of playing time a user has been on
 * [PLANNED] **breeding** - Breed a set amount of animals.
 * [PLANNED] **farming** - Farm a set amount of crops.
-* [PLANNED] **brewing** - Brew a set amount of potions.
+* **[brewing](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#brewing)** - Brew a set amount of potions.
 * **[milking](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#milking)** - Milk a set amount of cows.
 * **[shearing](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#shearing)** - Shear a set amount of sheep.
 * **[taming](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#taming)** - Tame a set amount of animals.
