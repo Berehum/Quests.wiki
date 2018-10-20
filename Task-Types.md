@@ -26,6 +26,7 @@ The following Task Types come with the plugin, but require another plugin instal
 ## ASkyBlock
 * **[askyblock_level](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#askyblock_level)** - Reach a certain island level using ASkyBlock.
 ## Citizens
-* [PLANNED] **citizens_deliver** - Interact with an NPC to with a set of items in inventory.
+* **[citizens_deliver](https://github.com/lmbishop/Quests/wiki/Task-Configuration-Layout#citizens_deliver)** - Deliver a set of items to a NPC.
+* **[citizens_interact](https://github.com/lmbishop/Quests/wiki/Task-Configuration-Layout#citizens_interact)** - Interact with an NPC to complete the task.
 ## uSkyBlock
 * **[uskyblock_level](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout#uskyblock_level)** - Reach a certain island level using uSkyBlock.
