@@ -113,6 +113,22 @@ taming:
   type: "taming"
   amount: 10                            # amount of mobs tamed
 ```
+## citizens_deliver
+```yaml
+citizensdeliver:
+  type: "citizens_deliver"
+  npc-name: "Gerald"                    # name of NPC
+  item: RAW_BEEF                        # name of item (can be id or minecraft name)
+  amount: 8                             # amount of item needed
+  data: 0                               # (OPTIONAL) data code
+  remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
+```
+## citizens_interact
+```yaml
+citizensinteract:
+  type: "citizens_interact"
+  npc-name: "Gerald"                    # name of NPC
+```
 ## askyblock_level
 ```yaml
 askyblock:
