@@ -3,7 +3,7 @@
 # | Thank you for downloading and trying out my plugin: |
 # |                       Quests                        |
 # |      https://www.spigotmc.org/resources/23696/      |
-# |              Created by fatpigsarefat               |
+# |                 Created by lmbishop                 |
 # |                                                     |
 # |                         =x=                         |
 # |                                                     |
@@ -421,6 +421,35 @@ quests:
         enabled: true
         time: 1440
 
+  playtime:
+    tasks:
+      playtime:
+        type: "playtime"
+        minutes: 10
+    display:
+      name: "&cPlay Time"
+      lore-normal:
+      - "&7This quest requires you to:"
+      - "&7 - Play for 10 minutes."
+      - ""
+      - "&7Rewards:"
+      - "&7 - $50 added to your in-game balance."
+      lore-started:
+      - ""
+      - "&7Your current progression:"
+      - "&7 - {playtime:progress} minutes/10 minutes."
+      type: "WATCH"
+    rewards:
+     - "eco give {player} 50"
+    options:
+      category: "easy"
+      requires:
+       - ""
+      repeatable: true
+      cooldown:
+        enabled: true
+        time: 1440
+
   playerkiller:
     tasks:
       playerkilling:
@@ -550,6 +579,39 @@ quests:
         enabled: true
         time: 1440
 
+  distancefrom1:
+    tasks:
+      distancefrom:
+        type: "distancefrom"
+        x: 0
+        y: 0
+        z: 0
+        world: "world"
+        distance: 10000
+    display:
+      name: "&cExplorer"
+      lore-normal:
+      - "&7This quest requires you to:"
+      - "&7 - Walk 10km away from the coords 0,0."
+      - ""
+      - "&7Rewards:"
+      - "&7 - $500 added to your in-game balance."
+      lore-started:
+      - ""
+      - "&7Your current progression:"
+      - "&7 - {distancefrom:progress}m/10000m walked."
+      type: "STICK"
+    rewards:
+     - "eco give {player} 100"
+    options:
+      category: "medium"
+      requires:
+       - ""
+      repeatable: true
+      cooldown:
+        enabled: true
+        time: 1440
+
   mining2:
     tasks:
       mining:
@@ -662,6 +724,33 @@ quests:
         enabled: true
         time: 1440
 
+  brewing:
+    tasks:
+      brewing:
+        type: "brewing"
+        amount: 10
+    display:
+      name: "&cBrewer"
+      lore-normal:
+      - "&7This quest requires you to:"
+      - "&7 - Brew 10 potions."
+      - ""
+      - "&7Rewards:"
+      - "&7 - $500 added to your in-game balance."
+      lore-started:
+      - ""
+      - "&7Your current progression:"
+      - "&7 - {brewing:progress}/10 potions brewed."
+      type: "BREWING_STAND_ITEM"
+    rewards:
+     - "eco give {player} 500"
+    options:
+      category: "medium"
+      repeatable: true
+      cooldown:
+        enabled: true
+        time: 1440
+
   askyblock:
     tasks:
       islandlevel:
@@ -713,6 +802,71 @@ quests:
       - "&7Your current progression:"
       - "&7 - {islandlevel:progress}/50 island level."
       type: "GRASS"
+    rewards:
+     - "eco give {player} 30"
+    options:
+      category: "dependent"
+      requires:
+       - ""
+      repeatable: false
+      cooldown:
+        enabled: true
+        time: 1440
+
+  citizensdeliver:
+    tasks:
+      deliver:
+        type: "citizens_deliver"
+        item: IRON_BLOCK
+        amount: 1
+        npc-name: "Gerald"
+        remove-items-when-complete: true
+    display:
+      name: "&cDeliverer (Citizens)"
+      lore-normal:
+      - "&7This quest requires you to:"
+      - "&7 - Deliver 1 iron block to a NPC named Gerald"
+      - ""
+      - "&7Rewards:"
+      - "&7 - $30 added to your in-game balance."
+      - ""
+      - "&cRequires plugin Citizens!"
+      lore-started:
+      - ""
+      - "&7Your current progression:"
+      - "&7 - Iron block delivered: {deliver:complete}."
+      type: "MILK_BUCKET"
+    rewards:
+     - "eco give {player} 30"
+    options:
+      category: "dependent"
+      requires:
+       - ""
+      repeatable: false
+      cooldown:
+        enabled: true
+        time: 1440
+
+  citizensinteract:
+    tasks:
+      talker:
+        type: "citizens_interact"
+        npc-name: "Krystina"
+    display:
+      name: "&cTalker (Citizens)"
+      lore-normal:
+      - "&7This quest requires you to:"
+      - "&7 - Deliver 1 iron block to a NPC named Krystina"
+      - ""
+      - "&7Rewards:"
+      - "&7 - $30 added to your in-game balance."
+      - ""
+      - "&cRequires plugin Citizens!"
+      lore-started:
+      - ""
+      - "&7Your current progression:"
+      - "&7 - Citizen talked to: {deliver:complete}."
+      type: "PAPER"
     rewards:
      - "eco give {player} 30"
     options:
@@ -814,6 +968,18 @@ gui:
     - "&7(&a{quest}&7) and cannot."
     - "&7repeat it."
     type: "160:5"
+  quest-cancel-yes:
+    name: "&a&lConfirm Cancel"
+    lore:
+    - "&7Confirm you wish to cancel"
+    - "&7this quest and lose all"
+    - "&7progress."
+    type: "160:5"
+  quest-cancel-no:
+    name: "&c&lAbort Cancel"
+    lore:
+    - "&7Return to the quest menu."
+    type: "160:14"
 
 options:
   # If categories are disabled, quests will be put into one big gui.
@@ -824,11 +990,16 @@ options:
   titles-enabled: true
   # Players cannot start any more quests than this at a single time
   quest-started-limit: 2
+  # Hide locked quests, quests on cooldown and completed (but not repeatable) quests
+  gui-hide-locked: false
+  # Allow players to cancel a quest
+  allow-quest-cancel: true
   # Titles for the GUIs
   guinames:
     quests-category: "Quests Categories"
     quests-menu: "Quests"
     daily-quests: "Daily Quests"
+    quest-cancel: "Cancel Quest"
 
 # This switches up the entire quest system.
 # By enabling daily-quests, players will no longer be presented with the standard Quest GUI.
@@ -856,10 +1027,13 @@ titles:
 messages:
   quest-start: "&7Quest &c{quest} &7started!"
   quest-complete: "&7Quest &c{quest} &7completed!"
+  quest-cancel: "&7Quest &c{quest} &7cancelled!"
   quest-start-limit: "&7Players are limited to &c{limit} &7started quests at a time."
   quest-start-disabled: "&7You cannot repeat this quest."
   quest-start-locked: "&7You have not unlocked this quest yet."
   quest-start-cooldown: "&7You have recently completed this quest. You have to wait &c{time} &7until you are able to restart it."
+  quest-start-started: "&7You have already started this quest."
+  quest-cancel-notstarted: "&7You have not started this quest."
   quest-updater: "&cQuests > &7A new version &c{newver} &7was found on Spigot (your version: &c{oldver}&7). Please update me! <3 - Link: {link}"
   command-quest-start-doesntexist: "&7The specified quest '&c{quest}&7' does not exist."
   command-category-open-disabled: "&7Categories are disabled."
@@ -867,12 +1041,17 @@ messages:
   command-quest-admin-playernotfound: "&7Player '&c{player}&7' could not be found."
   command-quest-openquests-admin-success: "&7Opened Quest GUI for player &c{player}&7."
   command-quest-opencategory-admin-success: "&7Opened category &c{category} &7for player &c{player}&7."
-  command-quest-start-admin-success: "&7Successfully started quest '&c{quest}&7' for player &c{player}&7."
-  command-quest-complete-admin-success: "&7Successfully completed quest '&c{quest}&7' for player &c{player}&7."
-  command-quest-reset-admin-success: "&7Successfully reset quest '&c{quest}&7' for player &c{player}&7."
-  command-quest-fullreset-admin-success: "&7Successfully reset player &c{player}&7."
-  command-quest-start-admin-fail: "&7Quest '&c{quest}&7' could not be started for player &c{player}&7. They may not have unlocked it, on cooldown, etc."
-  command-quest-complete-admin-fail: "&7Failed to complete '&c{quest}&7' for player &c{player}&7. They may have not started it."
   command-taskview-admin-fail: "&7Task type '&c{task}&7' does not exist."
   beta-reminder: "&cQuests > &7Reminder: you are currently using a &cbeta &7version of Quests. Please send bug reports to https://github.com/fatpigsarefat/Quests/issues and check for updates regularly using &c/quests admin update&7!"
+  command-quest-admin-loaddata: "&7Quest data for '&c{player}&7' is being loaded."
+  command-quest-admin-nodata: "&7No data could be found for player &c{player}&7."
+  command-quest-admin-fullreset: "&7Data for player &c{player}&7 has been fully reset."
+  command-quest-admin-start-faillocked: "&7Quest '&c{quest}&7' could not be started for player &c{player}&7. They have not yet unlocked it."
+  command-quest-admin-start-failcooldown: "&7Quest '&c{quest}&7' could not be started for player &c{player}&7. It is still on cooldown for them."
+  command-quest-admin-start-failcomplete: "&7Quest '&c{quest}&7' could not be started for player &c{player}&7. They have already completed it."
+  command-quest-admin-start-faillimit: "&7Quest '&c{quest}&7' could not be started for player &c{player}&7. They have reached their quest start limit."
+  command-quest-admin-start-failstarted: "&7Quest '&c{quest}&7' could not be started for player &c{player}&7. It is already started."
+  command-quest-admin-start-success: "&7Quest &c{quest} &7started for player &c{player}&7."
+  command-quest-admin-complete-success: "&7Quest &c{quest} &7completed for player &c{player}&7."
+  command-quest-admin-reset-success: "&7Successfully reset quest '&c{quest}&7' for player &c{player}&7."
 ```
