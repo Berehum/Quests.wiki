@@ -46,6 +46,12 @@ mobkillingblaze:
   mob: BLAZE                            # name of mob
   name: &cInferno                       # (OPTIONAL) this only allows blazes called "&cInferno" - default: any name
 ```
+## dealdamage
+```yaml
+enchanting:
+  type: "dealdamage"
+  amount: 100                           # amount of damage inflicted (HP)
+```
 ## fishing
 ```yaml
 fishing:
@@ -73,6 +79,18 @@ beef:
   data: 0                               # (OPTIONAL) data code
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
 ```
+## enchanting
+```yaml
+enchanting:
+  type: "enchanting"
+  amount: 5                             # amount of items enchanted
+```
+## expearn
+```yaml
+expearn:
+  type: "expearn"
+  amount: 20                            # amount of experience earned
+```
 ## position
 ```yaml
 position:
@@ -88,6 +106,12 @@ position:
 playtime:
   type: "playtime"
   minutes: 10                           # amount of minutes played
+```
+## breeding
+```yaml
+breeding:
+  type: "breeding"
+  amount: 5                             # amount of animals bred
 ```
 ## brewing
 ```yaml
