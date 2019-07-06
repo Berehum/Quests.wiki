@@ -48,7 +48,7 @@ mobkillingblaze:
 ```
 ## dealdamage
 ```yaml
-enchanting:
+dealdamage:
   type: "dealdamage"
   amount: 100                           # amount of damage inflicted (HP)
 ```
