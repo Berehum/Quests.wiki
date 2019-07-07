@@ -33,4 +33,4 @@ The following Task Types come with the plugin, but require another plugin instal
 * **[uskyblock_level](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#uskyblock_level)** - Reach a certain island level using uSkyBlock.
 
 # External Task Types
-Quests makes it easy for other developers to create their own task types. You can find help at (this page)[https://github.com/LMBishop/Quests/wiki/New-Task-Type].
+Quests makes it easy for other developers to create their own task types. You can find help at [this page](https://github.com/LMBishop/Quests/wiki/New-Task-Type).
