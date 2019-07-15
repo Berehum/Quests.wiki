@@ -97,6 +97,9 @@ States if the quest can be replayed or not.
 ### Cooldown
 A place where a cooldown between quest completion and being able to replay it.
 # Example of a category
+### Information
+Categories are stored in the main file (config.yml).
+### Layout
 ```yaml
 # Everything below is a category
 categories:
