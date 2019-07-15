@@ -31,6 +31,8 @@ The following Task Types come with the plugin, but require another plugin instal
 * **[citizens_interact](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#citizens_interact)** - Interact with an NPC to complete the task.
 ## uSkyBlock
 * **[uskyblock_level](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#uskyblock_level)** - Reach a certain island level using uSkyBlock.
+## MythicMobs
+* **[mythicmobs_killing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#mythicmobs_killing)** - Kill a set amount of a MythicMobs entity.
 
 # External Task Types
 Quests makes it easy for other developers to create their own task types. You can find help at [this page](https://github.com/LMBishop/Quests/wiki/New-Task-Type).
