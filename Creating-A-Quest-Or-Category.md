@@ -1,5 +1,7 @@
 # Example of a quest
-## The name of the file will be the quest ID!
+### Information
+Each file inside the 'quests' subfolder represents a single quest. The name of the file represents the quest ID and MUST be alphanumeric (excluding the .yml extension)
+### Layout
 ```yaml
 tasks:
     # This is the task ID ("mining"). This can share the same name as the quest ID but MUST be unique with all other task IDs in the same quest.
