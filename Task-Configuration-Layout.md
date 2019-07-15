@@ -165,3 +165,10 @@ uskyblock:
   type: "uskyblock_level"
   level: 10                             # island level needed
 ```
+## mythicmobs_killing
+```yaml
+mythicmobs:
+  type: "mythicmobs_killing"
+  amount: 1                             # amount of mobs to be killed
+  name: "SkeletalKnight"                # internal name of mob (name in config - NOT display name)
+```
