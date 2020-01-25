@@ -1,1 +1,1 @@
-Click [here](https://github.com/lmbishop/Quests/blob/master/src/main/resources/config.yml)
+Click [here](https://github.com/LMBishop/Quests/tree/master/src/main/resources)
