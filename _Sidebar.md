@@ -12,3 +12,7 @@
 * [Task Types](https://github.com/fatpigsarefat/Quests/wiki/Task-Types)
 
 * [New Task Type](https://github.com/fatpigsarefat/Quests/wiki/New-Task-Type)
+
+### **Other**
+
+* [PlaceholderAPI](https://github.com/LMBishop/Quests/wiki/PlaceholderAPI)
