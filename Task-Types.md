@@ -33,6 +33,8 @@ The following Task Types come with the plugin, but require another plugin instal
 * **[uskyblock_level](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#uskyblock_level)** - Reach a certain island level using uSkyBlock.
 ## MythicMobs
 * **[mythicmobs_killing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#mythicmobs_killing)** - Kill a set amount of a MythicMobs entity.
+## BentoBox
+* **[bentobox_level](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#bentobox_level)** - Reach a certain island level in the level addon for BentoBox.
 
 # External Task Types
 Quests makes it easy for other developers to create their own task types. You can find help at [this page](https://github.com/LMBishop/Quests/wiki/New-Task-Type).
