@@ -174,3 +174,9 @@ mythicmobs:
   amount: 1                             # amount of mobs to be killed
   name: "SkeletalKnight"                # internal name of mob (name in config - NOT display name)
 ```
+## bentobox_level
+```yaml
+bentobox:
+  type: "bentobox_level"
+  level: 20                             # minimum island level needed
+```
