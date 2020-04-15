@@ -180,3 +180,9 @@ bentobox:
   type: "bentobox_level"
   level: 20                             # minimum island level needed
 ```
+## iridiumskyblock_value
+```yaml
+iridiumskyblock:
+  type: "iridiumskyblock_value"
+  value: 20                             # minimum island value needed
+```
