@@ -80,6 +80,7 @@ beef:
   amount: 8                             # amount of item needed
   data: 0                               # (OPTIONAL) data code
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
+  update-progress: false                # (OPTIONAL) update the progress in the GUI - (may cause unnessecary saves to disk)
 ```
 ## enchanting
 ```yaml
