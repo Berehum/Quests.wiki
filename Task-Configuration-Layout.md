@@ -139,6 +139,12 @@ taming:
   type: "taming"
   amount: 10                            # amount of mobs tamed
 ```
+## permission
+```yaml
+permission:
+  type: "permission"
+  permission: "some.permission.name"    # permission required to be marked as complete
+```
 ## citizens_deliver
 ```yaml
 citizensdeliver:
@@ -185,4 +191,11 @@ bentobox:
 iridiumskyblock:
   type: "iridiumskyblock_value"
   value: 20                             # minimum island value needed
+```
+## placeholderapi_evaluate
+```yaml
+papieval:
+  type: "placeholderapi_evaluate"
+  placeholder: "%player_name%"           # placeholder string
+  evaluates: "fatpigsarefat"             # what it should evaluate as to be marked as complete
 ```
