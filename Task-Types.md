@@ -21,6 +21,7 @@ The following Task Types come with the plugin and are activated automatically:
 * **[milking](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#milking)** - Milk a set amount of cows.
 * **[shearing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shearing)** - Shear a set amount of sheep.
 * **[taming](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#taming)** - Tame a set amount of animals.
+* **[permission](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#permission)** - Test if a player has a permission.
 
 # Dependent Task Types
 The following Task Types come with the plugin, but require another plugin installed to activate:
@@ -35,6 +36,8 @@ The following Task Types come with the plugin, but require another plugin instal
 * **[mythicmobs_killing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#mythicmobs_killing)** - Kill a set amount of a MythicMobs entity.
 ## BentoBox
 * **[bentobox_level](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#bentobox_level)** - Reach a certain island level in the level addon for BentoBox.
+## PlaceholderAPI
+* **[placeholderapi_evaluate](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#placeholderapi_evaluate)** - Parse any placeholder and evaluate its result.
 ## IridiumSkyblock
 * **[iridiumskyblock_value](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#iridiumskyblock_value)** - Reach a certain island value for IridiumSkyblock.
 # External Task Types
