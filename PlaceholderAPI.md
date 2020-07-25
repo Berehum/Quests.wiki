@@ -20,8 +20,6 @@ In Quests, you select a group of quests or certain quests, then access their pro
 # For collections of quests/categories
 **Important:** the identifier for the quests plugin is `quests`, so all placeholders should be prefixed with `quests_`.
 
-**General placeholder structure: `%quests_<primary accessor>_<secondary accessor>%`.**
-
 ### Primary Accessors
 |Accessor|Description|
 |---|---|
@@ -46,59 +44,6 @@ Simply specifying a group of quests will return the size of the collection in pr
 # For specific quests/categories
 **Important:** the identifier for the quests plugin is `quests`, so all placeholders should be prefixed with `quests_`.
 
-**General placeholder structure: `%quests_<specifier>_<accessor>%`.**
-<table>
-    <thead>
-        <tr>
-            <th>Layer 1</th>
-            <th>Layer 2</th>
-            <th>Layer 3</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td rowspan=4><table>
-    <thead>
-        <tr>
-            <th>Layer 1</th>
-            <th>Layer 2</th>
-            <th>Layer 3</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td rowspan=4>L1 Name</td>
-            <td rowspan=2>L2 Name A</td>
-            <td>L3 Name A</td>
-        </tr>
-        <tr>
-            <td>L3 Name B</td>
-        </tr>
-        <tr>
-            <td rowspan=2>L2 Name B</td>
-            <td>L3 Name C</td>
-        </tr>
-        <tr>
-            <td>L3 Name D</td>
-        </tr>
-    </tbody>
-</table></td>
-            <td rowspan=2>L2 Name A</td>
-            <td>L3 Name A</td>
-        </tr>
-        <tr>
-            <td>L3 Name B</td>
-        </tr>
-        <tr>
-            <td rowspan=2>L2 Name B</td>
-            <td>L3 Name C</td>
-        </tr>
-        <tr>
-            <td>L3 Name D</td>
-        </tr>
-    </tbody>
-</table>
-
 ### Primary Accessors
 |Specifier|Description|
 |---|---|
@@ -107,11 +52,7 @@ Simply specifying a group of quests will return the size of the collection in pr
 |`q:<quest id>`|*Alias to* `quest:<quest id>`.|
 |`c:<category id>`|*Alias to* `c:<category id>`.|
 
-Simply specifying a group of quests will return the size of the collection in practice.
-
-**For example,** using the placeholder `%quests_completed%` will return the amount of completed quests for the player.
-
-### Secondary Accessors *(only after refrencing a Quest)*
+### Secondary Accessors *(only after refrencing a Quest, optional)*
 |Accessor|Description|
 |---|---|
 |`started`|Whether or not the quest is started.|
@@ -137,10 +78,8 @@ Simply specifying a group of quests will return the size of the collection in pr
 |`completedBefore`|A collection of all completed quests in category in the past.|
 |`started`|A collection of all started quests in category.|
 
-### Tertiary Accessors *(only after refrencing a collection in a Category)*
+### Tertiary Accessors *(only after refrencing a collection in a Category, optional)*
 |Accessor|Description|
 |---|---|
 |`list`|Lists the names of quests in the collection, seperated by commas.|
 |`l`|*Alias to* `list`.|
-
-**Example,** using the placeholder `%quests_started_list%` will return the names of started quests.
