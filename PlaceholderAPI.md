@@ -1,4 +1,4 @@
-# Placeholders
+# Placeholders (VERSIONS PRIOR TO v2.9.5)
 **Important:** the identifier for quests is `quests`, so all placeholders should be prefixed with `quests_`
 
 |Placeholder|Description|
@@ -12,7 +12,7 @@
 |`can_accept_quest_<QUEST_ID>`|True/false if quest can be accepted|
 |`meets_requirements_<QUEST_ID>`|True/false if quest requirements are met|
 
-# Placeholders 2.0 (todo: finish)
+# Placeholders 2.0 (todo: finish) 
 Placeholders in Quests may work slightly differently than what you may be used to. 
 
 In Quests, you select a group of quests or certain quests, then access their properties. An example would be, obtaining the status of a specific quest: `%quests_quest:example1_completed%`. In that example, `quest:example1` **specifies** the quest and `completed` **accesses** its properties.
