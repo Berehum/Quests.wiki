@@ -1,4 +1,4 @@
-# Placeholders 2.0 (todo: finish) 
+# Placeholders 2.0
 ### Common placeholders
 |Placeholder|Description|
 |---|---|
