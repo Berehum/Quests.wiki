@@ -6,6 +6,8 @@ Note: This list may not contain all task types. It will certantly not include th
 building:
   type: "blockplace"
   amount: 10                            # amount of blocks to be placed
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## blockplacecertain
 ```yaml
@@ -16,12 +18,16 @@ buildinggrass:
   data: 1                               # (OPTIONAL) data code - this makes spruce logs
   reverse-if-broken: false              # (OPTIONAL) if true, blocks of same type broken will reverse progression (prevents silk-touch exploit)
   use-similar-blocks: false             # (OPTIONAL) if true, this will ignore orientation of doors, logs etc.
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## blockbreak
 ```yaml
 mining:
   type: "blockbreak"
   amount: 10                            # amount of blocks to be broken
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## blockbreakcertain
 ```yaml
@@ -32,6 +38,8 @@ mininggrass:
   data: 14                              # (OPTIONAL) data code - this makes red stained glass
   reverse-if-placed: false              # (OPTIONAL) if true, blocks of same type placed will reverse progression (prevents silk-touch exploit)
   use-similar-blocks: false             # (OPTIONAL) if true, this will ignore orientation of doors, logs etc.
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## mobkilling
 ```yaml
@@ -39,6 +47,8 @@ mobkilling:
   type: "mobkilling"
   amount: 10                            # amount of mobs to be killed
   hostile: true                         # (OPTIONAL) whether or not the mob is hostile - default: both
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## mobkillingcertain
 ```yaml
@@ -47,30 +57,40 @@ mobkillingblaze:
   amount: 10                            # amount of mobs to be killed
   mob: BLAZE                            # name of mob
   name: &cInferno                       # (OPTIONAL) this only allows blazes called "&cInferno" - default: any name
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## dealdamage
 ```yaml
 dealdamage:
   type: "dealdamage"
   amount: 100                           # amount of damage inflicted (HP)
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## fishing
 ```yaml
 fishing:
   type: "fishing"
   amount: 10                            # amount of fish caught
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## playerkilling
 ```yaml
 playerkilling:
   type: "playerkilling"
   amount: 10                            # amount of players killed
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## walking
 ```yaml
 walking:
   type: "walking"
   distance: 1000                        # distance in block travelled
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## inventory
 ```yaml
@@ -81,18 +101,24 @@ beef:
   data: 0                               # (OPTIONAL) data code
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
   update-progress: false                # (OPTIONAL) update the progress in the GUI - (may cause unnessecary saves to disk)
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## enchanting
 ```yaml
 enchanting:
   type: "enchanting"
   amount: 5                             # amount of items enchanted
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## expearn
 ```yaml
 expearn:
   type: "expearn"
   amount: 20                            # amount of experience earned
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## position
 ```yaml
@@ -115,30 +141,40 @@ playtime:
 breeding:
   type: "breeding"
   amount: 5                             # amount of animals bred
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## brewing
 ```yaml
 brewing:
   type: "brewing"
   amount: 10                            # amount of potions brewed
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## milking
 ```yaml
 milking:
   type: "milking"
   amount: 10                            # amount of cows milked
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## shearing
 ```yaml
 shearing:
   type: "shearing"
   amount: 10                            # amount of sheep sheared
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## taming
 ```yaml
 taming:
   type: "taming"
   amount: 10                            # amount of mobs tamed
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## permission
 ```yaml
@@ -155,12 +191,16 @@ citizensdeliver:
   amount: 8                             # amount of item needed
   data: 0                               # (OPTIONAL) data code
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## citizens_interact
 ```yaml
 citizensinteract:
   type: "citizens_interact"
   npc-name: "Gerald"                    # name of NPC
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## askyblock_level
 ```yaml
@@ -180,6 +220,8 @@ mythicmobs:
   type: "mythicmobs_killing"
   amount: 1                             # amount of mobs to be killed
   name: "SkeletalKnight"                # internal name of mob (name in config - NOT display name)
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## bentobox_level
 ```yaml
@@ -197,6 +239,8 @@ iridiumskyblock:
 ```yaml
 papieval:
   type: "placeholderapi_evaluate"
-  placeholder: "%player_name%"           # placeholder string
-  evaluates: "fatpigsarefat"             # what it should evaluate as to be marked as complete
+  placeholder: "%player_name%"          # placeholder string
+  evaluates: "fatpigsarefat"            # what it should evaluate as to be marked as complete
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
