@@ -1,4 +1,65 @@
-# Placeholders (VERSIONS PRIOR TO v2.9.5)
+# Placeholders 2.0 (todo: finish) 
+### Common placeholders
+|Placeholder|Description|
+|---|---|
+|`%quests_all%`|Returns the **number** of quests on the server.|
+|`%quests_completed%`|**\*** Returns the **number** of quests the player has completed.|
+|`%quests_completedbefore%`|Returns the **number** of quests the player has completed **at least once**.|
+|`%quests_started%`|Returns the **number** of quests which are active for the player.|
+|`%quests_categories%`|Returns the **number** of categories on the server.|
+
+**\*** *this does not include quests which have been repeated and not yet completed*
+
+|Placeholder|Description|
+|---|---|
+|`%quests_all_list%`|Returns a **comma-seperated\*\* list** of quests on the server.|
+|`%quests_completed_list%`|\* Returns a **comma-seperated\*\* list** of quests the player has completed.|
+|`%quests_completedbefore_list%`|Returns a **comma-seperated\*\* list** of quests the player has completed **at least once**.|
+|`%quests_started_list%`|Returns a **comma-seperated\*\* list** of quests which are active for the player.|
+|`%quests_categories_list%`|Returns a **comma-seperated\*\* list** of categories on the server.|
+
+**\*** *this does not include quests which have been repeated and not yet completed*
+
+**\*\*** *the delimiter can be changed by adding it in at the end: for example `%quests_completed_list_ / %` will return a list of completed quests **seperated by the characters ` / ` (including the spaces around it)***
+
+### Advanced placeholders
+|Placeholder|Description|
+|---|---|
+|`%quests_quest:<quest-id>%`|Returns the **id** of the quest **`<quest-id>`** (useful to check if it is a valid reference).|
+|`%quests_quest:<quest-id>_started%`|Returns **true/false** on whether or not the quest **`<quest-id>`** is started by the player.|
+|`%quests_quest:<quest-id>_completed%`|**\*** Returns **true/false** on whether or not the quest **`<quest-id>`** is completed by the player.|
+|`%quests_quest:<quest-id>_completedbefore%`|Returns **true/false** on whether or not the quest **`<quest-id>`** is completed by the player **at least once**.|
+|`%quests_quest:<quest-id>_completiondate%`|Returns a **date formatted as DD/MM/YYYY, or "Never"** on when the quest **`<quest-id>`** was completed by the player.|
+|`%quests_quest:<quest-id>_cooldown%`|Returns a **time in seconds** of the cooldown for quest **`<quest-id>`**.|
+|`%quests_quest:<quest-id>_canaccept%`|Returns **true/false** on whether or not the quest **`<quest-id>`** can be started by the player.|
+|`%quests_quest:<quest-id>_meetsrequirements%`|Returns **true/false** on whether or not the player has completed the required quests for the quest **`<quest-id>`**.|
+|`%quests_quest:<quest-id>_task:<task-id>_progress%`|Returns the **progress** of task **`task-id`** on the quest **`<quest-id>`**.|
+|`%quests_quest:<quest-id>_task:<task-id>_completed%`|Returns **true/false** on whether or not the task **`task-id`** on the quest **`<quest-id>`** is completed by the player.|
+
+**\*** *this does not include quests which have been repeated and not yet completed*
+
+|Placeholder|Description|
+|---|---|
+|`%quests_category:<category-id>%`|Returns the **id** of the category **`<category-id>`** (useful to check if it is a valid reference).|
+|`%quests_category:<category-id>_all%`|Returns the **number** of quests in the category **`<category-id>`**.|
+|`%quests_category:<category-id>_completed%`|**\*** Returns the **number** of quests in the category **`<category-id>`** the player has completed.|
+|`%quests_category:<category-id>_completedbefore%`|Returns the **number** of quests in the category **`<category-id>`** the player has completed **at least once**.|
+|`%quests_category:<category-id>_started%`|Returns the **number** of quests in the category **`<category-id>`** which are active for the player.|
+
+**\*** *this does not include quests which have been repeated and not yet completed*
+
+|Placeholder|Description|
+|---|---|
+|`%quests_category:<category-id>_all_list%`|Returns a **comma-seperated\*\* list** of quests on the server.|
+|`%quests_category:<category-id>_completed_list%`|\* Returns a **comma-seperated\*\* list** of quests in the category **`<category-id>`** the player has completed.|
+|`%quests_category:<category-id>_completedbefore_list%`|Returns a **comma-seperated\*\* list** of quests in the category **`<category-id>`** the player has completed **at least once**.|
+|`%quests_category:<category-id>_started_list%`|Returns a **comma-seperated\*\* list** of quests in the category **`<category-id>`** which are active for the player.|
+
+**\*** *this does not include quests which have been repeated and not yet completed*
+
+**\*\*** *the delimiter can be changed by adding it in at the end: for example `%quests_category:<category-id>_completed_list_ / %` will return a list of completed quests **seperated by the characters ` / ` (including the spaces around it)***
+
+# Placeholders (THE FOLLOWING ONLY APPLIES TO VERSIONS PRIOR TO v2.9.5)
 **Important:** the identifier for quests is `quests`, so all placeholders should be prefixed with `quests_`
 
 |Placeholder|Description|
@@ -11,75 +72,3 @@
 |`cooldown_time_remaining_<QUEST_ID>`|Formatted time on quest cooldown|
 |`can_accept_quest_<QUEST_ID>`|True/false if quest can be accepted|
 |`meets_requirements_<QUEST_ID>`|True/false if quest requirements are met|
-
-# Placeholders 2.0 (todo: finish) 
-Placeholders in Quests may work slightly differently than what you may be used to. 
-
-In Quests, you select a group of quests or certain quests, then access their properties. An example would be, obtaining the status of a specific quest: `%quests_quest:example1_completed%`. In that example, `quest:example1` **specifies** the quest and `completed` **accesses** its properties.
-
-# For collections of quests/categories
-**Important:** the identifier for the quests plugin is `quests`, so all placeholders should be prefixed with `quests_`.
-
-### Primary Accessors
-|Accessor|Description|
-|---|---|
-|`all`|A collection of all quests.|
-|`completed`|A collection of all currently completed quests.|
-|`completedBefore`|A collection of all completed quests in the past. (This differs from the above in that restarting the quest would mean it's no longer 'completed').|
-|`started`|A collection of all started quests.|
-|`categories`|A collection of all categories.|
-
-Simply specifying a group of quests will return the size of the collection in practice.
-
-**For example,** using the placeholder `%quests_completed%` will return the amount of completed quests for the player.
-
-### Secondary Accessors *(optional)*
-|Accessor|Description|
-|---|---|
-|`list`|Lists the names of quests in the collection, seperated by commas.|
-|`l`|*Alias to* `list`.|
-
-**Example,** using the placeholder `%quests_started_list%` will return the names of started quests.
-
-# For specific quests/categories
-**Important:** the identifier for the quests plugin is `quests`, so all placeholders should be prefixed with `quests_`.
-
-### Primary Accessors
-|Specifier|Description|
-|---|---|
-|`quest:<quest id>`|Refrences a specific quest.|
-|`category:<category id>`|Refrences a specific category.|
-|`q:<quest id>`|*Alias to* `quest:<quest id>`.|
-|`c:<category id>`|*Alias to* `c:<category id>`.|
-
-### Secondary Accessors *(only after refrencing a Quest, optional)*
-|Accessor|Description|
-|---|---|
-|`started`|Whether or not the quest is started.|
-|`completed`|Whether or not the quest is completed.|
-|`completedBefore`|Whether or not the quest has been completed in the past.|
-|`completionDate`|Date of completion in format day/month/year.|
-|`cooldown`|Cooldown time measured in seconds.|
-|`canAccept`|True/false on whether or not the quest can be started.|
-|`meetsRequirements`|True/false on whether or not required quests are done.|
-|`task:<task id>`|Refrences a specific task in the quest.|
-
-### Tertiary Accessors *(only after refrencing a Task in a Quest)*
-|Accessor|Description|
-|---|---|
-|`progress`|The raw value of the progress.|
-|`completed`|Whether or not the task is completed.|
-
-### Secondary Accessors *(only after refrencing a Category)*
-|Accessor|Description|
-|---|---|
-|`all`|A collection of all quests in category.|
-|`completed`|A collection of all currently completed quests in category.|
-|`completedBefore`|A collection of all completed quests in category in the past.|
-|`started`|A collection of all started quests in category.|
-
-### Tertiary Accessors *(only after refrencing a collection in a Category, optional)*
-|Accessor|Description|
-|---|---|
-|`list`|Lists the names of quests in the collection, seperated by commas.|
-|`l`|*Alias to* `list`.|
