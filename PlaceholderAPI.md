@@ -1,4 +1,5 @@
-**No PAPI eCloud download is necessary - placeholders come with the plugin.**
+📜 **No PAPI eCloud download is necessary - placeholders come with the plugin.**
+
 # Placeholders 2.0
 ### Common placeholders
 |Placeholder|Description|
