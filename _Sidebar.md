@@ -1,17 +1,17 @@
-## [Home](https://github.com/fatpigsarefat/Quests/wiki)
+## [Home / FAQs](https://github.com/LMBishop/Quests/wiki)
 ### **Configuration**
 
-* [Creating A Quest Or Category](https://github.com/fatpigsarefat/Quests/wiki/Creating-A-Quest-Or-Category)
+* [Creating A Quest Or Category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)
 
-* [Task Configuration Layout](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout)
+* [Task Configuration Layout](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout)
 
-* [Default Configuration](https://github.com/fatpigsarefat/Quests/wiki/Default-configuration)
+* [Default Configuration](https://github.com/LMBishop/Quests/wiki/Default-configuration)
 
 ### **Task Types**
 
-* [Task Types](https://github.com/fatpigsarefat/Quests/wiki/Task-Types)
+* [Task Types](https://github.com/LMBishop/Quests/wiki/Task-Types)
 
-* [New Task Type](https://github.com/fatpigsarefat/Quests/wiki/New-Task-Type)
+* [New Task Type](https://github.com/LMBishop/Quests/wiki/New-Task-Type)
 
 ### **Other**
 
