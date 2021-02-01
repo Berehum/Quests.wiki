@@ -5,6 +5,8 @@
 
 * [Task Configuration Layout](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout)
 
+* [Configuration Problems](https://github.com/LMBishop/Quests/wiki/Configuration-Problems)
+
 * [Default Configuration](https://github.com/LMBishop/Quests/wiki/Default-configuration)
 
 ### **Task Types**
