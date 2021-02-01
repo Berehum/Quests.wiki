@@ -7,8 +7,8 @@ These warnings are designed to hopefully be as readable as possible for you, so 
 ## Types of problem
 |Type|Description|
 | :---: | --- |
-|❌ Error|Errors prevent the specific quest from loading. These can be overidden in the config at `options.error-checking.override-errors`. Examples include an incorrect quest ID or malformed YML file.|
-|⚠ Warning|Warnings have no impact other than to inform you that a quest may not work as expected. Examples include an invalid material for a blockbuildcertain task, or a required quest which does not exist.|
+|Error|Errors prevent the specific quest from loading. These can be overidden in the config at `options.error-checking.override-errors`. Examples include an incorrect quest ID or malformed YML file.|
+|Warning|Warnings have no impact other than to inform you that a quest may not work as expected. Examples include an invalid material for a blockbuildcertain task, or a required quest which does not exist.|
 
 ## Understanding the problems
 Problems generally follow this format:
