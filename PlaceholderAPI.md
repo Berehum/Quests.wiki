@@ -14,15 +14,27 @@
 
 |Placeholder|Description|
 |---|---|
-|`%quests_all_list%`|Returns a **comma-seperated\*\* list** of quests on the server.|
-|`%quests_completed_list%`|\* Returns a **comma-seperated\*\* list** of quests the player has completed.|
-|`%quests_completedbefore_list%`|Returns a **comma-seperated\*\* list** of quests the player has completed **at least once**.|
-|`%quests_started_list%`|Returns a **comma-seperated\*\* list** of quests which are active for the player.|
-|`%quests_categories_list%`|Returns a **comma-seperated\*\* list** of categories on the server.|
+|`%quests_all_list%`|Returns a **comma-seperated\*\* list** of quest **names** on the server.|
+|`%quests_completed_list%`|\* Returns a **comma-seperated\*\* list** of quest **names** the player has completed.|
+|`%quests_completedbefore_list%`|Returns a **comma-seperated\*\* list** of quest **names** the player has completed **at least once**.|
+|`%quests_started_list%`|Returns a **comma-seperated\*\* list** of quest **names** which are active for the player.|
+|`%quests_categories_list%`|Returns a **comma-seperated\*\* list** of category **names** on the server.|
 
 **\*** *this does not include quests which have been repeated and not yet completed*
 
 **\*\*** *the delimiter can be changed by adding it in at the end: for example `%quests_completed_list_ / %` will return a list of completed quests **seperated by the characters ` / ` (including the spaces around it)***
+
+|Placeholder|Description|
+|---|---|
+|`%quests_all_listid%`|Returns a **comma-seperated\*\* list** of quest **IDs** on the server.|
+|`%quests_completed_listid%`|\* Returns a **comma-seperated\*\* list** of quest **IDs** the player has completed.|
+|`%quests_completedbefore_listid%`|Returns a **comma-seperated\*\* list** of quest **IDs** the player has completed **at least once**.|
+|`%quests_started_listid%`|Returns a **comma-seperated\*\* list** of quest **IDs** which are active for the player.|
+|`%quests_categories_listid%`|Returns a **comma-seperated\*\* list** of category **IDs** on the server.|
+
+**\*** *this does not include quests which have been repeated and not yet completed*
+
+**\*\*** *the delimiter can be changed by adding it in at the end: for example `%quests_completed_listid_ / %` will return a list of completed quests **seperated by the characters ` / ` (including the spaces around it)***
 
 ### Advanced placeholders
 |Placeholder|Description|
@@ -52,14 +64,26 @@
 
 |Placeholder|Description|
 |---|---|
-|`%quests_category:<category-id>_all_list%`|Returns a **comma-seperated\*\* list** of quests on the server.|
-|`%quests_category:<category-id>_completed_list%`|\* Returns a **comma-seperated\*\* list** of quests in the category **`<category-id>`** the player has completed.|
-|`%quests_category:<category-id>_completedbefore_list%`|Returns a **comma-seperated\*\* list** of quests in the category **`<category-id>`** the player has completed **at least once**.|
-|`%quests_category:<category-id>_started_list%`|Returns a **comma-seperated\*\* list** of quests in the category **`<category-id>`** which are active for the player.|
+|`%quests_category:<category-id>_all_list%`|Returns a **comma-seperated\*\* list** of quest **names** on the server.|
+|`%quests_category:<category-id>_completed_list%`|\* Returns a **comma-seperated\*\* list** of quest **names** in the category **`<category-id>`** the player has completed.|
+|`%quests_category:<category-id>_completedbefore_list%`|Returns a **comma-seperated\*\* list** of quest **names** in the category **`<category-id>`** the player has completed **at least once**.|
+|`%quests_category:<category-id>_started_list%`|Returns a **comma-seperated\*\* list** of quest **names** in the category **`<category-id>`** which are active for the player.|
 
 **\*** *this does not include quests which have been repeated and not yet completed*
 
 **\*\*** *the delimiter can be changed by adding it in at the end: for example `%quests_category:<category-id>_completed_list_ / %` will return a list of completed quests **seperated by the characters ` / ` (including the spaces around it)***
+
+
+|Placeholder|Description|
+|---|---|
+|`%quests_category:<category-id>_all_listid%`|Returns a **comma-seperated\*\* list** of quest **IDs** on the server.|
+|`%quests_category:<category-id>_completed_listid%`|\* Returns a **comma-seperated\*\* list** of quest **IDs** in the category **`<category-id>`** the player has completed.|
+|`%quests_category:<category-id>_completedbefore_listid%`|Returns a **comma-seperated\*\* list** of quest **IDs** in the category **`<category-id>`** the player has completed **at least once**.|
+|`%quests_category:<category-id>_started_listid%`|Returns a **comma-seperated\*\* list** of quest **IDs** in the category **`<category-id>`** which are active for the player.|
+
+**\*** *this does not include quests which have been repeated and not yet completed*
+
+**\*\*** *the delimiter can be changed by adding it in at the end: for example `%quests_category:<category-id>_completed_listid_ / %` will return a list of completed quests **seperated by the characters ` / ` (including the spaces around it)***
 
 # Placeholders (THE FOLLOWING ONLY APPLIES TO VERSIONS PRIOR TO v2.9.5)
 **Important:** the identifier for quests is `quests`, so all placeholders should be prefixed with `quests_`
