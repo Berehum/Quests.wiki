@@ -1,4 +1,4 @@
-When reloading Quests you made see some problems show. For example:
+When reloading Quests you may see some problems show. For example:
 
 ![](https://i.imgur.com/5o7EyVm.png)
 
