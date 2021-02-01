@@ -2,7 +2,6 @@
 Welcome to the Quests Wiki
 
 # Links
-## [Home / FAQs](https://github.com/LMBishop/Quests/wiki)
 ### **Configuration**
 
 * [Creating A Quest Or Category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)
