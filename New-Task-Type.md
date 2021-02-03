@@ -1,5 +1,8 @@
+## How quests work
+Quests are a set of tasks which the player must complete in return for a reward. The **task** the player must complete depends on the **task type**, and how it is configured. When quests are loaded from the config, they are registered to each task type the quest contains.
+
 ## What is a task type anyway?
-**The role of a task type is to handle the progress of tasks in quests registered with your type.**
+**The role of a task type is to handle the progress of tasks within quests which registered with your type.**
 
 How a task type handles the progress differs with each one. For example, a `blockbreak` task type may increase the progress whenever a block is broken, or a `position` task type may flag the quest as completed when a player is near a defined location.
 
