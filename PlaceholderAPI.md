@@ -1,5 +1,11 @@
 📜 **No PAPI eCloud download is necessary - placeholders come with the plugin.**
 
+Jump to section:
+* [Quest counters](#quest-counters)
+* [Quest counters](#quest-counters)
+* [Quest counters](#quest-counters)
+* [Quest counters](#quest-counters)
+* [Quest counters](#quest-counters)
 # Placeholders 2.0
 ### Common placeholders
 #### Quest counters
