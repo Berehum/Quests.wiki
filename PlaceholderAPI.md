@@ -1,12 +1,9 @@
 📜 **No PAPI eCloud download is necessary - placeholders come with the plugin.**
 
 Jump to section:
-* [Quest counters](#quest-counters)
-* [Quest ID lists](#quest-id-lists)
-* [Quest details](#quest-details)
-* [Per-category quest counters](#per-category-quest-counters)
-* [Per-category quest lists](#per-category-quest-lists)
-* [Per-category quest ID lists](#per-category-quest-id-lists)
+* [Common placeholders (quest counters and lists)](#common-placeholders)
+* [Advanced placeholders (quest details, per-category counters and lists)](#common-placeholders)
+* [Caching placeholders](#caching-placeholders)
 
 # Placeholders 2.0
 ### Common placeholders
@@ -83,8 +80,25 @@ Jump to section:
 
 **\*\*** *the delimiter can be changed by adding it in at the end: for example `%quests_category:<category-id>_completed_listid_ / %` will return a list of completed quests **seperated by the characters ` / ` (including the spaces around it)***
 
+**\*\*\*** *the date format may be adjusted by including it at the end: for example `%quests_q:<quest-name>_completiondate_dd/MM HH:mm:ss%` will return a the date of compltion **formatted as `dd/MM HH:mm:ss`** - you may use any letter listed [here](https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html)*
 
-**\*\*\*** *the date format may be adjusted by including it at the end: for example `%quests_q:<quest-name>_completiondate_dd/MM HH:mm:ss%` will return a the date of compltion **formatted as `dd/MM HH:mm:ss`** - you maycan use any letter listed [here](https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html)*
+## Caching placeholders
+Placeholders may be cached for a short period (10 seconds by default) to help improve performance. To do this, **simply add `_cache` to the end of any placeholder**. Note: date formats are automatically cached as parsing them may be heavy.
+
+**Examples:**
+```
+%quests_all_cache%
+%quests_completedbefore_listid_cache%
+%quests_quest:<quest-id>_task:<task-id>_progress_cache%
+```
+
+The length of time Quests retains this cache can be configured in the configuration under `options.placeholder-cache-time`. By default, this cache is **10 seconds**.
+
+```yaml
+options:
+  ...
+  placeholder-cache-time: 10
+```
 
 # Legacy Placeholders
 ### (THE FOLLOWING ONLY APPLIES TO VERSIONS PRIOR TO v2.9.5)
