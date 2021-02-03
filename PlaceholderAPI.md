@@ -83,7 +83,8 @@ Jump to section:
 
 **\*\*** *the delimiter can be changed by adding it in at the end: for example `%quests_category:<category-id>_completed_listid_ / %` will return a list of completed quests **seperated by the characters ` / ` (including the spaces around it)***
 
-# Placeholders (THE FOLLOWING ONLY APPLIES TO VERSIONS PRIOR TO v2.9.5)
+# Legacy Placeholders
+### (THE FOLLOWING ONLY APPLIES TO VERSIONS PRIOR TO v2.9.5)
 **Important:** the identifier for quests is `quests`, so all placeholders should be prefixed with `quests_`
 
 |Placeholder|Description|
