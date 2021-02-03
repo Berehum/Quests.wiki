@@ -2,10 +2,12 @@
 
 Jump to section:
 * [Quest counters](#quest-counters)
-* [Quest counters](#quest-counters)
-* [Quest counters](#quest-counters)
-* [Quest counters](#quest-counters)
-* [Quest counters](#quest-counters)
+* [Quest ID lists](#quest-id-lists)
+* [Quest details](#quest-details)
+* [Per-category quest counters](#per-category-quest-counters)
+* [Per-category quest lists](#per-category-quest-lists)
+* [Per-category quest ID lists](#per-category-quest-id-lists)
+
 # Placeholders 2.0
 ### Common placeholders
 #### Quest counters
