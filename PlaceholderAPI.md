@@ -2,6 +2,7 @@
 
 # Placeholders 2.0
 ### Common placeholders
+#### Quest counters
 |Placeholder|Description|
 |---|---|
 |`%quests_all%`|Returns the **number** of quests on the server.|
@@ -9,9 +10,7 @@
 |`%quests_completedbefore%`|Returns the **number** of quests the player has completed **at least once**.|
 |`%quests_started%`|Returns the **number** of quests which are active for the player.|
 |`%quests_categories%`|Returns the **number** of categories on the server.|
-
-**\*** *this does not include quests which have been repeated and not yet completed*
-
+#### Quest lists
 |Placeholder|Description|
 |---|---|
 |`%quests_all_list%`|Returns a **comma-seperated\*\* list** of quest **names** on the server.|
@@ -19,11 +18,7 @@
 |`%quests_completedbefore_list%`|Returns a **comma-seperated\*\* list** of quest **names** the player has completed **at least once**.|
 |`%quests_started_list%`|Returns a **comma-seperated\*\* list** of quest **names** which are active for the player.|
 |`%quests_categories_list%`|Returns a **comma-seperated\*\* list** of category **names** on the server.|
-
-**\*** *this does not include quests which have been repeated and not yet completed*
-
-**\*\*** *the delimiter can be changed by adding it in at the end: for example `%quests_completed_list_ / %` will return a list of completed quests **seperated by the characters ` / ` (including the spaces around it)***
-
+#### Quest ID lists
 |Placeholder|Description|
 |---|---|
 |`%quests_all_listid%`|Returns a **comma-seperated\*\* list** of quest **IDs** on the server.|
@@ -37,6 +32,7 @@
 **\*\*** *the delimiter can be changed by adding it in at the end: for example `%quests_completed_listid_ / %` will return a list of completed quests **seperated by the characters ` / ` (including the spaces around it)***
 
 ### Advanced placeholders
+#### Quest details
 |Placeholder|Description|
 |---|---|
 |`%quests_quest:<quest-id>%`|Returns the **id** of the quest **`<quest-id>`** (useful to check if it is a valid reference).|
@@ -50,8 +46,7 @@
 |`%quests_quest:<quest-id>_task:<task-id>_progress%`|Returns the **progress** of task **`task-id`** on the quest **`<quest-id>`**.|
 |`%quests_quest:<quest-id>_task:<task-id>_completed%`|Returns **true/false** on whether or not the task **`task-id`** on the quest **`<quest-id>`** is completed by the player.|
 
-**\*** *this does not include quests which have been repeated and not yet completed*
-
+#### Per-category quest counters
 |Placeholder|Description|
 |---|---|
 |`%quests_category:<category-id>%`|Returns the **id** of the category **`<category-id>`** (useful to check if it is a valid reference).|
@@ -60,8 +55,7 @@
 |`%quests_category:<category-id>_completedbefore%`|Returns the **number** of quests in the category **`<category-id>`** the player has completed **at least once**.|
 |`%quests_category:<category-id>_started%`|Returns the **number** of quests in the category **`<category-id>`** which are active for the player.|
 
-**\*** *this does not include quests which have been repeated and not yet completed*
-
+#### Per-category quest lists
 |Placeholder|Description|
 |---|---|
 |`%quests_category:<category-id>_all_list%`|Returns a **comma-seperated\*\* list** of quest **names** on the server.|
@@ -69,11 +63,7 @@
 |`%quests_category:<category-id>_completedbefore_list%`|Returns a **comma-seperated\*\* list** of quest **names** in the category **`<category-id>`** the player has completed **at least once**.|
 |`%quests_category:<category-id>_started_list%`|Returns a **comma-seperated\*\* list** of quest **names** in the category **`<category-id>`** which are active for the player.|
 
-**\*** *this does not include quests which have been repeated and not yet completed*
-
-**\*\*** *the delimiter can be changed by adding it in at the end: for example `%quests_category:<category-id>_completed_list_ / %` will return a list of completed quests **seperated by the characters ` / ` (including the spaces around it)***
-
-
+#### Per-category quest ID lists
 |Placeholder|Description|
 |---|---|
 |`%quests_category:<category-id>_all_listid%`|Returns a **comma-seperated\*\* list** of quest **IDs** on the server.|
