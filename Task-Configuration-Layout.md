@@ -130,6 +130,16 @@ position:
   world: world                          # name of world
   distance-padding: 10                  # (OPTIONAL) padding zone in meters/blocks - this will allow within 10 blocks of 0, 0, 0 - default = 0
 ```
+## distancefrom
+```yaml
+distancefrom:
+  type: "distancefrom"
+  x: 0                                  # x position
+  y: 0                                  # y position
+  z: 0                                  # z position
+  world: world                          # name of world
+  distance: 10                          # required distance from coordinates
+```
 ## playtime
 ```yaml
 playtime:
@@ -181,6 +191,15 @@ taming:
 permission:
   type: "permission"
   permission: "some.permission.name"    # permission required to be marked as complete
+```
+## command
+```yaml
+command:
+  type: "command"
+  command: "help"                       # command to execute
+  ignore-case: true                     # (OPTIONAL) ignore capitalisation  - default: false
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
 ```
 ## citizens_deliver
 ```yaml
@@ -243,4 +262,16 @@ papieval:
   evaluates: "fatpigsarefat"            # what it should evaluate as to be marked as complete
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
+```
+## essentials_balance
+```yaml
+essentialsbalance:
+  type: "essentials_balance"
+  amount: 1000                          # amount of money to reach
+```
+## essentials_moneyearn
+```yaml
+essentialsbalance:
+  type: "essentials_moneyearn"
+  amount: 1000                          # amount of money to earn
 ```
