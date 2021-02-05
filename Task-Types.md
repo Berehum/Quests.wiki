@@ -44,7 +44,6 @@ The following Task Types come with the plugin, but require another plugin instal
 * **[placeholderapi_evaluate](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#placeholderapi_evaluate)** - Parse any placeholder and evaluate its result.
 ## Essentials
 * **[essentials_balance](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#essentials_balance)** - Reach a certain balance.
-## Essentials
 * **[essentials_moneyearn](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#essentials_moneyearn)** - Earn a certain amount of money.
 # External Task Types
 Quests makes it easy for other developers to create their own task types. You can find help at [this page](https://github.com/LMBishop/Quests/wiki/New-Task-Type).
