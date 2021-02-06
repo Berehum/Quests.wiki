@@ -1,3 +1,5 @@
+The following information is for developers who are interested in integrating Quests into their own plugin.
+
 ## How quests work
 Quests are a set of tasks which the player must complete in return for a reward. The **task** the player must complete depends on the **task type**, and how it is configured. When quests are loaded from the config, they are registered to each task type the quest contains.
 
