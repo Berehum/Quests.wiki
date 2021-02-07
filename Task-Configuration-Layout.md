@@ -11,11 +11,24 @@ building:
 ```
 ## blockplacecertain
 ```yaml
-buildinggrass:
+buildingstone:
   type: "blockplacecertain"
   amount: 10                            # amount of blocks to be placed
-  block: 17                             # name of block (can be id or minecraft name)
-  data: 1                               # (OPTIONAL) data code - this makes spruce logs
+  block: STONE                          # name of block (can be id or minecraft name)
+  data: 1                               # (OPTIONAL) data code
+  reverse-if-broken: false              # (OPTIONAL) if true, blocks of same type broken will reverse progression (prevents silk-touch exploit)
+  use-similar-blocks: false             # (OPTIONAL) if true, this will ignore orientation of doors, logs etc.
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+**Alternative layout**
+```yaml
+buildingmultiple:
+  type: "blockplacecertain"
+  amount: 10                            # amount of blocks to be placed
+  blocks:                               # name of blocks which will count towards progress
+   - STONE
+   - GOLD_ORE                           
   reverse-if-broken: false              # (OPTIONAL) if true, blocks of same type broken will reverse progression (prevents silk-touch exploit)
   use-similar-blocks: false             # (OPTIONAL) if true, this will ignore orientation of doors, logs etc.
   worlds:                               # (OPTIONAL) restrict to certain worlds
@@ -31,12 +44,25 @@ mining:
 ```
 ## blockbreakcertain
 ```yaml
-mininggrass:
+miningstone:
   type: "blockbreakcertain"
   amount: 10                            # amount of blocks to be brkoen
-  block: 95                             # name of block (can be id or minecraft name)
-  data: 14                              # (OPTIONAL) data code - this makes red stained glass
+  block: STONE                          # name of block (can be id or minecraft name)
+  data: 1                               # (OPTIONAL) data code 
   reverse-if-placed: false              # (OPTIONAL) if true, blocks of same type placed will reverse progression (prevents silk-touch exploit)
+  use-similar-blocks: false             # (OPTIONAL) if true, this will ignore orientation of doors, logs etc.
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+**Alternative layout**
+```yaml
+miningmultiple:
+  type: "blockbreakcertain"
+  amount: 10                            # amount of blocks to be placed
+  blocks:                               # name of blocks which will count towards progress
+   - STONE
+   - GOLD_ORE                           
+  reverse-if-broken: false              # (OPTIONAL) if true, blocks of same type broken will reverse progression (prevents silk-touch exploit)
   use-similar-blocks: false             # (OPTIONAL) if true, this will ignore orientation of doors, logs etc.
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
@@ -97,6 +123,22 @@ walking:
 beef:
   type: "inventory"
   item: RAW_BEEF                        # name of item (can be id or minecraft name)
+  amount: 8                             # amount of item needed
+  data: 0                               # (OPTIONAL) data code
+  remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
+  update-progress: false                # (OPTIONAL) update the progress in the GUI - (may cause unnessecary saves to disk)
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+**Alternative layout**
+```yaml
+beef:
+  type: "inventory"
+  item:                                 # SPECIFIC item with name and lore
+    name: "&cSpecial Beef"
+    type: "RAW_BEEF"
+    lore:
+     = "&7This is a special type of beef"
   amount: 8                             # amount of item needed
   data: 0                               # (OPTIONAL) data code
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
@@ -207,6 +249,22 @@ citizensdeliver:
   type: "citizens_deliver"
   npc-name: "Gerald"                    # name of NPC
   item: RAW_BEEF                        # name of item (can be id or minecraft name)
+  amount: 8                             # amount of item needed
+  data: 0                               # (OPTIONAL) data code
+  remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+**Alternative layout**
+```yaml
+beef:
+  type: "citizens_deliver"
+  npc-name: "Gerald"                    # name of NPC
+  item:                                 # SPECIFIC item with name and lore
+    name: "&cSpecial Beef"
+    type: "RAW_BEEF"
+    lore:
+     = "&7This is a special type of beef"
   amount: 8                             # amount of item needed
   data: 0                               # (OPTIONAL) data code
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
