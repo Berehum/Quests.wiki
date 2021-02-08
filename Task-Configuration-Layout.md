@@ -329,7 +329,7 @@ papieval:
   evaluates: "20"            # what it should evaluate as to be marked as complete
   operator: "GREATER_THAN"              # (OPTIONAL) numerical operator, "evaluates" MUST be an integer
                                         #            valid operators: GREATER_THAN, LESS_THAN, 
-                                        #            GREATER_THAN_OR_EQUAL_TO,LESS_THAN_OR_EQUAL_TO
+                                        #            GREATER_THAN_OR_EQUAL_TO, LESS_THAN_OR_EQUAL_TO
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
