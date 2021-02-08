@@ -326,7 +326,7 @@ papieval:
 papieval:
   type: "placeholderapi_evaluate"
   placeholder: "%player_empty_slots%"   # placeholder string
-  evaluates: "20"            # what it should evaluate as to be marked as complete
+  evaluates: "20"                       # number to compare to
   operator: "GREATER_THAN"              # (OPTIONAL) numerical operator, "evaluates" MUST be an integer
                                         #            valid operators: GREATER_THAN, LESS_THAN, 
                                         #            GREATER_THAN_OR_EQUAL_TO, LESS_THAN_OR_EQUAL_TO
