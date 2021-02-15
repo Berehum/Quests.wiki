@@ -40,7 +40,7 @@ Jump to section:
 #### Quest details
 |Placeholder|Description|
 |---|---|
-|`%quests_quest:<quest-id>%`|Returns the **id** of the quest **`<quest-id>`** (useful to check if it is a valid reference).|
+|`%quests_quest:<quest-id>%`|Returns the **display name** of the quest **`<quest-id>`**.|
 |`%quests_quest:<quest-id>_started%`|Returns **true/false** on whether or not the quest **`<quest-id>`** is started by the player.|
 |`%quests_quest:<quest-id>_completed%`|**\*** Returns **true/false** on whether or not the quest **`<quest-id>`** is completed by the player.|
 |`%quests_quest:<quest-id>_completedbefore%`|Returns **true/false** on whether or not the quest **`<quest-id>`** is completed by the player **at least once**.|
