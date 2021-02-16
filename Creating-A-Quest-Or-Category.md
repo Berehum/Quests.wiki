@@ -101,7 +101,7 @@ placeholders:
   progress: " &8- &f{mining:progress}&7/30 broken"
 ```
 
-These placeholders will be called using PlaceholderAPI using the AnimatedScoreboard plugin. For example, using the placeholder `%quests_q:example1_p:description%` with PlaceholderAPI will return `&7Break &f30 blocks &7of any type.`. 
+These placeholders will be called using PlaceholderAPI. A guide utilising this feature has been written [here](https://github.com/LMBishop/Quests/wiki/Quest-Progress-in-Scoreboard).
 ## Options (`options`)
 This section defines quest-specific options.
 ### Category (`options.category`)
