@@ -92,6 +92,16 @@ startstring:
 rewardstring:
  - " &8- &7You have received 10 dimaonds."
 ```
+## Placeholders (`placeholders`)
+**Optional.** This is a set of placeholders which can be accessed using PlaceholderAPI. To get the progressof a player in a task, do `{TASKID:progress}` and replace `TASKID` with the ID of the task you want to get the progress for. Alternatively, you can do `{TASKID:complete}` to get if the task is complete.
+
+```yaml
+placeholders:
+  description: "&7Break &f30 blocks &7of any type."
+  progress: " &8- &f{mining:progress}&7/30 broken"
+```
+
+These placeholders will be called using PlaceholderAPI using the AnimatedScoreboard plugin. For example, using the placeholder `%quests_q:example1_p:description%` with PlaceholderAPI will return `&7Break &f30 blocks &7of any type.`. 
 ## Options (`options`)
 This section defines quest-specific options.
 ### Category (`options.category`)
