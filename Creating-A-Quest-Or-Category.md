@@ -1,105 +1,152 @@
-# Example of a quest
-### Information
+# Quest layout
 Each file inside the 'quests' subfolder represents a single quest. The name of the file represents the quest ID and MUST be alphanumeric (excluding the .yml extension)
-### Layout
+
+To see an example, follow this [link](https://github.com/LMBishop/Quests/blob/master/src/main/resources/quests/example1.yml).
+
+Jump to section:
+- Quest ID
+- Tasks
+- Display
+  - Display name
+  - Display lore (normal)
+  - Display lore (started)
+  - Display type
+- Rewards
+- Start string
+- Reward string
+- Placeholders
+- Options
+  - Category
+  - Requires
+  - Permission required
+  - Repeatable
+  - Cooldown
+  - Sort order
+
+## Quest ID
+The quest ID is the name of the file (excluding .yml extension) and must alphanumeric and unique. This ID is used as the reference in commands, players' quest progress file and in placeholders.
+## Tasks (`tasks`)
+Tasks are the things the player must do to complete the quest. Simalar to quest IDs, there are task IDs. They can be identical to the quest ID but must be unique to each other.
+
+For help on adding the tasks, refer to [this page](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout)
+## Display (`display`)
+This is the item which will be shown to the player in the quest GUI.
+### Name (`display.name`)
+The name of the item.
 ```yaml
-# The name of this file is the quest ID. It must be alphanumeric and unique.
-
-# Everything inside of this section defines tasks the player must complete to progress.
-tasks:
-  # This is the task ID ("mining"). This can share the same name as the quest ID but MUST be unique with all other task IDs in the same quest.
-  mining:
-    # This defines what type of task this is. In this instance, it is "blockbreak" (breaking blocks)
-    # NOTE: guides to set up each type of task is on the plugin page!
-    type: "blockbreak"
-    # This defines the amount of blocks which need to be broken
-    amount: 30
-  # You can have multiple tasks for each quest (example further down).
-
-# Everything inside of this section defines the display item.
 display:
-  # This is the name of the item. This allows color codes.
   name: "&cExample I (Single Task)"
-  # This is the lore of the item if the player has not started the quest. This allows color codes and task/player placeholders.
+```
+### Lore-normal (`display.lore-normal`)
+The lore (description) of the item as seen if the quest is not started.
+```yaml
+display:
+  ...
   lore-normal:
     - "&cThis category is designed to show you the different"
     - "&cattributes a quest can have."
     - ""
     - "&7This quest requires you to:"
-    - "&7 - Break 30 blocks."
+    - "&7 - Break &f30 blocks&7."
     - ""
     - "&7Rewards:"
-    - "&7 - 10 diamonds."
-  # This lore will be appended to the bottom of the above lore when the player starts their quest.
-  # To get the players progress through a task, use {TASKID:progress}  and replace TASKID with the ID of the task.
+    - "&7 - &f10 &7diamonds."
+```
+### Lore-started (`display.lore-started`)
+The lore (description) of the item which is appended to `lore-normal` if the quest is started. This is a good place to put progression details. To get the progression of a player in a task, do `{TASKID:progress}` and replace `TASKID` with the ID of the task you want to get the progress for. Alternatively, you can do `{TASKID:complete}` to get if the task is complete.
+
+```yaml
+display:
+  ...
   lore-started:
     - ""
     - "&7Your current progression:"
-    - "&7 - {mining:progress}/30 blocks broken."
-  # This is the material of the item. It is recommended to stick to bukkit names.
-  type: "WOODEN_PICKAXE"
+    - "&7 - &f{mining:progress}&7/30 blocks broken."
+```
+### Type (`display.type`)
+The type (material name) of item.
 
-# List all commands to be executed by the server when the player completes the quest. Use {player} to get the players name.
+```yaml
+display:
+  ...
+  type: "WOODEN_PICKAXE"
+```
+## Rewards (`rewards`)
+**Optional.** This is a list of commands which will be executed when the player completes the quest. You can use `{player}` and the player's name will be substituted in place.
+
+```yaml
 rewards:
   - "give {player} diamond 10"
+```
+## Start String (`startstring`)
+**Optional.** This is a list of messages which will be sent to the player when they start the quest. This is useful for telling the player their objectives.
 
-# Everything inside this section define quest-specific options
+```yaml
+startstring:
+ - " &8- &7You must break 30 blocks."
+```
+## Reward String (`rewardstring`)
+**Optional.** This is a list of messages which will be sent to the player when they complete the quest. This is useful for telling the player their rewards.
+
+```yaml
+rewardstring:
+ - " &8- &7You have received 10 dimaonds."
+```
+## Options (`options`)
+This section defines quest-specific options.
+### Category (`options.category`)
+**Optional.** The category the quest will be in. You should put the ID of the category here.
+
+
+```yaml
 options:
-  # This is the category for the quest, it will appear under the "examples" category. Categories can be disabled.
-  category: "examples"
-  # Set the quest IDs of required quests here, leave empty if none.
+  ...
+  category: "example"
+```
+### Requires (`options.requires`)
+**Optional.** List of Quest IDs the player must complete before being able to start this quest.
+
+```yaml
+options:
+  ...
   requires:
-    - ""
-  # Set if the quest can be repeated after being completed for the first time.
+   - "quest-id"
+```
+### Permission required (`options.permission-required`)
+**Optional.** Whether or not the quest should require a permission to start. The permission will be `quests.quest.<id>`.
+
+```yaml
+options:
+  ...
+  permission-required: false
+```
+### Repeatable (`options.repeatable`)
+**Optional.** States if the quest can be replayed or not.
+
+```yaml
+options:
+  ...
   repeatable: false
-  # Define the cooldown on quests. The above (repeatable) must be true for this to take effect.
+```
+### Cooldown (`options.cooldown`)
+**Optional.** A place where a cooldown between quest completion and being able to replay it.
+
+```yaml
+options:
+  ..
   cooldown:
-    # If true, players will have to wait between repeating quests.
     enabled: true
-    # Time (in minutes)
-    time: 1440
-  # This is the relative position in the GUI
+    time: 1440     # minutes
+```
+### Sort-order (`options.sort-order`)
+**Optional.** How the plugin sorts the quests in the GUI, lower numbers come first.
+
+```yaml
+options:
+  ..
   sort-order: 1
 ```
-This is a quest which requires 30 blocks to be placed and broken and in return the player will get 10 diamonds.
-## Quest ID
-The quest ID must be unique. In this case, the quest ID is `example1`.
-## Tasks
-Tasks are the things the player must do to complete the quest. Simalar to quest IDs, there are task IDs. They can be identical to the quest ID but must be unique to each other.
 
-For help on adding the tasks, refer to [this page](https://github.com/fatpigsarefat/Quests/wiki/Task-Configuration-Layout)
-## Display
-This is the item which will be shown to the player in the quest GUI.
-### Name
-The name of the item.
-### Lore-normal
-The lore (description) of the item as seen if the quest is not started.
-### Lore-started
-The lore (description) of the item which is appended to `lore-normal` if the quest is started. This is a good place to put progression details. To get the progression of a player in a task, do `{TASKID:progress}` and replace `TASKID` with the ID of the task you want to get the progress for. Alternatively, you can do `{TASKID:complete}` to get if the task is complete.
-### Type
-The type (material name) of item.
-## Rewards (optional)
-This is a list of commands which will be executed when the player completes the quest. You can use `{player}` and the player's name will be substituted in place.
-
-_This section is optional, meaning it can be removed safely._
-## Reward String (optional)
-This is a list of messages which will be sent to the player when they complete the quest. This is useful for telling the player their rewards.
-
-_This section is optional, meaning it can be removed safely._
-## Options
-This section defines quest-specific options.
-### Category
-The category the quest will be in. You should put the ID of the category here.
-### Requires (optional)
-List of Quest IDs the player must complete before being able to start this quest.
-
-_This section is optional, meaning it can be removed safely._
-### Repeatable
-States if the quest can be replayed or not.
-### Cooldown
-A place where a cooldown between quest completion and being able to replay it.
-### Sort-order
-How the plugin sorts the quests in the GUI, lower numbers come first.
 # Example of a category
 ### Information
 Categories are stored in the main file (config.yml).
