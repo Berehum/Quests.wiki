@@ -19,6 +19,10 @@
 
 * [New Task Type](https://github.com/LMBishop/Quests/wiki/New-Task-Type)
 
+### **Guides**
+
+* [Quest Progress in Scoreboard](https://github.com/LMBishop/Quests/wiki/Quest-Progress-in-Scoreboard)
+
 ### **Other**
 
 * [PlaceholderAPI](https://github.com/LMBishop/Quests/wiki/PlaceholderAPI)
