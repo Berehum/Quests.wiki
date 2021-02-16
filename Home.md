@@ -1,8 +1,6 @@
 Welcome to the Quests Wiki
 
 # Links
-## [Home / FAQs](https://github.com/LMBishop/Quests/wiki)
-
 [Getting Started](Getting-Started)
 
 [Tips](https://github.com/LMBishop/Quests/wiki/Tips)
