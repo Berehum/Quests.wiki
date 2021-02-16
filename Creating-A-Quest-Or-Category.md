@@ -14,7 +14,7 @@ Jump to section:
 - [Rewards](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#rewards-rewards)
 - [Start string](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#start-string-startstring)
 - [Reward string](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#reward-string-rewardstring)
-- Placeholders
+- [Placeholders](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#placeholders-placeholders)
 - [Options](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#options-options)
   - [Category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#category-optionscategory)
   - [Requires](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#requires-optionsrequires)
