@@ -1,6 +1,8 @@
 Welcome to the Quests Wiki
 
 # Links
+## [Home / FAQs](https://github.com/LMBishop/Quests/wiki)
+
 [Getting Started](Getting-Started)
 
 [Tips](https://github.com/LMBishop/Quests/wiki/Tips)
@@ -19,6 +21,10 @@ Welcome to the Quests Wiki
 * [Task Types](https://github.com/LMBishop/Quests/wiki/Task-Types)
 
 * [New Task Type](https://github.com/LMBishop/Quests/wiki/New-Task-Type)
+
+### **Guides**
+
+* [Quest Progress in Scoreboard](https://github.com/LMBishop/Quests/wiki/Quest-Progress-in-Scoreboard)
 
 ### **Other**
 
