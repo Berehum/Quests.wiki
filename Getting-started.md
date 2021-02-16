@@ -2,6 +2,12 @@
 
 ### 🔨 ***This page is under construction***
 
+Refer to the following pages instead:
+* [Creating A Quest Or Category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)
+* [Task Configuration Layout](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout)
+* [Global Configurations](https://github.com/LMBishop/Quests/wiki/Global-Configurations)
+* [Configuration Problems](https://github.com/LMBishop/Quests/wiki/Configuration-Problems)
+
 ***
 
 Welcome to Quests! This wiki should help you with creating your own custom quests on your server.
