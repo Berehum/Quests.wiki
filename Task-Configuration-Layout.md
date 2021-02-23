@@ -138,7 +138,7 @@ beef:
     name: "&cSpecial Beef"
     type: "RAW_BEEF"
     lore:
-     = "&7This is a special type of beef"
+     - "&7This is a special type of beef"
   amount: 8                             # amount of item needed
   data: 0                               # (OPTIONAL) data code
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
