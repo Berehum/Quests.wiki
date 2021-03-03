@@ -50,6 +50,8 @@ miningstone:
   block: STONE                          # name of block (can be id or minecraft name)
   data: 1                               # (OPTIONAL) data code 
   reverse-if-placed: false              # (OPTIONAL) if true, blocks of same type placed will reverse progression (prevents silk-touch exploit)
+  check-coreprotect: false              # (OPTIONAL) if true and CoreProtect is present, the plugin will check its logs for player placed blocks
+  check-coreprotect-time: 3600          # (OPTIONAL) time in seconds for the maximum logging period to check
   use-similar-blocks: false             # (OPTIONAL) if true, this will ignore orientation of doors, logs etc.
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
@@ -63,6 +65,8 @@ miningmultiple:
    - STONE
    - GOLD_ORE                           
   reverse-if-broken: false              # (OPTIONAL) if true, blocks of same type broken will reverse progression (prevents silk-touch exploit)
+  check-coreprotect: false              # (OPTIONAL) if true and CoreProtect is present, the plugin will check its logs for player placed blocks
+  check-coreprotect-time: 3600          # (OPTIONAL) time in seconds for the maximum logging period to check
   use-similar-blocks: false             # (OPTIONAL) if true, this will ignore orientation of doors, logs etc.
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
