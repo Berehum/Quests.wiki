@@ -349,3 +349,18 @@ essentialsbalance:
   type: "essentials_moneyearn"
   amount: 1000                          # amount of money to earn
 ```
+```
+## shopguiplus_buycertain
+```yaml
+shopguiplusbuy:
+  type: "shopguiplus_buycertain"
+  id: "item_id"                         # shopgui+ id of item to buy
+  amount: 1000                          # amount of thing to buy
+```
+## shopguiplus_sellcertain
+```yaml
+shopguiplussell:
+  type: "shopguiplus_sellcertain"
+  id: "item_id"                         # shopgui+ id of item to sell
+  amount: 1000                          # amount of thing to sell
+```
