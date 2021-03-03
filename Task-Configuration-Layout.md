@@ -349,7 +349,6 @@ essentialsbalance:
   type: "essentials_moneyearn"
   amount: 1000                          # amount of money to earn
 ```
-```
 ## shopguiplus_buycertain
 ```yaml
 shopguiplusbuy:
