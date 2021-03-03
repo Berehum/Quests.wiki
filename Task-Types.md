@@ -46,7 +46,7 @@ The following Task Types come with the plugin, but require another plugin instal
 * **[essentials_balance](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#essentials_balance)** - Reach a certain balance.
 * **[essentials_moneyearn](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#essentials_moneyearn)** - Earn a certain amount of money.
 ## ShopGUI+
-* **[shopguiplus_buycertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shopguiplus_buy)** - Buy something from a ShopGUI+ shop.
-* **[shopguiplus_sellcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shopguiplus_sell)** - Sell something to a ShopGUI+ shop.
+* **[shopguiplus_buycertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shopguiplus_buycertain)** - Buy something from a ShopGUI+ shop.
+* **[shopguiplus_sellcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shopguiplus_sellcertain)** - Sell something to a ShopGUI+ shop.
 # External Task Types
 Quests makes it easy for other developers to create their own task types. You can find help at [this page](https://github.com/LMBishop/Quests/wiki/New-Task-Type).
