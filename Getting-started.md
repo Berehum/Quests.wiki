@@ -8,6 +8,8 @@ Refer to the following pages instead:
 * [Global Configurations](https://github.com/LMBishop/Quests/wiki/Global-Configurations)
 * [Configuration Problems](https://github.com/LMBishop/Quests/wiki/Configuration-Problems)
 
+These are also listed on the sidebar.
+
 ***
 
 Welcome to Quests! This wiki should help you with creating your own custom quests on your server.
