@@ -28,6 +28,8 @@
 * `quests.command` - for basic commands
 * `quests.command.started` - for starting a random quest
 * `quests.admin` - for admin commands
+
 The following are dependent on specific quests & categories:
+
 * `quests.category.<category>` - permission to start quests within `<category>`, if `permission-required` for the category is set to `true`
 * `quests.quest.<quest-id>` - permission to start quest `<quest-id>`, if `permission-required` for the quest is set to `true`
