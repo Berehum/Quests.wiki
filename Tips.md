@@ -7,5 +7,6 @@ Here's some tips which may help you with your quest creation.
 * **Plan out your quests.** It might be a wise idea to plan how you want to create your quests, what categories they will be in and what the requirements will be like.
 * **Back up the /quests/ and /playerdata/ folder.** Things may go wrong sometimes. You may lose data. On top of whatever backup system you have, you should back up your quests folder and the playerdata folder, *especially* on a live server.
 * **Name your quests in a way which makes sense.** Prefix each quest file with the name of the category for organisation. Name your tasks in a way which makes sense.
+* **Organise your quests into folders.** The /quests/ directory is read recursively, which means you can sort your quests into folders (I would advise organising them by category).
 * **Follow the advice of the linter.** You will be informed of any issues in your config when you reload Quests, along with the exact location of the problem. Use this information!
 * **Be patient.** Creating quests may be a bit boring, there might be a lot of copying and pasting, but once you get into the rhythm it can take you less than a few hours to get the plugin fully configured to how you want it to be.
