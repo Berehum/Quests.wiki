@@ -11,6 +11,8 @@
 
 * [Global Configurations](https://github.com/LMBishop/Quests/wiki/Global-Configurations)
 
+* [Custom GUI Items](https://github.com/LMBishop/Quests/wiki/Custom-GUI-Items)
+
 * [Configuration Problems](https://github.com/LMBishop/Quests/wiki/Configuration-Problems)
 
 * [Default Configuration](https://github.com/LMBishop/Quests/wiki/Default-configuration)
