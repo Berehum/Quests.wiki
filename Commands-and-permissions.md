@@ -1,0 +1,33 @@
+## Commands
+
+* **/quests [or /q]** - opens quest GUI
+* **/quests help** - view help screen for quests commands
+* **/quests started** - view a menu of started quests
+* **/quests random** - start a random quest
+* **/quests q/quest** <questid> <start|track|cancel> - start quest directly by ID.
+* **/quests c/category** <categoryid> - open category directly by ID.
+* **/quests a/admin** - view help for admins
+    * **/quests a/admin opengui** - view help for opengui
+        * **/quests a/admin opengui q/quest <player>** - forcefully open quests GUI for player (bypassing quests.command permission)
+        * **/quests a/admin opengui c/category <player> <categoryid>** - forcefully open category by ID for player (bypassing quests.command permission)
+    * **/quests a/admin moddata** - view help for opengui
+        * **/quests a/admin moddata fullreset <player>** - fully clear a players data file
+        * **/quests a/admin moddata reset <player> <questid>** - clear a players data for a specifc quest
+        * **/quests a/admin moddata start <player> <questid>** - start a quest for a player
+        * **/quests a/admin moddata complete <player> <questid>** - complete a quest for a player
+        * **/quests a/admin moddata clean** - clean quest progress files for quests which are no longer defined
+        * *These commands modify quest progress for players. Use them cautiously. Changes are irreversible.*
+    * **/quests a/admin types [type]** - view activated task types, and information on a specific one.
+    * **/quests a/admin info [quest]** - view loaded quests, and information on a specific one.
+    * **/quests a/admin reload** - reload Quests.
+    * **/quests a/admin config** - see config problems.
+    * **/quests a/admin update** - check for updates.
+    * **/quests a/admin wiki** - get a link to the wiki.
+
+## Permissions
+* `quests.command` - for basic commands
+* `quests.command.started` - for starting a random quest
+* `quests.admin` - for admin commands
+The following are dependent on specific quests & categories:
+* `quests.category.<category>` - permission to start quests within `<category>`, if `permission-required` for the category is set to `true`
+* `quests.quest.<quest-id>` - permission to start quest `<quest-id>`, if `permission-required` for the quest is set to `true`
