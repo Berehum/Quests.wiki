@@ -5,7 +5,7 @@
 [Tips](https://github.com/LMBishop/Quests/wiki/Tips)
 ### **Configuration**
 
-* [Creating A Quest Or Category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)
+* [Creating a Quest or Category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)
 
 * [Task Configuration Layout](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout)
 
