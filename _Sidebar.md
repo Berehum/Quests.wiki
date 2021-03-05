@@ -3,6 +3,8 @@
 [Getting Started](Getting-Started)
 
 [Tips](https://github.com/LMBishop/Quests/wiki/Tips)
+
+[Commands & Permissions](https://github.com/LMBishop/Quests/wiki/Commands-and-permissions)
 ### **Configuration**
 
 * [Creating a Quest or Category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)
