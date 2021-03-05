@@ -7,8 +7,6 @@
 
 * [Creating a Quest or Category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)
 
-* [Task Configuration Layout](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout)
-
 * [Global Configurations](https://github.com/LMBishop/Quests/wiki/Global-Configurations)
 
 * [Custom GUI Items](https://github.com/LMBishop/Quests/wiki/Custom-GUI-Items)
@@ -20,6 +18,8 @@
 ### **Task Types**
 
 * [Task Types](https://github.com/LMBishop/Quests/wiki/Task-Types)
+
+* [Task Configuration Layout](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout)
 
 * [New Task Type](https://github.com/LMBishop/Quests/wiki/New-Task-Type)
 
