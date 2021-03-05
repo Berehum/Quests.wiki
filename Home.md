@@ -1,33 +1,51 @@
-Welcome to the Quests Wiki
+***
 
-# Links
-## [Home / FAQs](https://github.com/LMBishop/Quests/wiki)
+### 🔨 ***This page is under construction***
 
-[Getting Started](Getting-Started)
-
-[Tips](https://github.com/LMBishop/Quests/wiki/Tips)
-### **Configuration**
-
+Refer to the following pages instead:
 * [Creating A Quest Or Category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)
-
 * [Task Configuration Layout](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout)
-
 * [Global Configurations](https://github.com/LMBishop/Quests/wiki/Global-Configurations)
-
 * [Configuration Problems](https://github.com/LMBishop/Quests/wiki/Configuration-Problems)
 
-* [Default Configuration](https://github.com/LMBishop/Quests/wiki/Default-configuration)
+These are also listed on the sidebar.
 
-### **Task Types**
+***
 
-* [Task Types](https://github.com/LMBishop/Quests/wiki/Task-Types)
+Welcome to the Quests Wiki!
 
-* [New Task Type](https://github.com/LMBishop/Quests/wiki/New-Task-Type)
+# FAQs
 
-### **Guides**
+**What task types are there?**
 
-* [Quest Progress in Scoreboard](https://github.com/LMBishop/Quests/wiki/Quest-Progress-in-Scoreboard)
+See [here](https://github.com/LMBishop/Quests/wiki/Task-Types). Follow the links there to see how to format them.
 
-### **Other**
+**Players are able to place blocks then break them to advance tasks! How do I stop this?**
 
-* [PlaceholderAPI](https://github.com/LMBishop/Quests/wiki/PlaceholderAPI)
+Take a look at the [blockbreakcertain task configuration](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#blockbreakcertain). You can enable CoreProtect functionality to detect if a player has placed a block, or enable the `reverse-if-broken` flag which will subtract from task progress if a block is placed.
+
+**How do I limit a quest to a certain world?**
+
+Most task types support world restrictions. Take a look at the [task configuration](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout) to see if your task does.
+
+**How do I organise quests in the GUI?**
+
+Quests can have a `sort-order`, which organises them within the GUI. You can see it [here](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#sort-order-optionssort-order).
+
+If you want to add custom elements to a quest GUI, you can refer to [this page](https://github.com/LMBishop/Quests/wiki/Custom-GUI-Items).
+
+**How to I only let specific players do specific quests?**
+
+Specific quests can have permissions enabled for them. Take a look at [this page](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#permission-required-optionspermission-required). Alternatively, entire categories can have permissions enabled.
+
+**Does this plugin support PlaceholderAPI?**
+
+Yes: https://github.com/LMBishop/Quests/wiki/PlaceholderAPI
+
+**How do I get quest progress on a scoreboard?**
+
+I have written a guide for this, which you can see [here](https://github.com/LMBishop/Quests/wiki/Quest-Progress-in-Scoreboard).
+
+**My players cannot start quests because it says they have reached the limit, however they have not! How do I fix this?**
+
+This problem occurs when you delete a quest on an active server and there are players who were midway through completing it. You can clean players quest progress files by running `/q a moddata clean`, however you should back them up first in case anything goes wrong.
