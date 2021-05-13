@@ -11,14 +11,22 @@ custom-elements:
         lore:
           - "&7This is a custom item which can be added"
           - "&7to your menus. This is purely cosmetic."
+          - ""
+          - "&7Two empty slots should follow."
         type: "DIAMOND_BLOCK"
-    1:
+    1:   # <--- start from slot 2
+      spacer: true # empty slot in GUI
+      repeat: 2 # repeats for 2 slots
+    3:   # <--- start from slot 4
       display:
-        name: "&cExample Custom Item (slots 2 - 5)"
+        name: "&cExample Custom Item (slots 4 - 7)"
         lore:
           - "&7This is a custom item which can be added"
-          - "&7to your menus, but in slot 2 and repeated"
+          - "&7to your menus, but in slot 4 and repeated"
           - "&73 times."
+          - "&7"
+          - "&7This will come after 2 empty slots."
+          - "&7"
           - "&7This is purely cosmetic."
         type: "NETHERRACK"
       repeat: 3 # repeats for 3 more slots
@@ -26,7 +34,7 @@ custom-elements:
 
 These custom elements take precedence over quest items, as quests and categories will fill empty slots once all the custom items have been set.
 
-![](https://i.imgur.com/XG0upMB.png)
+![Highly informative graphic](https://i.imgur.com/5odcqM9.png)
 
 To add a custom item within the quest menu itself, you must specify the category, or if categories are disabled you can specify "quests" instead:
 ```yaml
