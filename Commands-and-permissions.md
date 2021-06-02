@@ -23,6 +23,7 @@
     * **/quests a/admin config** - see config problems.
     * **/quests a/admin update** - check for updates.
     * **/quests a/admin wiki** - get a link to the wiki.
+    * **/quests a/admin about** - view plugin information.
 
 ## Permissions
 * `quests.command` - for basic commands
