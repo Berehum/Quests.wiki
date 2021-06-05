@@ -90,6 +90,18 @@ mobkillingblaze:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+**Alternative layout**
+```yaml
+mobkillingblazemultiple:
+  type: "mobkillingcertain"
+  amount: 10                            # amount of mobs to be killed
+  mob: BLAZE                            # name of mob
+  names:                                # (OPTIONAL) this only allows blazes called "&cInferno" OR "&6Furnace" - default: any name
+   - "&cInferno"
+   - "&6Furnace"
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
 ## dealdamage
 ```yaml
 dealdamage:
