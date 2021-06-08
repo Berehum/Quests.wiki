@@ -2,6 +2,8 @@
 * YAML (`yaml`)
 * MySQL (`mysql`)
 
+When changing storage systems, **the plugin must be restarted for the changes to have effect**.
+
 ### Flatfile
 #### YAML
 Storing player data in YAML files is the default storage method in Quests, and is a type of 'flatfile' storage.
