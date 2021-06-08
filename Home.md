@@ -6,6 +6,7 @@ Refer to the following pages instead:
 * [Creating A Quest Or Category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)
 * [Task Configuration Layout](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout)
 * [Global Configurations](https://github.com/LMBishop/Quests/wiki/Global-Configurations)
+* [Storage Providers](https://github.com/LMBishop/Quests/wiki/Storage-Providers)
 * [Configuration Problems](https://github.com/LMBishop/Quests/wiki/Configuration-Problems)
 
 These are also listed on the sidebar.
