@@ -313,6 +313,7 @@ mythicmobs:
   type: "mythicmobs_killing"
   amount: 1                             # amount of mobs to be killed
   name: "SkeletalKnight"                # internal name of mob (name in config - NOT display name)
+  level: 1                              # (OPTIONAL) the exact level the mob must be for it to count
   min-level: 1                          # (OPTIONAL) the minimum level the mob must be for it to count
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
