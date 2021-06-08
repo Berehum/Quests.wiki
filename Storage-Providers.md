@@ -1,0 +1,48 @@
+### Supported storage systems
+* YAML (`yaml`)
+* MySQL (`mysql`)
+
+### Flatfile
+#### YAML
+Storing player data in YAML files is the default storage method in Quests, and is a type of 'flatfile' storage.
+
+```yaml
+options:
+  ...
+  storage:
+    provider: "yaml"
+```
+Player data can be found inside `Quests/playerdata/` and can be modified as long as the server is not running. It is not recommended to try and alter these files while the server is online, as this could cause data consistency issues.
+
+### Network
+⚠️ **Using Quests on a BungeeCord network may lead to a possible race condition.** Allowing players to to connect directly to another server running Quests may result in the new server loading old data. This occurs as BungeeCord establishes a connection with the new server before disconnecting the player from the old one, leading to the new server loading player data before the old server has saved it.
+
+You may want to consider forcing players to switch servers through a hub server, or decreasing the autosave period. In either case, the race condition still exists; there is not an easy way to coordinate the loading/saving due to how BungeeCord works. **You must understand this warning before using Quests in this way.**
+#### MySQL
+Quests can connect to and store player data in a MySQL database. This is particularly useful if you want to have multiple servers use the same player data.
+```yaml
+options:
+  ...
+  storage:
+    provider: "mysql"
+```
+You must also configure the plugin to connect to the database.
+```yaml
+    database-settings:
+      network:
+        database: "minecraft"
+        username: "root"
+        password: ""
+        address: "localhost:3306"
+```
+The database specified in `database` **MUST** exist before connecting Quests to it. The `address` is given in the following format: `ip:port` (e.g `127.0.0.1:3306`).
+
+There are also some other options you can configure, as Quests uses HikariCP to manage its connections to the database. You can see descriptions of each option on the [HikariCP README](https://github.com/brettwooldridge/HikariCP).
+```yaml
+      connection-pool-settings:
+        maximum-pool-size: 8
+        minimum-idle: 8
+        maximum-lifetime: 1800000
+        connection-timeout: 5000
+      table-prefix: "quests_"
+```
