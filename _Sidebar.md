@@ -15,6 +15,8 @@
 
 * [Configuration Problems](https://github.com/LMBishop/Quests/wiki/Configuration-Problems)
 
+* [Storage Providers](https://github.com/LMBishop/Quests/wiki/Storage-Providers)
+
 * [Default Configuration](https://github.com/LMBishop/Quests/wiki/Default-configuration)
 
 ### **Task Types**
