@@ -1,6 +1,6 @@
-This shows you how to lay out the [task types](https://github.com/fatpigsarefat/Quests/wiki/Task-Types) in the config. This should be under the `tasks` section in the quest. _Make sure indentation is correct with the YAML file!_
+This shows you how to lay out the [task types](https://github.com/LMBishop/Quests/wiki/Task-Types) in the config. This should be under the `tasks` section in the quest. _Make sure indentation is correct with the YAML file!_
 
-Note: This list may not contain all task types. It will certantly not include third-party task types. [Click here](https://github.com/fatpigsarefat/Quests/wiki/Task-Types) to view all task types!
+**Note:** This list will not contain task types which were written by someone else. [Click here](https://github.com/LMBishop/Quests/wiki/Task-Types) to see the task types which come with the plugin.
 ## blockplace
 ```yaml
 building:
