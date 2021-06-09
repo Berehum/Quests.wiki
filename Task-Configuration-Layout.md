@@ -16,14 +16,19 @@ Place a set amount of a specific block.
 buildingstone:
   type: "blockplacecertain"
   amount: 10                            # amount of blocks to be placed
-  block: STONE                          # name of block (can be id or minecraft name)
+  block: STONE                          # name of block (minecraft name)
   data: 1                               # (OPTIONAL) data code
   reverse-if-broken: false              # (OPTIONAL) if true, blocks of same type broken will reverse progression (prevents silk-touch exploit)
-  use-similar-blocks: false             # (OPTIONAL) if true, this will ignore orientation of doors, logs etc.
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+The `data` field may not work on newer Spigot versions. Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names. 
+
+The `reverse-if-broken` field will subtract from the progress if the block of the same type is broken, rather than placed, which prevents players from breaking then placing the blocks.
+
 **Alternative layout**
+
+The alternative layout allows multiple blocks to be specified, which all count towards the progress.
 ```yaml
 buildingmultiple:
   type: "blockplacecertain"
@@ -32,11 +37,11 @@ buildingmultiple:
    - STONE
    - GOLD_ORE                           
   reverse-if-broken: false              # (OPTIONAL) if true, blocks of same type broken will reverse progression (prevents silk-touch exploit)
-  use-similar-blocks: false             # (OPTIONAL) if true, this will ignore orientation of doors, logs etc.
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## blockbreak
+## `blockbreak`
+Break a set amount of blocks.
 ```yaml
 mining:
   type: "blockbreak"
@@ -44,7 +49,8 @@ mining:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## blockbreakcertain
+## `blockbreakcertain`
+Break a set amount of a specific block.
 ```yaml
 miningstone:
   type: "blockbreakcertain"
@@ -54,11 +60,18 @@ miningstone:
   reverse-if-placed: false              # (OPTIONAL) if true, blocks of same type placed will reverse progression (prevents silk-touch exploit)
   check-coreprotect: false              # (OPTIONAL) if true and CoreProtect is present, the plugin will check its logs for player placed blocks
   check-coreprotect-time: 3600          # (OPTIONAL) time in seconds for the maximum logging period to check
-  use-similar-blocks: false             # (OPTIONAL) if true, this will ignore orientation of doors, logs etc.
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+The `data` field may not work on newer Spigot versions. Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names. 
+
+The `reverse-if-broken` field will subtract from the progress if the block of the same type is broken, rather than placed, which prevents players from breaking then placing the blocks.
+
+Using `check-coreprotect` requires the CoreProtect plugin installed, and requires `check-coreprotect-time` to also be specified. Quests will query CoreProtect when a block is broken to see if any other player has placed a block there. There is a short delay when a player places a block and when it is recorded in CoreProtect, so this may not function as expected in creative mode, where block breaking is instant.
+
 **Alternative layout**
+
+The alternative layout allows multiple blocks to be specified, which all count towards the progress.
 ```yaml
 miningmultiple:
   type: "blockbreakcertain"
@@ -69,11 +82,11 @@ miningmultiple:
   reverse-if-broken: false              # (OPTIONAL) if true, blocks of same type broken will reverse progression (prevents silk-touch exploit)
   check-coreprotect: false              # (OPTIONAL) if true and CoreProtect is present, the plugin will check its logs for player placed blocks
   check-coreprotect-time: 3600          # (OPTIONAL) time in seconds for the maximum logging period to check
-  use-similar-blocks: false             # (OPTIONAL) if true, this will ignore orientation of doors, logs etc.
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## mobkilling
+## `mobkilling`
+Kill a set amount of entities.
 ```yaml
 mobkilling:
   type: "mobkilling"
@@ -82,7 +95,9 @@ mobkilling:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## mobkillingcertain
+Not specifying the `hostile` field will result in both hostile and non-hostile mobs counting towards progress.
+## `mobkillingcertain`
+Kill a set amount of a specific entity type.
 ```yaml
 mobkillingblaze:
   type: "mobkillingcertain"
@@ -92,7 +107,10 @@ mobkillingblaze:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+Ensure any colour codes in the `name` of the entity are specified, otherwise the match will not work. For a list of entities, [click here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
 **Alternative layout**
+
+The alternative layout allows multiple names to be specified, which all count towards the progress.
 ```yaml
 mobkillingblazemultiple:
   type: "mobkillingcertain"
@@ -104,7 +122,8 @@ mobkillingblazemultiple:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## dealdamage
+## `dealdamage`
+Deal a certain amount of damage.
 ```yaml
 dealdamage:
   type: "dealdamage"
@@ -112,7 +131,9 @@ dealdamage:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## fishing
+Damage is measured in HP, 1 heart = 2 HP. A player has 20 HP by default, with no status effects applied.
+## `fishing`
+Catch a set amount of items from the sea.
 ```yaml
 fishing:
   type: "fishing"
@@ -120,7 +141,8 @@ fishing:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## playerkilling
+## `playerkilling`
+Kill a set amount of players.
 ```yaml
 playerkilling:
   type: "playerkilling"
@@ -128,15 +150,17 @@ playerkilling:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## walking
+## `walking`
+Walk a set distance.
 ```yaml
 walking:
   type: "walking"
-  distance: 1000                        # distance in block travelled
+  distance: 1000                        # distance in blocks travelled
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## inventory
+## `inventory`
+Obtain a set of items.
 ```yaml
 beef:
   type: "inventory"
@@ -148,7 +172,12 @@ beef:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+The `data` field may not work on newer Spigot versions. Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names. 
+
+The `update-progress` field is default to false as it may have a performance impact to continuously count items in the players inventory and update their progress with it. 
+
 **Alternative layout**
+The alternative layout allows for more exact item specification, with a certain name, lore, enchantments etc.
 ```yaml
 beef:
   type: "inventory"
@@ -164,7 +193,8 @@ beef:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## enchanting
+## `enchanting`
+Enchant a certain amount of items.
 ```yaml
 enchanting:
   type: "enchanting"
@@ -172,7 +202,8 @@ enchanting:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## expearn
+## `expearn`
+Earn a set amount of exp after starting the quest.
 ```yaml
 expearn:
   type: "expearn"
@@ -180,7 +211,8 @@ expearn:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## position
+## `position`
+Reach a set of co-ordinates.
 ```yaml
 position:
   type: "position"
@@ -190,7 +222,9 @@ position:
   world: world                          # name of world
   distance-padding: 10                  # (OPTIONAL) padding zone in meters/blocks - this will allow within 10 blocks of 0, 0, 0 - default = 0
 ```
-## distancefrom
+The `distance-padding` option allows players to not have to stand in the exact position. It is recommended to have it set to at least 1.
+## `distancefrom`
+Be a set distance away from certain co-ordinates.
 ```yaml
 distancefrom:
   type: "distancefrom"
@@ -200,13 +234,16 @@ distancefrom:
   world: world                          # name of world
   distance: 10                          # required distance from coordinates
 ```
-## playtime
+The `distance` is measured in a circle around the co-ordinates.
+## `playtime`
+Play for a certain amount of time.
 ```yaml
 playtime:
   type: "playtime"
   minutes: 10                           # amount of minutes played
 ```
-## breeding
+## `breeding`
+Breed a set amount of animals.
 ```yaml
 breeding:
   type: "breeding"
@@ -214,7 +251,8 @@ breeding:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## brewing
+## `brewing`
+Brew a set amount of potions.
 ```yaml
 brewing:
   type: "brewing"
@@ -222,7 +260,8 @@ brewing:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## milking
+## `milking`
+Milk a set amount of cows.
 ```yaml
 milking:
   type: "milking"
@@ -230,7 +269,8 @@ milking:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## shearing
+## `shearing`
+Shear a set amount of sheep.
 ```yaml
 shearing:
   type: "shearing"
@@ -238,7 +278,8 @@ shearing:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## taming
+## `taming`
+Tame a set amount of animals.
 ```yaml
 taming:
   type: "taming"
@@ -246,13 +287,15 @@ taming:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## permission
+## `permission`
+Test if a player has a permission.
 ```yaml
 permission:
   type: "permission"
   permission: "some.permission.name"    # permission required to be marked as complete
 ```
-## command
+## `command`
+Execute a specific command.
 ```yaml
 command:
   type: "command"
@@ -261,7 +304,9 @@ command:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## citizens_deliver
+This task may not work for commands not registered (i.e commands made with plugins like DeluxeMenu).
+## `citizens_deliver`
+Deliver a set of items to a NPC.
 ```yaml
 citizensdeliver:
   type: "citizens_deliver"
@@ -273,7 +318,10 @@ citizensdeliver:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+The `data` field may not work on newer Spigot versions. Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names. 
+
 **Alternative layout**
+The alternative layout allows for more exact item specification, with a certain name, lore, enchantments etc.
 ```yaml
 beef:
   type: "citizens_deliver"
@@ -289,7 +337,8 @@ beef:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## citizens_interact
+## `citizens_interact`
+Interact with (right-click) an NPC.
 ```yaml
 citizensinteract:
   type: "citizens_interact"
@@ -297,19 +346,22 @@ citizensinteract:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## askyblock_level
+## `askyblock_level`
+Reach a certain island level using ASkyBlock.
 ```yaml
 askyblock:
   type: "askyblock_level"
   level: 10                             # island level needed
 ```
-## uskyblock_level
+## `uskyblock_level`
+Reach a certain island level using uSkyBlock.
 ```yaml
 uskyblock:
   type: "uskyblock_level"
   level: 10                             # island level needed
 ```
-## mythicmobs_killing
+## `mythicmobs_killing`
+Kill a set amount of a MythicMobs entity.
 ```yaml
 mythicmobs:
   type: "mythicmobs_killing"
@@ -320,19 +372,23 @@ mythicmobs:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## bentobox_level
+The `level` and `min-level` fields should not be specified together. The `name` field is the name of the mob in the configuration (i.e the name you use to spawn the mob).
+## `bentobox_level`
+Reach a certain island level in the level addon for BentoBox.
 ```yaml
 bentobox:
   type: "bentobox_level"
   level: 20                             # minimum island level needed
 ```
-## iridiumskyblock_value
+## `iridiumskyblock_value`
+Reach a certain island value for IridiumSkyblock.
 ```yaml
 iridiumskyblock:
   type: "iridiumskyblock_value"
   value: 20                             # minimum island value needed
 ```
-## placeholderapi_evaluate
+## `placeholderapi_evaluate`
+Parse any placeholder and evaluate its result.
 ```yaml
 papieval:
   type: "placeholderapi_evaluate"
@@ -342,37 +398,42 @@ papieval:
    - "world"
 ```
 **Alternative layout**
+
+The alternative layout allows mathematical comparisons to be done on the placeholder result.
 ```yaml
 papieval:
   type: "placeholderapi_evaluate"
   placeholder: "%player_empty_slots%"   # placeholder string
   evaluates: "20"                       # number to compare to
   operator: "GREATER_THAN"              # (OPTIONAL) numerical operator, "evaluates" MUST be an integer
-                                        #            valid operators: GREATER_THAN, LESS_THAN, 
-                                        #            GREATER_THAN_OR_EQUAL_TO, LESS_THAN_OR_EQUAL_TO
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## essentials_balance
+The following values for `operator` are allowed: `GREATER_THAN` (>), `LESS_THAN` (<), `GREATER_THAN_OR_EQUAL_TO` (>=), `LESS_THAN_OR_EQUAL_TO` (<=). Ensure the outcome of `placeholder` is an integer.
+## `essentials_balance`
+Reach a certain balance.
 ```yaml
 essentialsbalance:
   type: "essentials_balance"
   amount: 1000                          # amount of money to reach
 ```
-## essentials_moneyearn
+## `essentials_moneyearn`
+Earn a certain amount of money.
 ```yaml
 essentialsbalance:
   type: "essentials_moneyearn"
   amount: 1000                          # amount of money to earn
 ```
-## shopguiplus_buycertain
+## `shopguiplus_buycertain`
+Buy something from a ShopGUI+ shop.
 ```yaml
 shopguiplusbuy:
   type: "shopguiplus_buycertain"
   id: "item_id"                         # shopgui+ id of item to buy
   amount: 1000                          # amount of thing to buy
 ```
-## shopguiplus_sellcertain
+## `shopguiplus_sellcertain`
+Sell something to a ShopGUI+ shop.
 ```yaml
 shopguiplussell:
   type: "shopguiplus_sellcertain"
