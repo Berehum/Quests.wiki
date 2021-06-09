@@ -1,4 +1,4 @@
-Welcome to the Quests Wiki!
+Welcome to the Quests Wiki! Please use the sidebar for navigation around the wiki. 
 
 # FAQs
 
