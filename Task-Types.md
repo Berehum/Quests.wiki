@@ -15,7 +15,7 @@ The following Task Types come with the plugin and are activated automatically:
 * **[expearn](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#expearn)** - Earn a set amount of exp after starting the quest.
 * **[position](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#position)** - Reach a set of co-ordinates.
 * **[distancefrom](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#distancefrom)** - Be a set distance away from certain co-ordinates.
-* **[playtime](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#playtime)** - Track the amount of playing time a user has been on
+* **[playtime](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#playtime)** - Play for a certain amount of time.
 * **[breeding](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#breeding)** - Breed a set amount of animals.
 * [PLANNED] **farming** - Farm a set amount of crops.
 * **[brewing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#brewing)** - Brew a set amount of potions.
