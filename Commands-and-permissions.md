@@ -15,7 +15,6 @@
         * **/quests a/admin moddata reset <player> <questid>** - clear a players data for a specifc quest
         * **/quests a/admin moddata start <player> <questid>** - start a quest for a player
         * **/quests a/admin moddata complete <player> <questid>** - complete a quest for a player
-        * **/quests a/admin moddata clean** - clean quest progress files for quests which are no longer defined
         * *These commands modify quest progress for players. Use them cautiously. Changes are irreversible.*
     * **/quests a/admin types [type]** - view activated task types, and information on a specific one.
     * **/quests a/admin info [quest]** - view loaded quests, and information on a specific one.
@@ -27,7 +26,7 @@
 
 ## Permissions
 * `quests.command` - for basic commands
-* `quests.command.started` - for starting a random quest
+* `quests.command.random` - for starting a random quest
 * `quests.admin` - for admin commands
 
 The following are dependent on specific quests & categories:
