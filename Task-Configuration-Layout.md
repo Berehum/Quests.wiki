@@ -1,7 +1,8 @@
 This shows you how to lay out the [task types](https://github.com/LMBishop/Quests/wiki/Task-Types) in the config. This should be under the `tasks` section in the quest. _Make sure indentation is correct with the YAML file!_
 
 **Note:** This list will not contain task types which were written by someone else. [Click here](https://github.com/LMBishop/Quests/wiki/Task-Types) to see the task types which come with the plugin.
-## blockplace
+## `blockplace`
+Place a set amount of blocks.
 ```yaml
 building:
   type: "blockplace"
@@ -9,7 +10,8 @@ building:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## blockplacecertain
+## `blockplacecertain`
+Place a set amount of a specific block.
 ```yaml
 buildingstone:
   type: "blockplacecertain"
