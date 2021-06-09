@@ -1,4 +1,3 @@
-# Quest layout
 Each file inside the 'quests' subfolder represents a single quest. The name of the file represents the quest ID and MUST be alphanumeric (excluding the .yml extension)
 
 To see an example, follow this [link](https://github.com/LMBishop/Quests/blob/master/src/main/resources/quests/example1.yml).
