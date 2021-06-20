@@ -1,5 +1,6 @@
 # Non-dependent Task Types
-The following Task Types come with the plugin and are activated automatically:
+The following Task Types come with the plugin and are activated automatically
+### Spigot
 * **[blockplace](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#blockplace)** - Place a set amount of blocks.
 * **[blockplacecertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#blockplacecertain)** - Place a set amount of a specific block.
 * **[blockbreak](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#blockbreak)** - Break a set amount of blocks.
