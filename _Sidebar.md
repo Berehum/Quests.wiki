@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://leonardobishop.com/artwork/questcompass2-256.png" width="200" height="200"><br>
+<img src="https://leonardobishop.com/artwork/questcompass2-256.png" width="300" height="300"><br>
 </p>
 
 ## [Home / FAQs](https://github.com/LMBishop/Quests/wiki)
