@@ -21,6 +21,10 @@
 
 * [Task Types](https://github.com/LMBishop/Quests/wiki/Task-Types)
 * [Task Configuration Layout](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout)
+
+### **API**
+
+* [API](https://github.com/LMBishop/Quests/wiki/API)
 * [New Task Type](https://github.com/LMBishop/Quests/wiki/New-Task-Type)
 
 ### **Guides**
