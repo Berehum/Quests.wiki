@@ -29,7 +29,7 @@ Quests handles the completion of all tasks within a quest and dispatches rewards
 Attempting to register a task type after the registration period has closed will throw a `IllegalStateException`. The registration period closes and quests are loaded after every plugin has finished loading (on the first server [tick](https://github.com/LMBishop/Quests/blob/master/src/main/java/com/leonardobishop/quests/Quests.java#L129)). 
 
 ## Writing a new Task Type
-Your new Task Type must extend the [`TaskType`](https://github.com/LMBishop/Quests/blob/master/src/main/java/com/leonardobishop/quests/quest/tasktype/TaskType.java) class. **`TaskType` implements `Listener` and automatically registers as an event listener.** Your subclass must pass the name of the Task Type into the constructor, and optionally the authors name and a brief description of the task. 
+Your new Task Type must extend the [`TaskType`](https://github.com/LMBishop/Quests/blob/master/src/main/java/com/leonardobishop/quests/quest/tasktype/TaskType.java) class. **`BukkitTaskType` implements `Listener` and automatically registers as an event listener if used with the `BukkitTaskTypeManager`.** Your subclass must pass the name of the Task Type into the constructor, and optionally the authors name and a brief description of the task. 
 
 Example:
 ```java
