@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://leonardobishop.com/artwork/questcompass2-256.png" width="200" height="200"><br>
+</p>
+
 ## [Home / FAQs](https://github.com/LMBishop/Quests/wiki)
 
 [Getting Started](Getting-Started)
@@ -6,25 +10,17 @@
 
 [Commands & Permissions](https://github.com/LMBishop/Quests/wiki/Commands-and-permissions)
 ### **Configuration**
-
 * [Creating a Quest or Category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)
-
 * [Global Configurations](https://github.com/LMBishop/Quests/wiki/Global-Configurations)
-
 * [Custom GUI Items](https://github.com/LMBishop/Quests/wiki/Custom-GUI-Items)
-
 * [Configuration Problems](https://github.com/LMBishop/Quests/wiki/Configuration-Problems)
-
 * [Storage Providers](https://github.com/LMBishop/Quests/wiki/Storage-Providers)
-
 * [Default Configuration](https://github.com/LMBishop/Quests/wiki/Default-configuration)
 
 ### **Task Types**
 
 * [Task Types](https://github.com/LMBishop/Quests/wiki/Task-Types)
-
 * [Task Configuration Layout](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout)
-
 * [New Task Type](https://github.com/LMBishop/Quests/wiki/New-Task-Type)
 
 ### **Guides**
