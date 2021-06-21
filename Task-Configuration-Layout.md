@@ -187,9 +187,35 @@ beef:
     lore:
      - "&7This is a special type of beef"
   amount: 8                             # amount of item needed
-  data: 0                               # (OPTIONAL) data code
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
   update-progress: false                # (OPTIONAL) update the progress in the GUI - (may cause unnessecary saves to disk)
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+## `inventory`
+Obtain a set of items.
+```yaml
+compass:
+  type: "crafting"
+  item: COMPASS                         # name of item (can be id or minecraft name)
+  amount: 5                             # amount of item needed
+  data: 0                               # (OPTIONAL) data code
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+The `data` field may not work on newer Spigot versions. Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names.
+
+**Alternative layout**
+The alternative layout allows for more exact item specification, with a certain name, lore, enchantments etc.
+```yaml
+compass:
+  type: "crafting"
+  item:                                 # SPECIFIC item with name and lore
+    name: "&cSuper Compass"
+    type: "COMPASS"
+    lore:
+     - "&7This is special compass with a fancy name"
+  amount: 5                             # amount of item needed
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
@@ -330,9 +356,8 @@ beef:
     name: "&cSpecial Beef"
     type: "RAW_BEEF"
     lore:
-     = "&7This is a special type of beef"
+     - "&7This is a special type of beef"
   amount: 8                             # amount of item needed
-  data: 0                               # (OPTIONAL) data code
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
