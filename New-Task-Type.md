@@ -51,7 +51,7 @@ It is recommended that  you set your event priority to `MONITOR` (only if you do
 @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
 ```
 ### Configuration
-Quests will load the configuration of each task into a `HashMap` in the [`Task`](https://github.com/LMBishop/Quests/blob/master/common/src/main/java/com/leonardobishop/quests/quest/Task.java) class. Server owners define their task configuration in the quest config, for example:
+Quests will load the configuration of each task into a `HashMap` in the [`Task`](https://github.com/LMBishop/Quests/blob/master/common/src/main/java/com/leonardobishop/quests/common/quest/Task.java) class. Server owners define their task configuration in the quest config, for example:
 ```yaml
 tasks:
   mining:
