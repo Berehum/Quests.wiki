@@ -33,7 +33,7 @@ Your new Task Type must extend the [`TaskType`](https://github.com/LMBishop/Ques
 
 Example:
 ```java
-public final class MiningTaskType extends TaskType {
+public final class MiningTaskType extends BukkitTaskType {
 
     public MiningTaskType() {
         super("blockbreak", "LMBishop", "Break a set amount of blocks.");
