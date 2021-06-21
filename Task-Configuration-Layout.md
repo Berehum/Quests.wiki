@@ -192,8 +192,8 @@ beef:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-## `inventory`
-Obtain a set of items.
+## `crafting`
+Craft a specific item.
 ```yaml
 compass:
   type: "crafting"
