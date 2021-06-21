@@ -1,1 +1,1 @@
-Click [here](https://github.com/LMBishop/Quests/tree/master/src/main/resources)
+Click [here](https://github.com/LMBishop/Quests/tree/master/bukkit/src/main/resources/resources/bukkit)
