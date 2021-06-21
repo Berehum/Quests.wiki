@@ -119,7 +119,7 @@ Now, we must create two files `ontrack.yml` and `ontrackend.yml`. This will swit
 /AnimatedScoreboard/triggers/ontrack.yml
 ```
 ```yaml
-event: com.leonardobishop.quests.api.events.PlayerStartTrackQuestEvent
+event: com.leonardobishop.quests.bukkit.api.event.PlayerStartTrackQuestEvent
 target-player: getPlayer
 trigger-scoreboard: questtrack
 ```
@@ -128,7 +128,7 @@ This will switch to the `questtrack` scoreboard when a quest is tracked.
 /AnimatedScoreboard/triggers/ontrackend.yml
 ```
 ```yaml
-event: com.leonardobishop.quests.api.events.PlayerStopTrackQuestEvent
+event: com.leonardobishop.quests.bukkit.api.event.PlayerStopTrackQuestEvent
 target-player: getPlayer
 trigger-scoreboard: defaultscoreboard
 ```
