@@ -12,6 +12,7 @@ The following Task Types come with the plugin and are activated automatically
 * **[playerkilling](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#playerkilling)** - Kill a set amount of players.
 * **[walking](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#walking)** - Walk a set distance.
 * **[inventory](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#inventory)** - Obtain a set of items.
+* **[crafting](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#crafting)** - Craft a specific item.
 * **[enchanting](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#enchanting)** - Enchant a certain amount of items.
 * **[expearn](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#expearn)** - Earn a set amount of exp after starting the quest.
 * **[position](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#position)** - Reach a set of co-ordinates.
