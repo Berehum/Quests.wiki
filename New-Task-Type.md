@@ -29,7 +29,7 @@ Quests handles the completion of all tasks within a quest and dispatches rewards
 Attempting to register a task type after the registration period has closed will throw a `IllegalStateException`. The registration period closes and quests are loaded after every plugin has finished loading (on the first server [tick](https://github.com/LMBishop/Quests/blob/master/src/main/java/com/leonardobishop/quests/Quests.java#L129)). 
 
 ## Writing a new Task Type
-Your new Task Type must extend the [`TaskType`](https://github.com/LMBishop/Quests/blob/master/src/main/java/com/leonardobishop/quests/common/quest/tasktype/TaskType.java) class. **`BukkitTaskType` implements `Listener` and automatically registers as an event listener if used with the `BukkitTaskTypeManager`.** Your subclass must pass the name of the Task Type into the constructor, and optionally the authors name and a brief description of the task. 
+Your new Task Type must extend the [`TaskType`](https://github.com/LMBishop/Quests/blob/master/common/src/main/java/com/leonardobishop/quests/common/tasktype/TaskType.java) class. **`BukkitTaskType` implements `Listener` and automatically registers as an event listener if used with the `BukkitTaskTypeManager`.** Your subclass must pass the name of the Task Type into the constructor, and optionally the authors name and a brief description of the task. 
 
 Example:
 ```java
@@ -51,7 +51,7 @@ It is recommended that  you set your event priority to `MONITOR` (only if you do
 @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
 ```
 ### Configuration
-Quests will load the configuration of each task into a `HashMap` in the [`Task`](https://github.com/LMBishop/Quests/blob/master/src/main/java/com/leonardobishop/quests/quest/Task.java) class. Server owners define their task configuration in the quest config, for example:
+Quests will load the configuration of each task into a `HashMap` in the [`Task`](https://github.com/LMBishop/Quests/blob/master/common/src/main/java/com/leonardobishop/quests/quest/Task.java) class. Server owners define their task configuration in the quest config, for example:
 ```yaml
 tasks:
   mining:
@@ -66,7 +66,7 @@ configValues = {type="blockbreakcertain";amount=81;block="GOLD_ORE"}
 These values can be accessed through `Task#getConfigValue(String)`. You can also specify a default value to be returned if a server owner has not defined a value with `Task#getConfigValue(String, String)`.
 
 ### Implementing methods
-The [`TaskType`](https://github.com/LMBishop/Quests/blob/master/src/main/java/com/leonardobishop/quests/common/quest/tasktype/TaskType.java) class has some methods which can be optionally overridden. 
+The [`TaskType`](https://github.com/LMBishop/Quests/blob/master/common/src/main/java/com/leonardobishop/quests/common/tasktype/TaskType.java) class has some methods which can be optionally overridden. 
 
 The `onReady()` method is called when the server has registered all quests to your task type.
 
