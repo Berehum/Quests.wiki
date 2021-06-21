@@ -36,10 +36,6 @@ Yes: https://github.com/LMBishop/Quests/wiki/PlaceholderAPI
 
 I have written a guide for this, which you can see [here](https://github.com/LMBishop/Quests/wiki/Quest-Progress-in-Scoreboard).
 
-**Q. My players cannot start quests because it says they have reached the limit, however they have not! How do I fix this?**
-
-This problem occurs when you delete a quest on an active server and there are players who were midway through completing it. You can clean players quest progress files by running `/q a moddata clean`, however you should back them up first in case anything goes wrong.
-
 **Q. I found a bug or have a feature request! Where do I report it?**
 
 Great! Go [here](https://github.com/LMBishop/Quests/issues) to report bugs or create feature requests. Please avoid using Spigot's discussion pages or Discord for requests as I will most likely forget about it!
