@@ -108,6 +108,7 @@ mobkillingblaze:
    - "world"
 ```
 Ensure any colour codes in the `name` of the entity are specified, otherwise the match will not work. For a list of entities, [click here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
+
 **Alternative layout**
 
 The alternative layout allows multiple names to be specified, which all count towards the progress.
@@ -177,6 +178,7 @@ The `data` field may not work on newer Spigot versions. Please see [this list](h
 The `update-progress` field is default to false as it may have a performance impact to continuously count items in the players inventory and update their progress with it. 
 
 **Alternative layout**
+
 The alternative layout allows for more exact item specification, with a certain name, lore, enchantments etc.
 ```yaml
 beef:
@@ -206,6 +208,7 @@ compass:
 The `data` field may not work on newer Spigot versions. Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names.
 
 **Alternative layout**
+
 The alternative layout allows for more exact item specification, with a certain name, lore, enchantments etc.
 ```yaml
 compass:
@@ -347,6 +350,7 @@ citizensdeliver:
 The `data` field may not work on newer Spigot versions. Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names. 
 
 **Alternative layout**
+
 The alternative layout allows for more exact item specification, with a certain name, lore, enchantments etc.
 ```yaml
 beef:
