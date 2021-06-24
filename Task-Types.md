@@ -9,6 +9,7 @@ The following Task Types come with the plugin and are activated automatically
 * **[mobkillingcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#mobkillingcertain)** - Kill a set amount of a specific entity type.
 * **[dealdamage](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#dealdamage)** - Deal a certain amount of damage.
 * **[fishing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#fishing)** - Catch a set amount of items from the sea.
+* **[fishingcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#fishingcertain)** - Catch a set amount of a specific item from the sea.
 * **[playerkilling](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#playerkilling)** - Kill a set amount of players.
 * **[walking](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#walking)** - Walk a set distance.
 * **[inventory](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#inventory)** - Obtain a set of items.
