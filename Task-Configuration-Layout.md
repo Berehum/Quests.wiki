@@ -142,6 +142,16 @@ fishing:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+## `fishingcertain`
+Catch a set amount of a specific item from the sea.
+```yaml
+fishingcertain:
+  type: "fishingcertain"
+  item: PUFFERFISH                      # type of item caught
+  amount: 10                            # amount of item caught
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
 ## `playerkilling`
 Kill a set amount of players.
 ```yaml
