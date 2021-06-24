@@ -21,6 +21,7 @@ Jump to section:
   - [Repeatable](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#repeatable-optionsrepeatable)
   - [Cooldown](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#cooldown-optionscooldown)
   - [Sort order](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#sort-order-optionssort-order)
+  - [Autostart](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#sort-order-optionsautostart)
 
 ## Quest ID
 The quest ID is the name of the file (excluding .yml extension) and must alphanumeric and unique. This ID is used as the reference in commands, players' quest progress file and in placeholders.
@@ -155,7 +156,14 @@ options:
   ..
   sort-order: 1
 ```
+### Autostart (`options.autostart`)
+**Optional.** Whether or not the quest should automatically be started. This is similar to enabling quest autostart for the entire plugin, but specific only to this quest, meaning it cannot be cancelled and counts towards the players quest started limit.
 
+```yaml
+options:
+  ..
+  autostart: true
+```
 # Example of a category
 ### Information
 Categories are stored in the main file (config.yml).
