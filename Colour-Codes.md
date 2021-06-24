@@ -1,4 +1,4 @@
-You can use colour codes as part of your customisation of plugin messages, display items, and in task configuration themselves.
+You can use colour codes anywhere the plugin accepts a message (plugin messages, display items, and in task configurations themselves).
 
 Your server version dictates which codes are allowed:
 |  | Before 1.16 | 1.16+ |
