@@ -21,7 +21,7 @@ Jump to section:
   - [Repeatable](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#repeatable-optionsrepeatable)
   - [Cooldown](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#cooldown-optionscooldown)
   - [Sort order](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#sort-order-optionssort-order)
-  - [Autostart](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#sort-order-optionsautostart)
+  - [Autostart](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#autostart-optionsautostart)
 
 ## Quest ID
 The quest ID is the name of the file (excluding .yml extension) and must alphanumeric and unique. This ID is used as the reference in commands, players' quest progress file and in placeholders.
