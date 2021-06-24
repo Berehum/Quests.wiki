@@ -152,6 +152,7 @@ fishingcertain:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names. 
 ## `playerkilling`
 Kill a set amount of players.
 ```yaml
