@@ -1,3 +1,7 @@
+Jump to section:
+* [Using Colour Codes](#using-colour-codes)
+* [Using Hexadecimal Colour](#using-hexadecimal-colour)
+
 You can use colour codes anywhere the plugin accepts a message (plugin messages, display items, and in task configurations themselves).
 
 Your server version dictates which codes are allowed:
