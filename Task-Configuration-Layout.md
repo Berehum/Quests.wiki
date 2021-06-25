@@ -149,6 +149,7 @@ fishingcertain:
   type: "fishingcertain"
   item: PUFFERFISH                      # type of item caught
   amount: 10                            # amount of item caught
+  data: 3                               # (OPTIONAL) data code of item caught
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
