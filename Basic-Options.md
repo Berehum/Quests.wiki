@@ -15,6 +15,13 @@ options:
 ```
 To define a sound, choose one from [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) (1.9+) or [this list](https://helpch.at/docs/1.8.8/index.html?org/bukkit/Sound.html) (1.8).
 
+To not have a sound play, you can leave the string blank (i.e `""`), for example:
+```yaml
+options:
+  ...
+  sounds:
+    quest-start: ""
+```
 You can choose a specific pitch and volume by including them in the following format `SOUND:PITCH:VOLUME`. Note that the pitch is any float between 0.5 and 2 (inclusively), and the volume must be greater than 0. The volume only changes how far out the sound can be heard by the player, not the actual volume played back on the client.
 
 **Examples (1.9+):**
