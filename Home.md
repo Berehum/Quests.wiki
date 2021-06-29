@@ -1,4 +1,4 @@
-<img align="left" alt="Quests logo" width="100" src="https://leonardobishop.com/artwork/questcompass2-256.png">
+<img align="left" alt="Quests logo" width="130" src="https://leonardobishop.com/artwork/questcompass2-256.png">
 
 # Quests
 
