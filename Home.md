@@ -10,6 +10,8 @@ Welcome to the Quests Wiki! Please use the sidebar for navigation around the wik
 - [Task Types](https://github.com/LMBishop/Quests/wiki/Task-Types)
 - [PlaceholderAPI](https://github.com/LMBishop/Quests/wiki/PlaceholderAPI)
 
+Spot a mistake or ambiguous information? Please report it to: https://github.com/LMBishop/Quests/issues
+
 ## FAQs
 
 **Q. What task types are there?**
