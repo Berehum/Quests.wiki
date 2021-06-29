@@ -1,10 +1,8 @@
-<img align="left" alt="Quests logo" width="130" src="https://leonardobishop.com/artwork/questcompass2-256.png">
-
 # Quests
 
 Welcome to the Quests Wiki! Please use the sidebar for navigation around the wiki. 
 
-# FAQs
+## FAQs
 
 **Q. What task types are there?**
 
