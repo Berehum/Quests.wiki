@@ -1,3 +1,7 @@
+<img align="left" alt="Quests logo" width="100" src="https://leonardobishop.com/artwork/questcompass2-256.png">
+
+# Quests
+
 Welcome to the Quests Wiki! Please use the sidebar for navigation around the wiki. 
 
 # FAQs
