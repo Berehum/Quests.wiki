@@ -54,4 +54,4 @@ Great! Go [here](https://github.com/LMBishop/Quests/issues) to report bugs or cr
 
 **Q. I have a sizeable portion of money and I feel the need to donate it to you, where do I go?**
 
-That's nice of you, but I do not accept donations. Consider donating some of [your time](https://github.com/LMBishop/Quests/pulls) instead?
+Consider giving your money to [Mind](https://www.mind.org.uk/donate); [Help for Heroes](https://www.helpforheroes.org.uk/donate-online/); [Cancer Research UK](https://www.cancerresearchuk.org/); or, any other good cause in your country/local area. Or, if you are programmatically gifted, donating some of [your time](https://github.com/LMBishop/Quests/pulls) instead.
