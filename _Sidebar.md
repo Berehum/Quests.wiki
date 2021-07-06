@@ -15,8 +15,9 @@
 * [Custom GUI Items](https://github.com/LMBishop/Quests/wiki/Custom-GUI-Items)
 * [Configuration Problems](https://github.com/LMBishop/Quests/wiki/Configuration-Problems)
 * [Storage Providers](https://github.com/LMBishop/Quests/wiki/Storage-Providers)
-* [Default Configuration](https://github.com/LMBishop/Quests/wiki/Default-configuration)
+* [Defining Items](https://github.com/LMBishop/Quests/wiki/Defining-Items)
 * [Colour Codes](https://github.com/LMBishop/Quests/wiki/Colour-Codes)
+* [Default Configuration](https://github.com/LMBishop/Quests/wiki/Default-configuration)
 
 ### **Task Types**
 
