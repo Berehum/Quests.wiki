@@ -206,6 +206,7 @@ beef:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+Please see [this page](https://github.com/LMBishop/Quests/wiki/Defining-Items) for more information on specifying items within Quests, and for instructions on how to add different attributes such as unbreakable or hidden enchantments.
 ## `crafting`
 Craft a specific item.
 ```yaml
@@ -378,6 +379,7 @@ beef:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+Please see [this page](https://github.com/LMBishop/Quests/wiki/Defining-Items) for more information on specifying items within Quests, and for instructions on how to add different attributes such as unbreakable or hidden enchantments.
 ## `citizens_interact`
 Interact with (right-click) an NPC.
 ```yaml
