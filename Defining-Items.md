@@ -14,6 +14,7 @@ Field|Required|Notes|Minecraft Version|Example
 `unbreakable`|❌|-|1.13+|[Jump](#unbreakable-return)
 `attributemodifiers`|❌|The UUID should always be specified otherwise the server will randomly generate one on each restart causing items already existing in the world to not be recognised by the plugin. Full list of attributes [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html) and operations [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html).|1.13+|[Jump](#attributemodifiers-return)
 `custommodeldata`|❌|-|1.14+|[Jump](#custommodeldata-return)
+`owner-[...]`|❌|Used specifically for skull item stacks to define the player skin / username.|1.8+|[Jump](#owner-return)
 ### Config layout
 ```yaml
 item:
@@ -99,5 +100,38 @@ item:
 ```yaml
 item:
   custommodeldata: 12345
+  ...
+```
+#### `owner` [(return)](#valid-fields-for-each-item)
+This only applies if you have a skull item stack (`PLAYER_HEAD` 1.13+, `SKULL_ITEM` 1.8-1.12). There are three ways to define the player for the skull: by **username**; **uuid**; or, **base64 encoded string**.
+
+The **preferred method** is to **explicitly specify an base64 encoded string**. Using any of the other two methods require that the player has joined the server before, and may possibly make a request to Mojang (locking the server thread) depending on which server software you use.
+
+You can get the base64 encoded representation of a player skin here: https://mineskin.org/. It will look like the following (may be referred to as 'texture data'):
+<details>
+  <summary>Example</summary>
+  
+ ```
+ewogICJ0aW1lc3RhbXAiIDogMTYyNTgzNjU0OTAxNCwKICAicHJvZmlsZUlkIiA6ICJlMmNlNzA0ZWVjNGE0YjE4YTNlYjA4MTRiMzdmYTFkNCIsCiAgInByb2ZpbGVOYW1lIiA6ICJmYXRwaWdzYXJlZmF0IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzJiMTIzMWEyZjNkYTQ2OTQxZDY1OWI4NDNjZWZhNDljOGE1NTA0ZjE4MzNlOTA3YzY3YmJiMTQ2NTE0OTlhNyIKICAgIH0KICB9Cn0=
+```
+</details>
+
+You can specify each type by the following:
+
+```yaml
+item:
+  owner-base64: "base64 encoded string"
+  ...
+```
+
+```yaml
+item:
+  owner-username: "username"
+  ...
+```
+
+```yaml
+item:
+  owner-uuid: "uuid"
   ...
 ```
