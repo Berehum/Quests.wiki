@@ -136,6 +136,6 @@ This will switch to the `defaultscoreboard` scoreboard when a quest is no longer
 
 That's it! Restart the server and you should be able to see the progress update in the scoreboard. Please note, you will have to include local quest placeholders for every quest.
 
-# Further reading
+## Further reading
 
 * [Creating a Quest or Category § Placeholders](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#placeholders-placeholders)
