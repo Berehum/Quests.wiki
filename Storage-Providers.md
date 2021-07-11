@@ -1,8 +1,10 @@
-## Supported storage systems
+Quests requires that one storage system be configured for use to be used. If there is no storage system configured, the plugin will default to **YAML** storage. If there is an error for any reason during the initialisation of a storage system, the plugin will be disabled.
+
 * YAML (`yaml`)
 * MySQL (`mysql`)
 
 When changing storage systems, **the plugin must be restarted for the changes to have effect**.
+## Supported storage systems
 
 ### Flatfile
 #### YAML
