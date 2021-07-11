@@ -5,9 +5,8 @@ Jump to section:
 * [Advanced placeholders (quest details, per-category counters and lists)](#common-placeholders)
 * [Caching placeholders](#caching-placeholders)
 
-# Placeholders 2.0
-### Common placeholders
-#### Quest counters
+## Common placeholders
+### Quest counters
 |Placeholder|Description|
 |---|---|
 |`%quests_all%`|Returns the **number** of quests on the server.|
@@ -15,7 +14,7 @@ Jump to section:
 |`%quests_completedbefore%`|Returns the **number** of quests the player has completed **at least once**.|
 |`%quests_started%`|Returns the **number** of quests which are active for the player.|
 |`%quests_categories%`|Returns the **number** of categories on the server.|
-#### Quest lists
+### Quest lists
 |Placeholder|Description|
 |---|---|
 |`%quests_all_list%`|Returns a **comma-seperated\*\* list** of quest **names** on the server.|
@@ -23,7 +22,7 @@ Jump to section:
 |`%quests_completedbefore_list%`|Returns a **comma-seperated\*\* list** of quest **names** the player has completed **at least once**.|
 |`%quests_started_list%`|Returns a **comma-seperated\*\* list** of quest **names** which are active for the player.|
 |`%quests_categories_list%`|Returns a **comma-seperated\*\* list** of category **names** on the server.|
-#### Quest ID lists
+### Quest ID lists
 |Placeholder|Description|
 |---|---|
 |`%quests_all_listid%`|Returns a **comma-seperated\*\* list** of quest **IDs** on the server.|
@@ -36,8 +35,8 @@ Jump to section:
 
 **\*\*** *the delimiter can be changed by adding it in at the end: for example `%quests_completed_listid_ / %` will return a list of completed quests **seperated by the characters ` / ` (including the spaces around it)***
 
-### Advanced placeholders
-#### Quest details
+## Advanced placeholders
+### Quest details
 |Placeholder|Description|
 |---|---|
 |`%quests_quest:<quest-id>%`|Returns the **display name** of the quest **`<quest-id>`**.|
@@ -66,7 +65,7 @@ Jump to section:
 |`%quests_tracked_task:<task-id>_completed%`|Returns **true/false** on whether or not the task **`task-id`** on the **players tracked quest** is completed by the player.|
 |`%quests_tracked_p:<placeholder>%`|Returns the **local quest placeholder `<placeholder>`** for the **players tracked quest**.|
 
-#### Per-category quest counters
+### Per-category quest counters
 |Placeholder|Description|
 |---|---|
 |`%quests_category:<category-id>%`|Returns the **id** of the category **`<category-id>`** (useful to check if it is a valid reference).|
@@ -75,7 +74,7 @@ Jump to section:
 |`%quests_category:<category-id>_completedbefore%`|Returns the **number** of quests in the category **`<category-id>`** the player has completed **at least once**.|
 |`%quests_category:<category-id>_started%`|Returns the **number** of quests in the category **`<category-id>`** which are active for the player.|
 
-#### Per-category quest lists
+### Per-category quest lists
 |Placeholder|Description|
 |---|---|
 |`%quests_category:<category-id>_all_list%`|Returns a **comma-seperated\*\* list** of quest **names** on the server.|
@@ -83,7 +82,7 @@ Jump to section:
 |`%quests_category:<category-id>_completedbefore_list%`|Returns a **comma-seperated\*\* list** of quest **names** in the category **`<category-id>`** the player has completed **at least once**.|
 |`%quests_category:<category-id>_started_list%`|Returns a **comma-seperated\*\* list** of quest **names** in the category **`<category-id>`** which are active for the player.|
 
-#### Per-category quest ID lists
+### Per-category quest ID lists
 |Placeholder|Description|
 |---|---|
 |`%quests_category:<category-id>_all_listid%`|Returns a **comma-seperated\*\* list** of quest **IDs** on the server.|
@@ -114,18 +113,3 @@ options:
   ...
   placeholder-cache-time: 10
 ```
-
-# Legacy Placeholders
-### (THE FOLLOWING ONLY APPLIES TO VERSIONS PRIOR TO v2.9.5)
-**Important:** the identifier for quests is `quests`, so all placeholders should be prefixed with `quests_`
-
-|Placeholder|Description|
-|---|---|
-|`current_quest_amount`|Number of quests active|
-|`current_quest_names`|List of names of active quests|
-|`has_current_quest_<QUEST_ID>`|True/false if quest is active|
-|`has_completed_quest_<QUEST_ID>`|True/false if quest is complete|
-|`has_completed_before_quest_<QUEST_ID>`|True/false if quest has been completed at least once|
-|`cooldown_time_remaining_<QUEST_ID>`|Formatted time on quest cooldown|
-|`can_accept_quest_<QUEST_ID>`|True/false if quest can be accepted|
-|`meets_requirements_<QUEST_ID>`|True/false if quest requirements are met|
