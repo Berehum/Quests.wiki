@@ -1,3 +1,8 @@
+Jump to section:
+* [Adding local quest placeholders](#adding-local-quest-placeholders)
+* [Configuring AnimatedScoreboard](#configuring-animatedscoreboard)
+* [Further reading](#further-reading)
+
 This guide will show you how to show quest progress in a scoreboard. The plugin [**AnimatedScoreboard**](https://www.spigotmc.org/resources/animatedscoreboard.20848/) will provide this scoreboard, however this will work for any plugin accepting PlaceholderAPI.
 
 **This utilises three features from Quests:**
