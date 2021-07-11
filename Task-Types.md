@@ -1,4 +1,9 @@
-## Non-dependent Task Types
+Jump to section:
+* [Non-dependent task types](#non-dependent-task-types)
+* [Dependent task types](#dependent-task-types)
+* [External task types](#external-task-types)
+
+## Non-dependent task types
 The following Task Types come with the plugin and are activated automatically
 ### Spigot
 * **[blockplace](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#blockplace)** - Place a set amount of blocks.
@@ -28,7 +33,7 @@ The following Task Types come with the plugin and are activated automatically
 * **[permission](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#permission)** - Test if a player has a permission.
 * **[command](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#command)** - Execute a specific command.
 
-## Dependent Task Types
+## Dependent task types
 The following Task Types come with the plugin, but require another plugin installed to activate:
 ### ASkyBlock
 * **[askyblock_level](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#askyblock_level)** - Reach a certain island level using ASkyBlock.
@@ -51,5 +56,5 @@ The following Task Types come with the plugin, but require another plugin instal
 ### ShopGUI+
 * **[shopguiplus_buycertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shopguiplus_buycertain)** - Buy something from a ShopGUI+ shop.
 * **[shopguiplus_sellcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shopguiplus_sellcertain)** - Sell something to a ShopGUI+ shop.
-## External Task Types
+## External task types
 Quests makes it easy for other developers to create their own task types. You can find help at [this page](https://github.com/LMBishop/Quests/wiki/New-Task-Type).
