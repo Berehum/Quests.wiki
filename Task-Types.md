@@ -1,4 +1,4 @@
-# Non-dependent Task Types
+## Non-dependent Task Types
 The following Task Types come with the plugin and are activated automatically
 ### Spigot
 * **[blockplace](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#blockplace)** - Place a set amount of blocks.
@@ -28,28 +28,28 @@ The following Task Types come with the plugin and are activated automatically
 * **[permission](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#permission)** - Test if a player has a permission.
 * **[command](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#command)** - Execute a specific command.
 
-# Dependent Task Types
+## Dependent Task Types
 The following Task Types come with the plugin, but require another plugin installed to activate:
-## ASkyBlock
+### ASkyBlock
 * **[askyblock_level](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#askyblock_level)** - Reach a certain island level using ASkyBlock.
-## Citizens
+### Citizens
 * **[citizens_deliver](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#citizens_deliver)** - Deliver a set of items to a NPC.
 * **[citizens_interact](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#citizens_interact)** - Interact with an NPC to complete the task.
-## uSkyBlock
+### uSkyBlock
 * **[uskyblock_level](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#uskyblock_level)** - Reach a certain island level using uSkyBlock.
-## MythicMobs
+### MythicMobs
 * **[mythicmobs_killing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#mythicmobs_killing)** - Kill a set amount of a MythicMobs entity.
-## BentoBox
+### BentoBox
 * **[bentobox_level](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#bentobox_level)** - Reach a certain island level in the level addon for BentoBox.
-## IridiumSkyblock
+### IridiumSkyblock
 * **[iridiumskyblock_value](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#iridiumskyblock_value)** - Reach a certain island value for IridiumSkyblock.
-## PlaceholderAPI
+### PlaceholderAPI
 * **[placeholderapi_evaluate](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#placeholderapi_evaluate)** - Parse any placeholder and evaluate its result.
-## Essentials
+### Essentials
 * **[essentials_balance](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#essentials_balance)** - Reach a certain balance.
 * **[essentials_moneyearn](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#essentials_moneyearn)** - Earn a certain amount of money.
-## ShopGUI+
+### ShopGUI+
 * **[shopguiplus_buycertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shopguiplus_buycertain)** - Buy something from a ShopGUI+ shop.
 * **[shopguiplus_sellcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shopguiplus_sellcertain)** - Sell something to a ShopGUI+ shop.
-# External Task Types
+## External Task Types
 Quests makes it easy for other developers to create their own task types. You can find help at [this page](https://github.com/LMBishop/Quests/wiki/New-Task-Type).
