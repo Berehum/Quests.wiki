@@ -9,7 +9,7 @@ The final result will look like this:
 
 ![](https://i.imgur.com/NkcZTB2.png) ![](https://i.imgur.com/EIWAwb2.png)
 
-## Writing local quest placeholders
+## Adding local quest placeholders
 Local quest placeholders are used here to provide the progress of the quest and to provide a breif description of the quest. We will use a simple blockbreak quest as our base here, where we must break 30 blocks to complete the quest.
 ```
 /Quests/quests/example1.yml
@@ -31,7 +31,7 @@ Our `description` placeholder provides a description of the quest. The `progress
 
 To see the full quest (with comments), click [here](https://github.com/LMBishop/Quests/blob/master/src/main/resources/quests/example1.yml).
 
-## Creating our scoreboard with AnimatedScoreboard
+## Configuring AnimatedScoreboard
 ⚠ *This guide assumes you have a basic understanding of the plugin [**AnimatedScoreboard**](https://www.spigotmc.org/resources/animatedscoreboard.20848/).*
 
 For our config with AnimatedScoreboard, we will create two seperate scoreboards: one with tracked quest information and one informing the user that they are not tracking a quest.
