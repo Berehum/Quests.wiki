@@ -2,7 +2,7 @@ Every ItemStack in Quests is parsed the exact same way. This page gives guidance
 
 An ItemStack is simply a representation of an item in an inventory.
 
-## Fields
+## Configurable options
 ### Valid fields for each item
 Field|Required|Notes|Minecraft Version|Example
 :--|:--|:--|:--|:--
@@ -15,7 +15,7 @@ Field|Required|Notes|Minecraft Version|Example
 `attributemodifiers`|❌|The UUID should always be specified otherwise the server will randomly generate one on each restart causing items already existing in the world to not be recognised by the plugin. Full list of attributes [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html) and operations [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html).|1.13+|[Jump](#attributemodifiers-return)
 `custommodeldata`|❌|-|1.14+|[Jump](#custommodeldata-return)
 `owner-[...]`|❌|Used specifically for skull item stacks to define the player skin / username.|1.8+|[Jump](#owner-return)
-### Config layout
+### Configuration layout
 ```yaml
 item:
   name: "&6&lSuper Cool Stick"
