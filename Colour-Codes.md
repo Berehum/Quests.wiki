@@ -10,7 +10,7 @@ Your server version dictates which codes are allowed:
 | Colour Codes  | ✔️ | ✔️ |
 | Hexadecimal | ❌ | ✔️ |
 
-### Using Colour Codes
+## Colour codes
 The plugin will automatically translate colour codes from '&' to '§' for you.
 
 | Name | Chat Code | Hex Equivalent |
@@ -38,7 +38,7 @@ The plugin will automatically translate colour codes from '&' to '§' for you.
 | Italic | `&o` | - |
 | Reset | `&r` | - |
 
-### Using Hexadecimal Colour
+## Hexadecimal colour
 For compatible Minecraft versions, the plugin will also translate hex colour codes for you.
 
 You can include a hex colour code as you would with a normal colour code: `&#<hex colour code>`. **Note: the `#` is important and must be there.**
