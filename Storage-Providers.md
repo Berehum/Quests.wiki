@@ -1,4 +1,4 @@
-### Supported storage systems
+## Supported storage systems
 * YAML (`yaml`)
 * MySQL (`mysql`)
 
@@ -49,9 +49,8 @@ There are also some other options you can configure, as Quests uses HikariCP to 
       table-prefix: "quests_"
 ```
 
-***
-### Data synchronisiation
-#### Delay loading
+## Data synchronisiation
+### Delay loading
 Quests offers a workaround to the problem described [here](#Network), which is to delay the loading of player data in hopes that the server before has enough time to save the data.
 
 You can enable this in your config here:
