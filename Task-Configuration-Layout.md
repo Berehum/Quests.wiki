@@ -293,6 +293,40 @@ breeding:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+## `farming`
+Farm a set amount of any crop.
+```yaml
+farming:
+  type: "farming"
+  amount: 10                            # amount of blocks to be broken
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+## `farmingcertain`
+Farm a set amount of a specific crop.
+```yaml
+farming:
+  type: "farmingcertain"
+  amount: 10                            # amount of blocks to be brkoen
+  block: WHEAT                          # name of block (can be id or minecraft name)
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names. 
+
+**Alternative layout**
+
+The alternative layout allows multiple blocks to be specified, which all count towards the progress.
+```yaml
+farmingmultiple:
+  type: "farmingcertain"
+  amount: 10                            # amount of blocks to be placed
+  blocks:                               # name of blocks which will count towards progress
+   - WHEAT
+   - BEETROOT                           
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
 ## `brewing`
 Brew a set amount of potions.
 ```yaml
