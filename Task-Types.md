@@ -25,7 +25,8 @@ The following Task Types come with the plugin and are activated automatically
 * **[distancefrom](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#distancefrom)** - Be a set distance away from certain co-ordinates.
 * **[playtime](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#playtime)** - Play for a certain amount of time.
 * **[breeding](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#breeding)** - Breed a set amount of animals.
-* [PLANNED] **farming** - Farm a set amount of crops.
+* **[farming](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#farming)** - Farm a set amount of any crop.
+* **[farmingcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#farmingcertain)** - Farm a set amount of a certain crop.
 * **[brewing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#brewing)** - Brew a set amount of potions.
 * **[milking](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#milking)** - Milk a set amount of cows.
 * **[shearing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shearing)** - Shear a set amount of sheep.
