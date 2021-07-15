@@ -4,34 +4,34 @@
 
 ## [Home / FAQs](https://github.com/LMBishop/Quests/wiki)
 
-[Getting Started](Getting-Started)
+[Getting started](Getting-Started)
 
 [Tips](https://github.com/LMBishop/Quests/wiki/Tips)
 
-[Commands & Permissions](https://github.com/LMBishop/Quests/wiki/Commands-and-permissions)
+[Commands and permissions](https://github.com/LMBishop/Quests/wiki/Commands-and-permissions)
 ### **Configuration**
-* [Creating a Quest or Category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)
-* [Global Configurations](https://github.com/LMBishop/Quests/wiki/Global-Configurations)
-* [Custom GUI Items](https://github.com/LMBishop/Quests/wiki/Custom-GUI-Items)
-* [Configuration Problems](https://github.com/LMBishop/Quests/wiki/Configuration-Problems)
-* [Storage Providers](https://github.com/LMBishop/Quests/wiki/Storage-Providers)
-* [Defining Items](https://github.com/LMBishop/Quests/wiki/Defining-Items)
-* [Colour Codes](https://github.com/LMBishop/Quests/wiki/Colour-Codes)
-* [Default Configuration](https://github.com/LMBishop/Quests/wiki/Default-configuration)
+* [Creating a quest or category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)
+* [Global configurations](https://github.com/LMBishop/Quests/wiki/Global-Configurations)
+* [Custom GUI items](https://github.com/LMBishop/Quests/wiki/Custom-GUI-Items)
+* [Configuration problems](https://github.com/LMBishop/Quests/wiki/Configuration-Problems)
+* [Storage providers](https://github.com/LMBishop/Quests/wiki/Storage-Providers)
+* [Defining items](https://github.com/LMBishop/Quests/wiki/Defining-Items)
+* [Colour codes](https://github.com/LMBishop/Quests/wiki/Colour-Codes)
+* [Default configuration](https://github.com/LMBishop/Quests/wiki/Default-configuration)
 
 ### **Task Types**
 
-* [Task Types](https://github.com/LMBishop/Quests/wiki/Task-Types)
-* [Task Configuration Layout](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout)
+* [Task types](https://github.com/LMBishop/Quests/wiki/Task-Types)
+* [Task configuration layout](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout)
 
 ### **API**
 
 * [API](https://github.com/LMBishop/Quests/wiki/API)
-* [New Task Type](https://github.com/LMBishop/Quests/wiki/New-Task-Type)
+* [New task type](https://github.com/LMBishop/Quests/wiki/New-Task-Type)
 
 ### **Guides**
 
-* [Quest Progress in Scoreboard](https://github.com/LMBishop/Quests/wiki/Quest-Progress-in-Scoreboard)
+* [Quest progress in scoreboard](https://github.com/LMBishop/Quests/wiki/Quest-Progress-in-Scoreboard)
 
 ### **Other**
 
