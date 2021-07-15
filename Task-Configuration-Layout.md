@@ -294,7 +294,8 @@ breeding:
    - "world"
 ```
 ## `farming`
-Farm a set amount of any crop.
+**Requires 1.13+**  
+Farm a set amount of any crop. For versions under 1.13, use [blockbreakcertain](#blockbreakcertain) with data codes.
 ```yaml
 farming:
   type: "farming"
@@ -303,7 +304,8 @@ farming:
    - "world"
 ```
 ## `farmingcertain`
-Farm a set amount of a specific crop.
+**Requires 1.13+**  
+Farm a set amount of a specific crop. For versions under 1.13, use [blockbreakcertain](#blockbreakcertain) with data codes.
 ```yaml
 farming:
   type: "farmingcertain"
@@ -312,7 +314,7 @@ farming:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names. 
+Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) for item names. 
 
 **Alternative layout**
 
