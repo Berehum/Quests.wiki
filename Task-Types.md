@@ -56,5 +56,7 @@ The following Task Types come with the plugin, but require another plugin instal
 ### ShopGUI+
 * **[shopguiplus_buycertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shopguiplus_buycertain)** - Buy something from a ShopGUI+ shop.
 * **[shopguiplus_sellcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shopguiplus_sellcertain)** - Sell something to a ShopGUI+ shop.
+### FabledSkyblock
+* **[fabledskyblock_level](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#fabledskyblock_level)** - Reach a certain island level for FabledSkyblock.
 ## External task types
 Quests makes it easy for other developers to create their own task types. You can find help at [this page](https://github.com/LMBishop/Quests/wiki/New-Task-Type).
