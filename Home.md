@@ -4,10 +4,10 @@ Welcome to the Quests Wiki! Please use the sidebar for navigation around the wik
 
 #### 🌟 New & Highlighted Articles
 - [Tips](https://github.com/LMBishop/Quests/wiki/Tips)
-- [Basic Options](https://github.com/LMBishop/Quests/wiki/Basic-Options)  
-- [Creating a Quest or Category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)  
-- [Custom GUI Items](https://github.com/LMBishop/Quests/wiki/Custom-GUI-Items)  
-- [Task Types](https://github.com/LMBishop/Quests/wiki/Task-Types)
+- [Basic options](https://github.com/LMBishop/Quests/wiki/Basic-Options)  
+- [Creating a quest or category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)  
+- [Custom GUI items](https://github.com/LMBishop/Quests/wiki/Custom-GUI-Items)  
+- [Task types](https://github.com/LMBishop/Quests/wiki/Task-Types)
 - [PlaceholderAPI](https://github.com/LMBishop/Quests/wiki/PlaceholderAPI)
 
 Spot a mistake or ambiguous information? Please report it to: https://github.com/LMBishop/Quests/issues
