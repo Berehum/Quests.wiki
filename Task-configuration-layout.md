@@ -519,3 +519,10 @@ shopguiplussell:
   id: "item_id"                         # shopgui+ id of item to sell
   amount: 1000                          # amount of thing to sell
 ```
+## `fabledskyblock_level`
+Reach a certain island level for FabledSkyblock.
+```yaml
+fabledskyblock:
+  type: "fabledskyblock_level"
+  level: 20                             # minimum island level needed
+```
