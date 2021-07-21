@@ -10,6 +10,7 @@
 
 [Commands and permissions](https://github.com/LMBishop/Quests/wiki/Commands-and-permissions)
 ### **Configuration**
+* [Basic options](https://github.com/LMBishop/Quests/wiki/Basic-options)
 * [Creating a quest or category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)
 * [Global configurations](https://github.com/LMBishop/Quests/wiki/Global-Configurations)
 * [Custom GUI items](https://github.com/LMBishop/Quests/wiki/Custom-GUI-Items)
