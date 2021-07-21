@@ -227,4 +227,42 @@ options:
   placeholder-cache-time: 10
 ```
 
+## Global task configuration override `options.global-task-configuration-override`
+Choose whether or not options set in the [global task configuration](https://github.com/LMBishop/Quests/wiki/Global-Configurations#global-task-configuration) will override per-quest specific options. 
+```yaml
+options:
+  ...
+  global-task-configuration-override: false
+```
 
+
+## Global quest display configuration override `options.global-quest-display-configuration-override`
+Choose whether or not the [global quest display configuration](https://github.com/LMBishop/Quests/wiki/Global-Configurations#global-quest-display-configuration) will override per-quest specific options. 
+```yaml
+options:
+  ...
+  global-quest-display-configuration-override: false
+```
+
+## Storage `options.storage`
+Configure how Quests will store playerdata. See [Storage providers](https://github.com/LMBishop/Quests/wiki/Storage-Providers) for more info.
+```yaml
+options:
+  ...
+  storage:
+    provider: "yaml"
+    synchronisation:
+      delay-loading: 0
+    database-settings:
+      network:
+        database: "minecraft"
+        username: "root"
+        password: ""
+        address: "localhost:3306"
+      connection-pool-settings:
+        maximum-pool-size: 8
+        minimum-idle: 8
+        maximum-lifetime: 1800000
+        connection-timeout: 5000
+      table-prefix: "quests_"
+```
