@@ -1,4 +1,4 @@
-Configuration problems are designed to inform you when you have an error or potential misconfiguration. They may appear when reloading Quests, for example:
+**Configuration problems** are designed to inform you when you have an **error** or **potential misconfiguration**. They may appear when reloading Quests, for example:
 
 ![](https://i.imgur.com/5o7EyVm.png)
 
