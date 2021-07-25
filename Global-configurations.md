@@ -1,5 +1,7 @@
+Global configurations are intended to be used in place of quest-specific configurations. This helps reduce repetition across your configuration as you copy common elements from quest to quest, and also allows you to quickly propagate edits across quests.
+
 ## Global task configuration
-You can create a global task configration. This will add configration values to all tasks of a specified type.
+A global task configuration will add configuration values to all tasks of a specified type.
 
 For example (in `config.yml`),
 ```yaml
@@ -16,7 +18,7 @@ This will add to ALL tasks configurations  with `type: inventory` across ALL que
 Quest-level configurations will override anything set here. To change this behaviour, modify the value `options.global-task-configuration-override` in config.
 
 ## Global quest display configuration
-You can create a global configuration which adds text to the display items of items in the GUI.
+A global quest display configuration adds text to the display items of items in the GUI.
 
 By default, this is already configured:
 ```yaml
