@@ -1,6 +1,7 @@
 ***
 
 ### 🔨 ***This page is under construction***
+*The information contained here may be inaccurate or incomplete. You can help by [contributing information to the wiki](https://github.com/LMBishop/Quests/wiki/Contributing-to-the-wiki).*
 
 ***
 
