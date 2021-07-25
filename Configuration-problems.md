@@ -1,8 +1,8 @@
-When reloading Quests you may see some problems show. For example:
+Configuration problems are designed to inform you when you have an error or potential misconfiguration. They may appear when reloading Quests, for example:
 
 ![](https://i.imgur.com/5o7EyVm.png)
 
-These warnings are designed to hopefully be as readable as possible for you, so you can solve any errors yourself.
+These problems are designed to be as readable as possible, allowing self-diagnosis for your configuration. Warnings are also used to spot common misconfigurations, which may lead to quests not working as expected, thus being interpreted as a bug. 
 
 ## Types of problem
 |Type|Description|
