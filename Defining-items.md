@@ -1,6 +1,4 @@
-Every ItemStack in Quests is parsed the exact same way. This page gives guidance on how to define items with specific attributes.
-
-An ItemStack is simply a representation of an item in an inventory.
+An **ItemStack** is a **representation of an item** in an inventory. Every configured ItemStack in Quests is parsed the exact same way. This page gives guidance on how to define items with specific attributes.
 
 ## Configurable options
 ### Valid fields for each item
