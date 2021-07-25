@@ -1,4 +1,4 @@
-Quests supports adding custom UI items to the category menu & the quest menu.
+Custom GUI items are dummy items added to the category menu and the quest menu. This can be used to help stylise your quests GUI.
 
 This can be done in the `config.yml`:
 
