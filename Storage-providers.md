@@ -1,4 +1,4 @@
-Quests requires that one storage system be configured for use to be used. If there is no storage system configured, the plugin will default to **YAML** storage. If there is an error for any reason during the initialisation of a storage system, the plugin will be disabled.
+A **storage provider** is a source for **player data** (sometimes referred to as **quest progress files**). Quests requires that one storage system be configured to allow the plugin to initialise. If there is no storage system configured, the plugin will default to **YAML** storage. If there is an error for any reason during the initialisation of a storage system, the plugin will be disabled.
 
 * YAML (`yaml`)
 * MySQL (`mysql`)
