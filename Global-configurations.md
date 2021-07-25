@@ -1,4 +1,4 @@
-Global configurations are intended to be used in place of quest-specific configurations. This helps reduce repetition across your configuration as you copy common elements from quest to quest, and also allows you to quickly propagate edits across quests.
+**Global configurations** are intended to be used in place of **quest-specific configurations**. This helps reduce repetition across your configuration as you copy common elements from quest to quest, and also allows you to quickly propagate edits across quests.
 
 ## Global task configuration
 A global task configuration will add configuration values to all tasks of a specified type.
