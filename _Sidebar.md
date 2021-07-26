@@ -37,3 +37,4 @@
 ### **Other**
 
 * [PlaceholderAPI](https://github.com/LMBishop/Quests/wiki/PlaceholderAPI)
+* [Contributing to the wiki](https://github.com/LMBishop/Quests/wiki/Contributing-to-the-wiki)
