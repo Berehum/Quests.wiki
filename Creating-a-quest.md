@@ -11,6 +11,7 @@ Jump to section:
   - [Display lore (started)](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#lore-started-displaylore-started)
   - [Display type](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#type-displaytype)
 - [Rewards](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#rewards-rewards)
+- [Start commands](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#start-commands-startcommands)
 - [Start string](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#start-string-startstring)
 - [Reward string](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#reward-string-rewardstring)
 - [Placeholders](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category#placeholders-placeholders)
