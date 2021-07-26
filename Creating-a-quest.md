@@ -78,14 +78,21 @@ display:
 rewards:
   - "give {player} diamond 10"
 ```
-## Start String (`startstring`)
+## Start commands (`startcommands`)
+**Optional.** This is a list of commands which will be executed when the player starts the quest. You can use `{player}` and the player's name will be substituted in place.
+
+```yaml
+startcommands:
+  - "broadcast {player} has started a quest"
+```
+## Start string (`startstring`)
 **Optional.** This is a list of messages which will be sent to the player when they start the quest. This is useful for telling the player their objectives.
 
 ```yaml
 startstring:
  - " &8- &7You must break 30 blocks."
 ```
-## Reward String (`rewardstring`)
+## Reward string (`rewardstring`)
 **Optional.** This is a list of messages which will be sent to the player when they complete the quest. This is useful for telling the player their rewards.
 
 ```yaml
