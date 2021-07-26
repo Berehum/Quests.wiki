@@ -14,4 +14,4 @@ The Quests wiki loosely follows some conventions:
 * Longer articles should have their contents listed at the top, with hyperlinks to each section of the page. 
 * Incomplete pages should have a warning at the top saying so. GitHub wikis have no support for templates, or for transclusion, so you must copy it manually from a different wiki page. 
 
-These conventions may or may be wholly followed throughout the wiki, though it would be beneficial for new pages and new revisions to follow this convention.
+These conventions may or may not be wholly followed throughout the wiki, though it would be beneficial for new pages and new revisions to follow this convention.
