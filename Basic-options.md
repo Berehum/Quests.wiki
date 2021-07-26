@@ -166,8 +166,9 @@ Choose whether or not players need to track quests themselves. This will automat
 ```yaml
 options:
   ...
-  quest-autotrack: track
+  quest-autotrack: true
 ```
+
 
 ## Verbose logging level `options.verbose-logging-level`
 Choose how much quests will log to the console. This will filter the output based on the following options: 0 = errors only, 1 = warnings, 2 = info, 3 = debug
@@ -175,6 +176,14 @@ Choose how much quests will log to the console. This will filter the output base
 options:
   ...
   verbose-logging-level: 2
+```
+
+## Quests use PlaceholderAPI `options.quests-use-placeholderapi`
+Choose whether or not start strings, reward strings, reward commands and start commands are parsed with PlaceholderAPI. This is disabled by default for performance reasons.
+```yaml
+options:
+  ...
+  quest-autotrack: false
 ```
 
 ## Verify quest exists on load `options.verify-quest-exists-on-load`
