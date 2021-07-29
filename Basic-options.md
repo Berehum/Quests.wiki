@@ -183,7 +183,7 @@ Choose whether or not start strings, reward strings, reward commands and start c
 ```yaml
 options:
   ...
-  quest-autotrack: false
+  quests-use-placeholderapi: false
 ```
 
 ## Verify quest exists on load `options.verify-quest-exists-on-load`
