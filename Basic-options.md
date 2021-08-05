@@ -92,7 +92,7 @@ options:
 ```
 To define a sound, choose one from [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) (1.9+) or [this list](https://helpch.at/docs/1.8.8/index.html?org/bukkit/Sound.html) (1.8).
 
-To not have a sound play, you can leave the string blank (i.e `""`), for example:
+To not have a sound play, you can leave the string blank (i.e. `""`), for example:
 ```yaml
 options:
   ...
