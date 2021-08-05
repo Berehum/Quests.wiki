@@ -78,7 +78,7 @@ options:
 ```
 
 ## Sounds `options.sounds`
-Quests can play sounds for specific events. 
+Choose which sounds play at certain events.
 ```yaml
 options:
   ...
