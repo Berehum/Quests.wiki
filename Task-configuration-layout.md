@@ -526,3 +526,24 @@ fabledskyblock:
   type: "fabledskyblock_level"
   level: 20                             # minimum island level needed
 ```
+## `superiorskyblock_level`
+Reach a certain island level for SuperiorSkyblock.
+```yaml
+superiorskyblock:
+  type: "superiorskyblock_level"
+  level: 20                             # minimum island level needed
+```
+## `superiorskyblock_worth`
+Reach a certain island worth for SuperiorSkyblock.
+```yaml
+superiorskyblock:
+  type: "superiorskyblock_worth"
+  worth: 20000                          # minimum island worth needed
+```
+## `votingplugin_vote`
+Vote a certain amount of times.
+```yaml
+votingplugin:
+  type: "votingplugin_vote"
+  amount: 5                             # minimum votes needed
+```
