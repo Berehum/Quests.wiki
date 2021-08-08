@@ -59,5 +59,10 @@ The following Task Types come with the plugin, but require another plugin instal
 * **[shopguiplus_sellcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shopguiplus_sellcertain)** - Sell something to a ShopGUI+ shop.
 ### FabledSkyblock
 * **[fabledskyblock_level](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#fabledskyblock_level)** - Reach a certain island level for FabledSkyblock.
+### SuperiorSkyblock2
+* **[superiorskyblock_level](Task-Configuration-Layout#superiorskyblock_level)** - Reach a certain island level for SuperiorSkyblock.
+* **[superiorskyblock_worth](Task-Configuration-Layout#superiorskyblock_worth)** - Reach a certain island worth for SuperiorSkyblock.
+### VotingPlugin
+* **[votingplugin_vote](Task-Configuration-Layout#votingplugin_vote)** - Vote a certain amount of times.
 ## External task types
 Quests makes it easy for other developers to create their own task types. You can find help at [this page](https://github.com/LMBishop/Quests/wiki/New-Task-Type).
