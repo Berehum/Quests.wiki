@@ -3,9 +3,9 @@
 * **/quests [or /q]** - opens quest GUI
 * **/quests help** - view help screen for quests commands
 * **/quests started** - view a menu of started quests
-* **/quests random** - start a random quest
-* **/quests q/quest** <questid> <start|track|cancel> - start quest directly by ID.
-* **/quests c/category** <categoryid> - open category directly by ID.
+* **/quests random [category]** - start a random quest [in a random category]
+* **/quests q/quest <questid> <start|track|cancel>** - start quest directly by ID.
+* **/quests c/category <categoryid>** - open category directly by ID.
 * **/quests a/admin** - view help for admins
     * **/quests a/admin opengui** - view help for opengui
         * **/quests a/admin opengui q/quest <player>** - forcefully open quests GUI for player (bypassing quests.command permission)
@@ -15,6 +15,7 @@
         * **/quests a/admin moddata reset <player> <questid>** - clear a players data for a specifc quest
         * **/quests a/admin moddata start <player> <questid>** - start a quest for a player
         * **/quests a/admin moddata complete <player> <questid>** - complete a quest for a player
+        * **/quests a/admin moddata random <player> [category]** - start a random a quest for a player [in a category]
         * *These commands modify quest progress for players. Use them cautiously. Changes are irreversible.*
     * **/quests a/admin types [type]** - view activated task types, and information on a specific one.
     * **/quests a/admin info [quest]** - view loaded quests, and information on a specific one.
