@@ -35,3 +35,7 @@ The following are dependent on specific quests & categories:
 
 * `quests.category.<category>` - permission to start quests within `<category>`, if `permission-required` for the category is set to `true`
 * `quests.quest.<quest-id>` - permission to start quest `<quest-id>`, if `permission-required` for the quest is set to `true`
+
+The following are dependent on your configuration:
+
+* `quests.limit.<limit-group>` - permission to start a configured amount of quests for members of this limit group
