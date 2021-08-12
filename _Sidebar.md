@@ -4,37 +4,38 @@
 
 ## [Home / FAQs](https://github.com/LMBishop/Quests/wiki)
 
-[Getting started](Getting-Started)
+[Getting started](Getting-started)
 
-[Tips](https://github.com/LMBishop/Quests/wiki/Tips)
+[Tips](Tips)
 
-[Commands and permissions](https://github.com/LMBishop/Quests/wiki/Commands-and-permissions)
+[Commands and permissions](Commands-and-permissions)
 ### **Configuration**
-* [Basic options](https://github.com/LMBishop/Quests/wiki/Basic-options)
-* [Creating a quest or category](https://github.com/LMBishop/Quests/wiki/Creating-A-Quest-Or-Category)
-* [Global configurations](https://github.com/LMBishop/Quests/wiki/Global-Configurations)
-* [Custom GUI items](https://github.com/LMBishop/Quests/wiki/Custom-GUI-Items)
-* [Configuration problems](https://github.com/LMBishop/Quests/wiki/Configuration-Problems)
-* [Storage providers](https://github.com/LMBishop/Quests/wiki/Storage-Providers)
-* [Defining items](https://github.com/LMBishop/Quests/wiki/Defining-Items)
-* [Colour codes](https://github.com/LMBishop/Quests/wiki/Colour-Codes)
-* [Default configuration](https://github.com/LMBishop/Quests/wiki/Default-configuration)
+* [Basic options](Basic-options)
+* [Creating a quest](Creating-a-quest)
+* [Creating a category](Creating-a-category)
+* [Global configurations](Global-Configurations)
+* [Custom GUI items](Custom-GUI-items)
+* [Configuration problems](Configuration-problems)
+* [Storage providers](Storage-providers)
+* [Defining items](Defining-items)
+* [Colour (color) codes](Colour-codes)
+* [Default configuration](Default-configuration)
 
 ### **Task Types**
 
-* [Task types](https://github.com/LMBishop/Quests/wiki/Task-Types)
-* [Task configuration layout](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout)
+* [Task types](Task-types)
+* [Task configuration layout](Task-configuration-layout)
 
 ### **API**
 
-* [API](https://github.com/LMBishop/Quests/wiki/API)
-* [New task type](https://github.com/LMBishop/Quests/wiki/New-Task-Type)
+* [API](API)
+* [New task type](New-task-type)
 
 ### **Guides**
 
-* [Quest progress in scoreboard](https://github.com/LMBishop/Quests/wiki/Quest-Progress-in-Scoreboard)
+* [Quest progress in scoreboard](Quest-progress-in-scoreboard)
 
 ### **Other**
 
-* [PlaceholderAPI](https://github.com/LMBishop/Quests/wiki/PlaceholderAPI)
-* [Contributing to the wiki](https://github.com/LMBishop/Quests/wiki/Contributing-to-the-wiki)
+* [PlaceholderAPI](PlaceholderAPI)
+* [Contributing to the wiki](Contributing-to-the-wiki)
