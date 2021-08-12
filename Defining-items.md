@@ -140,7 +140,7 @@ item:
 ```
 
 ## Quest items
-**Quest items** can help simplify your configuration by putting individual itemstacks inside a named file (under `items/`), to allow for simply referencing from a task configuration and reducing configuration duplication across your quests.
+**Quest items** can help simplify your configuration by putting individual itemstacks inside a named file (under `items/`), to allow for easy referencing from a task configuration and reducing configuration duplication across your quests.
 
 The types of quest items are as follows:
  - `raw` (items imported using /q a items import)
