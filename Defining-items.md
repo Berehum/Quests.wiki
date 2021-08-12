@@ -153,7 +153,7 @@ The types of quest items are as follows:
 ![Import command feedback](https://i.imgur.com/Pg2eO9a.png)
 
 ### Manually defining items
-You can manually define an item by creating a new `yml` file within `items/`. You must specify a `type` and the item itelf under `item`.
+You can manually define an item by creating a new `yml` file within `items/`. You must specify a `type` and the item itself under `item`.
 
 #### Example
 ```
