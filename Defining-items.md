@@ -23,7 +23,7 @@ item:
   # field4: value4
   # etc.
 ```
-## Examples
+### Examples
 #### `name` [(return)](#valid-fields-for-each-item)
 The name is displayed at the top of the item when hovered over, or just above the hotbar when selected.
 ```yaml
@@ -57,6 +57,7 @@ item:
    - "minecraft:infinity:1"
   ...
 ```
+
 #### `itemflags` [(return)](#valid-fields-for-each-item)
 Item flags can be added to hide enchantment names, etc. Full list of itemflags [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html).
 ```yaml
@@ -132,4 +133,44 @@ item:
 item:
   owner-uuid: "uuid"
   ...
+```
+
+## Quest items
+**Quest items** can help simplify your configuration by putting individual itemstacks inside a named file (under `items/`), to allow for simply referencing from a task configuration and reducing configuration duplication across your quests.
+
+The types of quest items are as follows:
+ - `raw` (items imported using /q a items import)
+ - `defined` (items manually written following the format above)
+
+### Importing items
+**Importing** an item simply means creating a new quest item **from the item you are holding** in game. To do this, simply hold the desired item and run `/q a items import <id>`, where `<id>` is the desired name of the item. Your item will be saved to `items/<id>.yml`, with the type `raw`.
+
+![Import command](https://i.imgur.com/6lsld61.png)
+![Import command feedback](https://i.imgur.com/Pg2eO9a.png)
+
+### Manually defining items
+You can manually define an item by creating a new `yml` file within `items/`. You must specify a `type` and the item itelf under `item`.
+
+#### Example
+```
+items/testitem.yml
+```
+```yaml
+type: defined
+item:
+  name: "Cool item"
+  type: DIAMOND_SWORD
+  lore:
+   - "Really cool lore"
+```
+
+### Referencing a quest item
+In most cases where an ItemStack is accepted in Quests, you can simply provide the ID of the quest item under the key `quest-item`.
+
+#### Example
+```yaml
+# Within a task
+type: "inventory"
+item:
+  quest-item: "testitem"
 ```
