@@ -19,6 +19,7 @@
         * *These commands modify quest progress for players. Use them cautiously. Changes are irreversible.*
     * **/quests a/admin types [type]** - view activated task types, and information on a specific one.
     * **/quests a/admin info [quest]** - view loaded quests, and information on a specific one.
+    * **/quests a/admin items [import <id>]** - view registered quest items.
     * **/quests a/admin reload** - reload Quests.
     * **/quests a/admin config** - see config problems.
     * **/quests a/admin update** - check for updates.
