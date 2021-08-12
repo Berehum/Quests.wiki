@@ -189,9 +189,9 @@ The `data` field may not work on newer Spigot versions. Please see [this list](h
 
 The `update-progress` field is default to false as it may have a performance impact to continuously count items in the players inventory and update their progress with it. 
 
-**Alternative layout**
+**First alternative layout**
 
-The alternative layout allows for more exact item specification, with a certain name, lore, enchantments etc.
+This alternative layout allows for more exact item specification, with a certain name, lore, enchantments etc.
 ```yaml
 beef:
   type: "inventory"
@@ -206,7 +206,23 @@ beef:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-Please see [this page](https://github.com/LMBishop/Quests/wiki/Defining-Items) for more information on specifying items within Quests, and for instructions on how to add different attributes such as unbreakable or hidden enchantments.
+Please see [Defining items](https://github.com/LMBishop/Quests/wiki/Defining-items) for more information on specifying items within Quests, and for instructions on how to add different attributes such as unbreakable or hidden enchantments.
+
+**Second alternative layout**
+
+This alternative layout allows for referencing [quest items](Defining-items#quest-items).
+```yaml
+beef:
+  type: "inventory"
+  item:                                 # USING quest-item
+    quest-item: "specialbeef"
+  amount: 8                             # amount of item needed
+  remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
+  update-progress: false                # (OPTIONAL) update the progress in the GUI - (may cause unnessecary saves to disk)
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+Please see [Defining items § Quest items](Defining-items#quest-items) for more information on using quest items.
 ## `crafting`
 Craft a specific item.
 ```yaml
@@ -220,7 +236,7 @@ compass:
 ```
 The `data` field may not work on newer Spigot versions. Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names.
 
-**Alternative layout**
+**First alternative layout**
 
 The alternative layout allows for more exact item specification, with a certain name, lore, enchantments etc.
 ```yaml
@@ -235,6 +251,22 @@ compass:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+Please see [Defining items](https://github.com/LMBishop/Quests/wiki/Defining-items) for more information on specifying items within Quests, and for instructions on how to add different attributes such as unbreakable or hidden enchantments.
+
+**Second alternative layout**
+
+This alternative layout allows for referencing [quest items](Defining-items#quest-items).
+```yaml
+beef:
+  type: "crafting"
+  item:                                 # USING quest-item
+    quest-item: "supercompass"
+  amount: 5                             # amount of item needed
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+Please see [Defining items § Quest items](Defining-items#quest-items) for more information on using quest items.
+
 ## `enchanting`
 Enchant a certain amount of items.
 ```yaml
@@ -283,6 +315,7 @@ Play for a certain amount of time.
 playtime:
   type: "playtime"
   minutes: 10                           # amount of minutes played
+  ignore-afk: false                     # (OPTIONAL) ignore players marked as AFK by essentials
 ```
 ## `breeding`
 Breed a set amount of animals.
@@ -398,7 +431,7 @@ citizensdeliver:
 ```
 The `data` field may not work on newer Spigot versions. Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names. 
 
-**Alternative layout**
+**First alternative layout**
 
 The alternative layout allows for more exact item specification, with a certain name, lore, enchantments etc.
 ```yaml
@@ -415,7 +448,24 @@ beef:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-Please see [this page](https://github.com/LMBishop/Quests/wiki/Defining-Items) for more information on specifying items within Quests, and for instructions on how to add different attributes such as unbreakable or hidden enchantments.
+
+Please see [Defining items](https://github.com/LMBishop/Quests/wiki/Defining-items) for more information on specifying items within Quests, and for instructions on how to add different attributes such as unbreakable or hidden enchantments.
+
+**Second alternative layout**
+
+This alternative layout allows for referencing [quest items](Defining-items#quest-items).
+```yaml
+beef:
+  type: "citizens_deliver"
+  npc-name: "Gerald"                    # name of NPC
+  item:                                 # USING quest-item
+    quest-item: "specialbeef"
+  amount: 8                             # amount of item needed
+  remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+Please see [Defining items § Quest items](Defining-items#quest-items) for more information on using quest items.
 ## `citizens_interact`
 Interact with (right-click) an NPC.
 ```yaml
