@@ -25,6 +25,8 @@ options:
 ```
 
 ## Quest started limit `options.quest-started-limit`
+⛔️ ***This option has been removed in version 3.8 and this wiki entry is subject to removal.*** *Please see `options.quest-limit` instead.*
+
 Choose the number of quests players can start at one time. This will include quests which have [**quest-specific autostart**](Creating-A-Quest-Or-Category#autostart-optionsautostart) enabled, however this value will be ignored if [global `quest-autostart`](#quest-autostart-optionsquest-autostart) is enabled.
 ```yaml
 options:
@@ -32,6 +34,20 @@ options:
   quest-started-limit: 2
 ```
 
+## Quest limit `options.quest-limit`
+Choose the number of quests players can start at one time. This will include quests which have [**quest-specific autostart**](Creating-A-Quest#autostart-optionsautostart) enabled, however this value will be ignored if [global `quest-autostart`](#quest-autostart-optionsquest-autostart) is enabled.
+
+Each key is called a **limit group** (sometimes referred to as a quest rank), and players can start the set number of quests depending on their limit group. The group named `default` must be defined and is available to everybody, however the rest can be granted through the permission `quest.limit.<limit-group>`.
+```yaml
+options:
+  ...
+  quest-limit: 
+    default: 2
+    group1: 5
+    group2: 10
+    # ...
+```
+Group permissions are also documented in [Commands and permissions § Permissions](Commands-and-permissions#permissions).
 ## Allow quest cancel `options.allow-quest-cancel`
 Choose whether or not players can cancel quests themselves via command or by right-clicking in the GUI. If this is set to false, consider removing the right-click cancel instruction from the [global quest display configuration](Global-Configurations#global-quest-display-configuration).
 ```yaml
