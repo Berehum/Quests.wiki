@@ -25,7 +25,7 @@ Spot a mistake or ambiguous information? Please consider [[contributing to the w
 
 ;Q. Players are able to place blocks then break them to advance tasks! How do I stop this?
 
-:Take a look at the [[blockbreakcertain task configuration|Task-configuration-layout#blockbreakcertain]]. You can enable CoreProtect functionality to detect if a player has placed a block, or enable the `reverse-if-broken` flag which will subtract from task progress if a block is placed.
+:Take a look at the [[Task configuration layout#blockbreakcertain]]. You can enable CoreProtect functionality to detect if a player has placed a block, or enable the <code>reverse-if-broken</code> flag which will subtract from task progress if a block is placed.
 
 ;Q. How do I limit a quest to a certain world?
 
@@ -33,7 +33,7 @@ Spot a mistake or ambiguous information? Please consider [[contributing to the w
 
 ;Q. How do I organise quests in the GUI?
 
-:Quests can have a `sort-order`, which organises them within the GUI. You can see it at [[creating a quest]].
+:Quests can have a <code>sort-order</code>, which organises them within the GUI. You can see it at [[creating a quest]].
 
 :If you want to add custom elements to a quest GUI, you can refer to [[custom GUI items]].
 
