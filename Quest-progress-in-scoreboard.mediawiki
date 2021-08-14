@@ -28,9 +28,9 @@ These placeholders will be called using PlaceholderAPI using the AnimatedScorebo
 
 Our <code>description</code> placeholder provides a description of the quest. The `progress` placeholder will show the players progression with the quest.
 
-**You can create any placeholders here, and decide the names for yourself.** These are designed for you to be able to access information about a quest with PlaceholderAPI. Avoid using underscores and spaces, this may cause issues when referencing them using placeholders.
+'''You can create any placeholders here, and decide the names for yourself.''' These are designed for you to be able to access information about a quest with PlaceholderAPI. Avoid using underscores and spaces, this may cause issues when referencing them using placeholders.
 
-To see the full quest (with comments), click [[here|https://github.com/LMBishop/Quests/blob/master/src/main/resources/resources/bukkit/quests/example1.yml}}.
+To see the full quest (with comments), click [[https://github.com/LMBishop/Quests/blob/master/src/main/resources/resources/bukkit/quests/example1.yml|here]].
 
 == Configuring AnimatedScoreboard ==
 ⚠️ '''This guide assumes you have a basic understanding of the plugin [[AnimatedScoreboard|https://www.spigotmc.org/resources/animatedscoreboard.20848/]].'''
@@ -140,3 +140,5 @@ That's it! Restart the server and you should be able to see the progress update 
 == Further reading ==
 
 * [[Creating a quest]]
+
+{{wiki}}
