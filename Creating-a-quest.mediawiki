@@ -125,7 +125,7 @@ options:
 ```
 === Permission required ===
 :''<code>options.permission-required</code>''
-'''Optional.''' Whether or not the quest should require a permission to start. The permission will be `quests.quest.<id>`.
+'''Optional.''' Whether or not the quest should require a permission to start. The permission will be <code<nowiki>quests.quest.<id></nowiki></code>.
 
 ```yaml
 options:
