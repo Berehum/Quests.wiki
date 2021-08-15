@@ -17,6 +17,7 @@ options:
   storage:
     provider: "yaml"
 ```
+
 Player data can be found inside Quests/playerdata/ and can be modified as long as the server is not running. It is not recommended to try and alter these files while the server is online, as this could cause data consistency issues.
 
 === Network ===
@@ -31,7 +32,9 @@ options:
   storage:
     provider: "mysql"
 ```
+
 You must also configure the plugin to connect to the database.
+
 ```yaml
     database-settings:
       network:
@@ -40,6 +43,7 @@ You must also configure the plugin to connect to the database.
         password: ""
         address: "localhost:3306"
 ```
+
 The database specified '''must''' exist before connecting Quests to it. The address is given in the following format: ip:port (e.g 127.0.0.1:3306).
 
 There are also some other options you can configure, as Quests uses HikariCP to manage its connections to the database. You can see descriptions of each option on the [https://github.com/brettwooldridge/HikariCP HikariCP README].
@@ -53,10 +57,12 @@ There are also some other options you can configure, as Quests uses HikariCP to 
 ```
 
 == Data synchronisiation ==
+
 === Delay loading ===
 Quests offers a workaround to the [[Storage providers#Network|race condition]], which is to delay the loading of player data in hopes that the server before has enough time to save the data.
 
 You can enable this in your config here:
+
 ```yaml
 options:
   ...
