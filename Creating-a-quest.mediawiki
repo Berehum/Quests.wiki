@@ -1,7 +1,7 @@
 = Creating a quest =
-Each file inside the 'quests' subfolder represents a single quest. The name of the file represents the quest ID and MUST be alphanumeric (excluding the .yml extension)
+Each file inside the <code>quests</code> subfolder represents a single quest. The '''name''' of the file represents the '''quest id''' and must be alphanumeric (excluding the .yml extension).
 
-To see an example, follow this [link](https://github.com/LMBishop/Quests/blob/master/src/main/resources/resources/bukkit/quests/example1.yml).
+An example can be seen with the [https://github.com/LMBishop/Quests/blob/master/src/main/resources/resources/bukkit/quests/example1.yml default configuration].
 
 == Quest ID ==
 The quest ID is the name of the file (excluding .yml extension) and must alphanumeric and unique. This ID is used as the reference in commands, players' quest progress file and in placeholders.
