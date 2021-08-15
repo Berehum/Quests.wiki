@@ -1,3 +1,4 @@
+= Basic options =
 Quests allows you to configure basic options for the plugin. These can all be located in the <code>config.yml</code>.
 
 == Categories enabled ==
