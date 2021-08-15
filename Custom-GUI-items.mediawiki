@@ -1,6 +1,6 @@
-**Custom GUI items** are dummy items added to the category menu and the quest menu. This can be used to help stylise your quests GUI.
+'''Custom GUI items''' are dummy items added to the category menu and the quest menu. This can be used to help stylise your quests GUI.
 
-This can be done in the `config.yml`:
+This can be done in the <code>config.yml</code>:
 
 ```yaml
 custom-elements:
@@ -33,8 +33,7 @@ custom-elements:
 ```
 
 These custom elements take precedence over quest items, as quests and categories will fill empty slots once all the custom items have been set.
-
-![Highly informative graphic](https://i.imgur.com/5odcqM9.png)
+[[https://i.imgur.com/5odcqM9.png]]
 
 To add a custom item within the quest menu itself, you must specify the category, or if categories are disabled you can specify "quests" instead:
 ```yaml
