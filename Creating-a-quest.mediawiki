@@ -103,7 +103,7 @@ These placeholders will be called using PlaceholderAPI. See [[Quest progress in 
 == Options ==
 :''<code>options</code>''
 This section defines quest-specific options.
-== Category ==
+=== Category ===
 :''<code>options.category</code>''
 '''Optional.''' The category the quest will be in. You should put the ID of the category here.
 
