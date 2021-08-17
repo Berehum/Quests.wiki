@@ -10,29 +10,29 @@ The following Task Types come with the plugin and are activated automatically
 * **[blockplacecertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#blockplacecertain)** - Place a set amount of a specific block.
 * **[blockbreak](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#blockbreak)** - Break a set amount of blocks.
 * **[blockbreakcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#blockbreakcertain)** - Break a set amount of a specific block.
-* **[mobkilling](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#mobkilling)** - Kill a set amount of entities.
-* **[mobkillingcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#mobkillingcertain)** - Kill a set amount of a specific entity type.
-* **[dealdamage](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#dealdamage)** - Deal a certain amount of damage.
-* **[fishing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#fishing)** - Catch a set amount of items from the sea.
-* **[fishingcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#fishingcertain)** - Catch a set amount of a specific item from the sea.
-* **[playerkilling](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#playerkilling)** - Kill a set amount of players.
-* **[walking](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#walking)** - Walk a set distance.
-* **[inventory](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#inventory)** - Obtain a set of items.
+* **[breeding](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#breeding)** - Breed a set amount of animals.
+* **[brewing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#brewing)** - Brew a set amount of potions.
+* **[command](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#command)** - Execute a specific command.
 * **[crafting](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#crafting)** - Craft a specific item.
+* **[dealdamage](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#dealdamage)** - Deal a certain amount of damage.
+* **[distancefrom](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#distancefrom)** - Be a set distance away from certain co-ordinates.
 * **[enchanting](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#enchanting)** - Enchant a certain amount of items.
 * **[expearn](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#expearn)** - Earn a set amount of exp after starting the quest.
-* **[position](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#position)** - Reach a set of co-ordinates.
-* **[distancefrom](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#distancefrom)** - Be a set distance away from certain co-ordinates.
-* **[playtime](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#playtime)** - Play for a certain amount of time.
-* **[breeding](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#breeding)** - Breed a set amount of animals.
 * **[farming](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#farming)** - Farm a set amount of any crop.
 * **[farmingcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#farmingcertain)** - Farm a set amount of a certain crop.
-* **[brewing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#brewing)** - Brew a set amount of potions.
+* **[fishing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#fishing)** - Catch a set amount of items from the sea.
+* **[fishingcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#fishingcertain)** - Catch a set amount of a specific item from the sea.
+* **[inventory](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#inventory)** - Obtain a set of items.
 * **[milking](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#milking)** - Milk a set amount of cows.
+* **[mobkilling](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#mobkilling)** - Kill a set amount of entities.
+* **[mobkillingcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#mobkillingcertain)** - Kill a set amount of a specific entity type.
+* **[permission](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#permission)** - Test if a player has a permission.
+* **[playerkilling](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#playerkilling)** - Kill a set amount of players.
+* **[playtime](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#playtime)** - Play for a certain amount of time.
+* **[position](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#position)** - Reach a set of co-ordinates.
 * **[shearing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#shearing)** - Shear a set amount of sheep.
 * **[taming](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#taming)** - Tame a set amount of animals.
-* **[permission](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#permission)** - Test if a player has a permission.
-* **[command](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#command)** - Execute a specific command.
+* **[walking](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#walking)** - Walk a set distance.
 
 ## Dependent task types
 The following Task Types come with the plugin, but require another plugin installed to activate:
