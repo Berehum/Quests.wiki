@@ -1,3 +1,4 @@
+__NOTOC__
 = Quests =
 
 Welcome to the Quests Wiki! Please use the sidebar for navigation around the wiki. 
@@ -55,4 +56,4 @@ Spot a mistake or ambiguous information? Please consider [[contributing to the w
 
 ;Q. I have a sizeable portion of money and I feel the need to donate it to you, where do I go?
 
-:Consider giving your money to [[Mind|https://www.mind.org.uk/donate]]; [[Help for Heroes|https://www.helpforheroes.org.uk/donate-online/]]; [[Cancer Research UK|https://www.cancerresearchuk.org/]]; or, any other good cause in your country/local area. Or, if you are programmatically gifted, donating some of [[your time|https://github.com/LMBishop/Quests/pulls]] instead.
+:Consider giving your money to [https://www.mind.org.uk/donate Mind]; [https://www.helpforheroes.org.uk/donate-online/ Help for Heroes]; [https://www.cancerresearchuk.org/ Cancer Research UK]; or, any other good cause in your country/local area. Or, if you are programmatically gifted, donating some of [https://github.com/LMBishop/Quests/pulls your time] instead.
