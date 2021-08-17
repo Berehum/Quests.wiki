@@ -163,9 +163,11 @@ item:
 The types of quest items are as follows:
 * <code>raw</code> (items imported using /q a items import)
 * <code>defined</code> (items manually written following the format above)
+* <code>mmoitems</code> (items from MMOItems)
+* <code>slimefun</code> (items from Slimefun)
 
 === Importing items ===
-'''Importing''' an item means creating a new quest item '''from the item you are holding''' in game. To do this, simply hold the desired item and run <code>/q a items import <nowiki><id></nowiki></code>, where <code><nowiki><id></nowiki></code> is the desired name of the item. Your item will be saved to file items/<nowiki><id></nowiki>.yml, with the type 'raw'.
+'''Importing''' an item means creating a new quest item '''from the item you are holding''' in game. To do this, simply hold the desired item and run <code>/q a items import <nowiki><id></nowiki></code>, where <code><nowiki><id></nowiki></code> is the desired name of the item. Your item will be saved to file items/<nowiki><id></nowiki>.yml, '''with the type 'raw''''.
 
 [[https://i.imgur.com/6lsld61.png]]
 [[https://i.imgur.com/Pg2eO9a.png]]
@@ -173,17 +175,41 @@ The types of quest items are as follows:
 === Manually defining items ===
 You can manually define an item by creating a new <code>yml</code> file within the items/ directory. You must specify a <code>type</code> and the item itself under <code>item</code>.
 
-==== Example ====
+==== Defined ====
+'''Defined quest items''' are regular ItemStacks and follow the format defined under [[Defined items#Configurable options|§ Configurable options]].
 ```
 items/testitem.yml
 ```
 ```yaml
-type: defined
+type: "defined"
 item:
   name: "Cool item"
   type: DIAMOND_SWORD
   lore:
    - "Really cool lore"
+```
+
+==== MMOItems ====
+'''MMOItems quest items''' are ItemStacks which belong to the MMOItems plugin.
+```
+items/testitem.yml
+```
+```yaml
+type: "mmoitems"
+item:
+  type: "BOW"     #mmoitems type
+  id: "HELL_BOW"  #mmoitems id
+```
+
+==== Slimefun ====
+'''Slimefun quest items''' are ItemStacks which belong to the Slimefun plugin.
+```
+items/testitem.yml
+```
+```yaml
+type: "slimefun"
+item:
+  id: "slimefun_item_id"  #slimefun id
 ```
 
 === Referencing a quest item ===
