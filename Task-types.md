@@ -12,7 +12,10 @@ The following Task Types come with the plugin and are activated automatically
 * **[blockbreakcertain](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#blockbreakcertain)** - Break a set amount of a specific block.
 * **[breeding](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#breeding)** - Breed a set amount of animals.
 * **[brewing](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#brewing)** - Brew a set amount of potions.
+* **[bucketempty](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#bucketempty)** - Empty a specific bucket.
+* **[bucketfill](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#bucketfill)** - Fill a specific bucket.
 * **[command](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#command)** - Execute a specific command.
+* **[consume](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#consume)** - Consume a specific item.
 * **[crafting](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#crafting)** - Craft a specific item.
 * **[dealdamage](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#dealdamage)** - Deal a certain amount of damage.
 * **[distancefrom](https://github.com/LMBishop/Quests/wiki/Task-Configuration-Layout#distancefrom)** - Be a set distance away from certain co-ordinates.
