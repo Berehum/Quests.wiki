@@ -181,13 +181,10 @@ beef:
   amount: 8                             # amount of item needed
   data: 0                               # (OPTIONAL) data code
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
-  update-progress: false                # (OPTIONAL) update the progress in the GUI - (may cause unnessecary saves to disk)
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
 The `data` field may not work on newer Spigot versions. Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names. 
-
-The `update-progress` field is default to false as it may have a performance impact to continuously count items in the players inventory and update their progress with it. 
 
 **First alternative layout**
 
@@ -202,7 +199,6 @@ beef:
      - "&7This is a special type of beef"
   amount: 8                             # amount of item needed
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
-  update-progress: false                # (OPTIONAL) update the progress in the GUI - (may cause unnessecary saves to disk)
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
@@ -218,7 +214,6 @@ beef:
     quest-item: "specialbeef"
   amount: 8                             # amount of item needed
   remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
-  update-progress: false                # (OPTIONAL) update the progress in the GUI - (may cause unnessecary saves to disk)
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
@@ -266,6 +261,74 @@ beef:
    - "world"
 ```
 Please see [Defining items § Quest items](Defining-items#quest-items) for more information on using quest items.
+
+## `consume`
+Consume a specific item.
+```yaml
+beef:
+  type: "consume"
+  item: RAW_BEEF                        # name of item (can be id or minecraft name)
+  amount: 8                             # amount of item consumed
+  data: 0                               # (OPTIONAL) data code
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+The `data` field may not work on newer Spigot versions. Please see [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) (1.13+) or [this list](https://helpch.at/docs/1.12.2/org/bukkit/Material.html) (1.8-1.12) for item names. 
+
+**First alternative layout**
+
+This alternative layout allows for more exact item specification, with a certain name, lore, enchantments etc.
+```yaml
+beef:
+  type: "consume"
+  item:                                 # SPECIFIC item with name and lore
+    name: "&cSpecial Beef"
+    type: "RAW_BEEF"
+    lore:
+     - "&7This is a special type of beef"
+  amount: 8                             # amount of item consumed
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+Please see [Defining items](https://github.com/LMBishop/Quests/wiki/Defining-items) for more information on specifying items within Quests, and for instructions on how to add different attributes such as unbreakable or hidden enchantments.
+
+**Second alternative layout**
+
+This alternative layout allows for referencing [quest items](Defining-items#quest-items).
+```yaml
+beef:
+  type: "inventory"
+  item:                                 # USING quest-item
+    quest-item: "specialbeef"
+  amount: 8                             # amount of item needed
+  remove-items-when-complete: false     # (OPTIONAL) take the items away from the player on completion - default: false
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+Please see [Defining items § Quest items](Defining-items#quest-items) for more information on using quest items.
+
+
+## `bucketfill`
+Fill a bucket a certain amount of times.
+```yaml
+bucketfill:
+  type: "bucketfill"
+  bucket: LAVA_BUCKET                   # bucket to fill
+  amount: 8                             # amount of times to fill
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+
+## `bucketempty`
+Empty a bucket a certain amount of times.
+```yaml
+bucketempty:
+  type: "bucketempty"
+  bucket: LAVA_BUCKET                   # bucket to empty
+  amount: 8                             # amount of times to empty
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
 
 ## `enchanting`
 Enchant a certain amount of items.
