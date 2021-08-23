@@ -5,7 +5,7 @@ If you spot any errors in the wiki, or want to add more information of you own, 
 
 If you want to add information or edit the wiki, it would be beneficial if you submitted the source code of the page within backticks to make it easy to change the wiki. 
 <br><br>
-You can view the raw source code of a wiki page by adding <code>.md</code> to the url, for example: <code>https://github.com/LMBishop/Quests/wiki/New-task-type.md</code>. '''Note that some pages are edited using Wikitext, if <code>.md</code> does not resolve then use <code>.mediawiki</code> instead. These pages do not use Markdown.'''
+You can view the raw source code of a wiki page by adding <code>.mediawiki</code> to the url, for example: <code>https://github.com/LMBishop/Quests/wiki/Storage-providers.mediawiki</code>. '''Note that some pages are edited using Markdown, if <code>.mediawiki</code> does not resolve then use <code>.md</code> instead. These pages do not use Wikitext but will soon be converted to it.'''
 <br><br>
 Please make your edits to the page there, and submit the '''full page''' in the issue tracker. Due to constraints of the GitHub wiki, there is no way to easily submit revisions for review. 
 
