@@ -26,7 +26,7 @@ Spot a mistake or ambiguous information? Please consider [[contributing to the w
 
 ;Q. Players are able to place blocks then break them to advance tasks! How do I stop this?
 
-:Take a look at the [[Task configuration layout#blockbreakcertain]]. You can enable CoreProtect functionality to detect if a player has placed a block, or enable the <code>reverse-if-broken</code> flag which will subtract from task progress if a block is placed.
+:Take a look at the [[Task configuration layout#blockbreakcertain|Task configuration layout § blockbreakcertain]]. You can enable CoreProtect functionality to detect if a player has placed a block, or enable the <code>reverse-if-broken</code> flag which will subtract from task progress if a block is placed.
 
 ;Q. How do I limit a quest to a certain world?
 
@@ -52,7 +52,7 @@ Spot a mistake or ambiguous information? Please consider [[contributing to the w
 
 ;Q. I found a bug or have a feature request! Where do I report it?
 
-:Great! Go to the [issue tracker](https://github.com/LMBishop/Quests/issues) to report bugs or create feature requests. Please avoid using Spigot's discussion pages or Discord for requests as I will most likely forget about it!
+:Great! Go to the [https://github.com/LMBishop/Quests/issues issue tracker] to report bugs or create feature requests. Please avoid using Spigot's discussion pages or Discord for requests as I will most likely forget about it!
 
 ;Q. I have a sizeable portion of money and I feel the need to donate it to you, where do I go?
 
