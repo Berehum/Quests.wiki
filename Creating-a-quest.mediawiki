@@ -1,7 +1,31 @@
-= Creating a quest =
+__NOTOC__
 Each file inside the <code>quests</code> subfolder represents a single quest. The '''name''' of the file represents the '''quest id''' and must be alphanumeric (excluding the .yml extension).
 
 An example can be seen with the [https://github.com/LMBishop/Quests/blob/master/src/main/resources/resources/bukkit/quests/example1.yml default configuration].
+
+== Table of contents ==
+
+* [[Creating a quest#Quest ID|Quest ID]]
+* [[Creating a quest#Tasks|Tasks]]
+* [[Creating a quest#Display|Display]]
+** [[Creating a quest#Name|Name]]
+** [[Creating a quest#Normal lore|Normal lore]]
+** [[Creating a quest#Started lore|Started lore]]
+** [[Creating a quest#Type|Type]]
+* [[Creating a quest#Rewards|Rewards]]
+* [[Creating a quest#Start commands|Start commands]]
+* [[Creating a quest#Start string|Start string]]
+* [[Creating a quest#Reward string|Reward string]]
+* [[Creating a quest#Placeholders|Placeholders]]
+* [[Creating a quest#Options|Options]]
+** [[Creating a quest#Category|Category]]
+** [[Creating a quest#Requirements|Requirements]]
+** [[Creating a quest#Permission required|Permission required]]
+** [[Creating a quest#Repeatable|Repeatable]]
+** [[Creating a quest#Cooldown|Cooldown]]
+** [[Creating a quest#Sort order|Sort order]]
+** [[Creating a quest#Autostart|Autostart]]
+
 
 == Quest ID ==
 The quest ID is the name of the file (excluding .yml extension) and must alphanumeric and unique. This ID is used as the reference in commands, players' quest progress file and in placeholders.
