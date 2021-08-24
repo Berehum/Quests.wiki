@@ -1,5 +1,35 @@
-= Basic options =
-Quests allows you to configure basic options for the plugin. These can all be located in the <code>config.yml</code>.
+__NOTOC__
+Quests allows you to configure '''basic options''' for the plugin. These can all be located in the <code>config.yml</code>. 
+
+== Table of contents ==
+* [[Basic options#Categories enabled|Categories enabled]]
+* [[Basic options#Trim gui size|Trim gui size]]
+* [[Basic options#Titles enabled|Titles enabled]]
+* [[Basic options#Quest started limit|Quest started limit]]
+* [[Basic options#Quest limit|Quset limit]]
+* [[Basic options#Allow quest cancel|Allow quest cancel]]
+* [[Basic options#Allow quest track|Allow quest track]]
+* [[Basic options#Task type exclusions|Task type exclusions]]
+* [[Basic options#Guinames|Guinames]]
+* [[Basic options#Sounds|Sounds]]
+* [[Basic options#GUI hide locked|GUI hide locked]]
+* [[Basic options#GUI confirm cancel|GUI confirm cancel]]
+* [[Basic options#GUI hide quests if no permission|GUI hide quests if no permission]]
+* [[Basic options#GUI hide categories if no permission|GUI hide categoires if no permission]]
+* [[Basic options#GUI use PlaceholderAPI|GUI use PlaceholderAPI]]
+* [[Basic options#GUI truncate requirements|GUI truncate requirements]]
+* [[Basic options#Quest autostart|Quest autostart]]
+* [[Basic options#Quest autotrack|Quest autotrack]]
+* [[Basic options#Verbose logging level|Verbose logging level]]
+* [[Basic options#Quests use PlaceholderAPI|Quests use PlaceholderAPI]]
+* [[Basic options#Verify quest exists on load|Verify quest exists on load]]
+* [[Basic options#Performance tweaking|Performance tweaking]]
+* [[Basic options#Tab completion|Tab completion]]
+* [[Basic options#Error checking|Error checking]]
+* [[Basic options#Placeholder cache time|Placeholder cache time]]
+* [[Basic options#Global task configuration override|Global task configuration override]]
+* [[Basic options#Global quest display configuration override|Global quest display configuration override]]
+* [[Basic options#Storage|Storage]]
 
 == Categories enabled ==
 :''<code>options.categories-enabled</code>''
