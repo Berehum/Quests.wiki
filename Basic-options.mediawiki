@@ -60,7 +60,7 @@ options:
 
 == Quest started limit ==
 :''<code>options.quest-started-limit</code>''
-⛔️ '''This option has been removed in version 3.8 and this wiki entry is subject to removal.''' ''Please see <code>options.quest-limit</code> instead.''
+: ⛔️ '''This option has been removed in version 3.8 and this wiki entry is subject to removal.''' ''Please see [[Basic options#Quest limit]] instead.''
 
 Choose the number of quests players can start at one time. This will include quests which have [[Creating a quest#Autostart|quest-specific autostart]] enabled, however this value will be ignored if [[Basic options#Quest autostart|global <code>quest-autostart</code>]] is enabled.
 ```yaml
