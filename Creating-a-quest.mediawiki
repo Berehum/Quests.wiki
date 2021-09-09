@@ -1,7 +1,7 @@
 __NOTOC__
 Each file inside the <code>quests</code> subfolder represents a single quest. The '''name''' of the file represents the '''quest id''' and must be alphanumeric (excluding the .yml extension).
 
-An example can be seen with the [https://github.com/LMBishop/Quests/blob/master/src/main/resources/resources/bukkit/quests/example1.yml default configuration].
+An example can be seen with the [https://github.com/LMBishop/Quests/blob/master/bukkit/src/main/resources/resources/bukkit/quests/example1.yml default configuration].
 
 == Table of contents ==
 
