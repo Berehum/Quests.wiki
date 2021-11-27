@@ -35,7 +35,7 @@ The following Task Types come with the plugin and are activated automatically
 * **[position](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#position)** - Reach a set of co-ordinates.
 * **[shearing](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#shearing)** - Shear a set amount of sheep.
 * **[taming](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#taming)** - Tame a set amount of animals.
-* **[taming](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#tamingcertain)** - Tame a set amount of specific animals.
+* **[tamingcertain](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#tamingcertain)** - Tame a set amount of specific animals.
 * **[walking](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#walking)** - Walk a set distance.
 
 ## Dependent task types
