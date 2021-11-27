@@ -488,7 +488,19 @@ command:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
-This task may not work for commands not registered (i.e commands made with plugins like DeluxeMenu).
+## `interactblock`
+Click a specific block.
+```yaml
+interactblock:
+  type: "interactblock"
+  amount: 1                             # amount of times the block has to be clicked
+  block: "FURNACE"                      # name of blocks which have to be clicked
+  action: "RIGHT_CLICK_BLOCK"           # (OPTIONAL) Action to listen for 
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+Please see [this list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/block/Action.html) for action types.
+This task allows for big customization. For instance, you could make a task where someone has to jump on soil, by using FARMLAND as block and PHYSICAL as action.
 ## `citizens_deliver`
 Deliver a set of items to a NPC.
 ```yaml
