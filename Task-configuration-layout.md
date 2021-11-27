@@ -169,9 +169,11 @@ Walk a set distance.
 walking:
   type: "walking"
   distance: 1000                        # distance in blocks travelled
+  mode: boat                            # (OPTIONAL) type of movement (yes the name of this task should have been travel)
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+All available modes are: boat, horse, pig, sneaking, walking, running, swimming.
 ## `inventory`
 Obtain a set of items.
 ```yaml
