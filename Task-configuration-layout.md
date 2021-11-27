@@ -461,6 +461,16 @@ taming:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+## `tamingcertain`
+Tame a set amount of specific animals.
+```yaml
+tamingcertain:
+  type: "tamingcertain"
+  amount: 10                            # amount of mobs tamed
+  mob: WOLF                             # entitytype to tame
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
 ## `permission`
 Test if a player has a permission.
 ```yaml
