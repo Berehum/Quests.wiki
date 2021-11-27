@@ -37,7 +37,8 @@ The following Task Types come with the plugin and are activated automatically
 * **[taming](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#taming)** - Tame a set amount of animals.
 * **[tamingcertain](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#tamingcertain)** - Tame a set amount of specific animals.
 * **[walking](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#walking)** - Walk a set distance.
-* **[interactblock](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#interactblock)** - Interact with a specific block
+* **[interactblock](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#interactblock)** - Interact with a specific block.
+* **[interactentity](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#interactblock)** - Interact with a specific entity.
 
 ## Dependent task types
 The following Task Types come with the plugin, but require another plugin installed to activate:
