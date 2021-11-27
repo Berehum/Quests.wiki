@@ -466,8 +466,8 @@ Tame a set amount of specific animals.
 ```yaml
 tamingcertain:
   type: "tamingcertain"
-  amount: 10                            # amount of mobs tamed
-  mob: WOLF                             # entitytype to tame
+  amount: 10                            # amount of entities tamed
+  entity: WOLF                             # entitytype to tame
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
@@ -489,18 +489,45 @@ command:
    - "world"
 ```
 ## `interactblock`
-Click a specific block.
+Interact with a specific block.
 ```yaml
 interactblock:
   type: "interactblock"
-  amount: 1                             # amount of times the block has to be clicked
-  block: "FURNACE"                      # name of blocks which have to be clicked
+  amount: 1                             # amount of times the block has to be interacted with
+  block: "FURNACE"                      # name of blocks which have to be interacted with
   action: "RIGHT_CLICK_BLOCK"           # (OPTIONAL) Action to listen for 
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
 Please see [this list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/block/Action.html) for action types.
 This task allows for big customization. For instance, you could make a task where someone has to jump on soil, by using FARMLAND as block and PHYSICAL as action.
+## `interactentity`
+Interact with a specific entity.
+```yaml
+interactentity:
+  type: "interactentity"
+  amount: 1                             # amount of times the entityhas to be clicked
+  mob: "VILLAGER"                       # name of mob which have to be clicked
+  name: &cPiedro                        # (OPTIONAL) this only allows blazes called "&cInferno" - default: any name
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+Ensure any colour codes in the `name` of the entity are specified, otherwise the match will not work. For a list of entities, [click here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html).
+
+**Alternative layout**
+
+The alternative layout allows multiple names to be specified, which all count towards the progress.
+```yaml
+interactentitymultiple:
+  type: "interactentity"
+  amount: 3                             # amount of times the entityhas to be clicked
+  mob: "BLAZE"                          # name of mob which have to be clicked
+  names:                                # (OPTIONAL) this only allows blazes called "&cInferno" OR "&6Furnace" - default: any name
+   - "&cInferno"
+   - "&6Furnace"
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
 ## `citizens_deliver`
 Deliver a set of items to a NPC.
 ```yaml
