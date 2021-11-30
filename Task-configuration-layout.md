@@ -503,6 +503,21 @@ interactblock:
 ```
 Please see [this list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/block/Action.html) for action types.
 This task allows for big customization. For instance, you could make a task where someone has to jump on soil, by using FARMLAND as block and PHYSICAL as action.
+
+**Alternative layout**
+
+The alternative layout allows multiple blocks to be specified, which all count towards the progress.
+```yaml
+interactblockmultiple:
+  type: "interactblock"
+  amount: 1                             # amount of times the block has to be interacted with
+  block:                                # names of blocks which have to be interacted with
+    - "FURNACE"
+    - "SMOKER"
+  action: "RIGHT_CLICK_BLOCK"           # (OPTIONAL) Action to listen for 
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
 ## `interactentity`
 Interact with a specific entity.
 ```yaml
@@ -518,15 +533,27 @@ Ensure any colour codes in the `name` of the entity are specified, otherwise the
 
 **Alternative layout**
 
-The alternative layout allows multiple names to be specified, which all count towards the progress.
+The alternative layout allows multiple names to be specified, which all count towards the progress. You are also able to allow multiple entity types.
 ```yaml
 interactentitymultiple:
   type: "interactentity"
   amount: 3                             # amount of times the entityhas to be clicked
-  mob: "BLAZE"                          # name of mob which have to be clicked
+  mobs:                                 # entity types' names 
+   - "BLAZE"
+   - "MAGMA_CUBE"
   names:                                # (OPTIONAL) this only allows blazes called "&cInferno" OR "&6Furnace" - default: any name
    - "&cInferno"
    - "&6Furnace"
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+## `raid`
+Interact with a specific block.
+```yaml
+raid:
+  type: "raid"
+  amount: 1                             # amount of times the block has to be interacted with
+  must-win: true                        # (OPTIONAL) If it is enabled it will increment on raid win. If it is disabled it will increment on raid start.
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
