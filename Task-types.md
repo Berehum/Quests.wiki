@@ -31,6 +31,7 @@ The following Task Types come with the plugin and are activated automatically
 * **[mobkillingcertain](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#mobkillingcertain)** - Kill a set amount of a specific entity type.
 * **[permission](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#permission)** - Test if a player has a permission.
 * **[playerkilling](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#playerkilling)** - Kill a set amount of players.
+* **[playerkillingcertain](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#playerkillingcertain)** - Kill a set amount of specific players.
 * **[playtime](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#playtime)** - Play for a certain amount of time.
 * **[position](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#position)** - Reach a set of co-ordinates.
 * **[shearing](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#shearing)** - Shear a set amount of sheep.
@@ -39,6 +40,7 @@ The following Task Types come with the plugin and are activated automatically
 * **[walking](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#walking)** - Walk a set distance.
 * **[interactblock](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#interactblock)** - Interact with a specific block.
 * **[interactentity](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#interactblock)** - Interact with a specific entity.
+* **[raid](https://github.com/Berehum/Quests/wiki/Task-Configuration-Layout#raid)** - Start or win a raid.
 
 ## Dependent task types
 The following Task Types come with the plugin, but require another plugin installed to activate:
