@@ -163,6 +163,30 @@ playerkilling:
   worlds:                               # (OPTIONAL) restrict to certain worlds
    - "world"
 ```
+## `playerkillingcertain`
+Kill a set amount of specific players.
+```yaml
+playerkillingcertain:
+  type: "playerkillingcertain"
+  amount: 10                            # amount of players killed
+  player: "Berehum"                     # name or uuid of player to kill
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
+
+**Alternative layout**
+
+This alternative layout allows for multiple targets.
+```yaml
+playerkillingcertain:
+  type: "playerkillingcertain"
+  amount: 10                            # amount of players killed
+  players:                              # name or uuid of players to kill
+    - "Berehum"
+    - "Berehum2"
+  worlds:                               # (OPTIONAL) restrict to certain worlds
+   - "world"
+```
 ## `walking`
 Walk a set distance.
 ```yaml
